@@ -1,0 +1,86 @@
+:Title
+ADV - CAS hunt
+:FrenchTitle
+ADV - Chasse aux CAS
+:GermanTitle
+ADV - CAS-Jagd
+:SpanishTitle
+ADV - Cacer°a CAS
+:ItalianTitle
+ADV - Caccia al CAS
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target@ Enemy CAS aircraft
+Weapons@ Air-to-air
+Take-off time@ 10:00
+Flight time@ Variable
+Visibility@ Overcast              
+Despite Allied air superiority, enemy CAS aircraft are
+still operating in the rear of Allied ground forces.
+Your task is to destroy as many as you can find.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible@ Avions CAS ennemis
+Armes@ Air-Ö-air
+Heure de dÇcollage@ 10:00
+DurÇe de vol@ Variable
+VisibilitÇ@ Couverte
+MalgrÇ la supÇrioritÇ aÇrienne alliÇe, des avions 
+ennemis CAS fonctionnent toujours aux arriäres 
+des forces de terre alliÇes. Vous devez en 
+dÇtruire autant que possible.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel@ Feindliche CAS-Maschine
+Waffen@ Luft-Luft
+Startzeit@ 10:00
+Flugdauer@ Variabel
+Sicht@ Bewîlkt              
+Obwohl die alliierten Truppen den Luftraum 
+beherrschen befinden sich immer noch feindliche 
+CAS-Flugzeuge im RÅcken der alliierten Boden-
+truppen. Ihre Aufgabe besteht darin, soviele 
+Maschinen wie mîglich aufzuspÅren und zu 
+zerstîren.   
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 4
+Objetivo@ Aviaci¢n CAS enemiga 
+Armas@ Aire aire
+Hora de despegue@ 10:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Nublado
+A pesar de la superioridad aÇrea de los aliados, 
+la aviaci¢n CAS enemiga todav°a est† operando en 
+la retaguardia de las fuerzas aliadas de tierra. 
+La misi¢n consiste en destruir la mayor cantidad 
+de aviones posible.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 4
+Bersaglio@ Aereo CAS nemico
+Armi@ Aria-Aria
+Ora del decollo@ 10:00
+Tempo di Volo@ Variabile
+VisibilitÖ@ Coperto
+Nonostante la superioritÖ aerea Alleata, gli aerei CAS
+del nemico continuano ad operare nelle retrovie delle
+truppe alleate. Il vostro compito ä quello di distruggere
+quanti pió aerei possibile.
+:Data
+miss16.dta
+:Time
+10:00:00
+:Visibility
+1
+:Winddir
+400
+:Wind
+3
+:AirSuper
+:TargetCas
+
+

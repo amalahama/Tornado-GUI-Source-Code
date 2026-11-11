@@ -1,0 +1,86 @@
+:Title
+IDS - Enemy repair centre
+:FrenchTitle
+IDS - Centre de r‚parations de l'ennemi
+:GermanTitle
+IDS - Feindliche Reparaturwerkstatt
+:SpanishTitle
+IDS - Centro de reparaciones del enemigo
+:ItalianTitle
+IDS - Centro di riparazioni nemico
+:Description
+Aircraft@ 4
+Airfield@ 4
+Target X@ Military vehicles
+Weapons X@ 1000lb LGB
+Take-off time@ 06:30
+Flight time@ 16 min
+Visibility@ Clear
+Dawn attack on battlefield repair centre using LGB.
+Bravo, Charlie and Delta will strike buildings, while
+your task is to destroy any exposed vehicles. Enemy
+interceptor activity is unlikely.
+:French
+Avions@ 4
+Champs d'aviation@ 4
+Cible X@ V‚hicules militaires
+Armes X@ 1000lb LGB
+Heure de d‚collage@ 06:30
+Dur‚e de vol@ 16 min
+Visibilit‚@ Bonne
+Attaque … l'aube sur un centre de r‚parations avec 
+LGB. Bravo, Charlie et Delta viseront les bƒtiments 
+alors que vous devez d‚truire les v‚hicules visibles. 
+Il est peu probable que l'ennemi tente de vous 
+intercepter.
+:German
+Flugzeug@ 4
+Flugplatz@ 4
+Ziel X@ Milit„rfahrzeuge
+Waffen X@ 1000lb LGB
+Startzeit@ 06:30
+Flugdauer@ 16 Min.
+Sicht@ Klar
+Angriff in der D„mmerung auf eine Reparaturwerkstatt 
+fr Milit„rfahrzeuge unter Einsatz von LGB. Bravo,
+Charlie und Delta feuern auf Geb„ude, w„hrend Ihre 
+Aufgabe die Zerst”rung aller sichtbarer Fahrzeuge ist. 
+Feindliche Abfangj„geraktivit„ten sind 
+unwahrscheinlich.
+:Spanish
+Aeronave@ 4
+Campo a‚reo@ 4
+Objetivo X@ Veh¡culos militares
+Armas X@ 1000lb LGB
+Hora de despegue@ 06:30
+Tiempo de vuelo@ 16 min
+Visibilidad@ Despejado
+Ataque al amanecer sobre el centro de reparaciones 
+del campo de batalla utilizando bombas LGB. Bravo, 
+Charlie y Delta atacar n edificios mientras que su 
+tarea es destruir ualquier veh¡culo. No se espera 
+actividad de intercepci¢n el enemigo.
+:Italian
+Aerei@ 4
+Campi d'Aviazione@ 4
+Bersaglio X@ Veicoli Militari
+Armi X@ 1000 libbre LGB
+Ora del Decollo@ 06:30
+Tempo di volo@ 16 min
+Visibilit…@ Buona
+Attacco all'alba contro un centro riparazioni usando
+gli LGB. Bravo, Charlie e Delta attaccheranno le
+costruzioni, mentre il vostro compito Š quello di
+distruggere  ogni veicolo in vista. Non Š molto
+probabile che il nemico cerchi d'intercettarvi.
+:Data
+miss6.dta
+:Time
+06:30:00
+:Winddir
+166
+:Wind
+14
+:AirSuper
+
+

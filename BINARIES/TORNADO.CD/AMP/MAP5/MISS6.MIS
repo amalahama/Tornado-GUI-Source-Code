@@ -1,0 +1,100 @@
+:Title
+IDS - Airfield Strike 2
+:FrenchTitle
+IDS - Attaque terrain d'aviation 2
+:GermanTitle
+IDS - Angriff auf Flugfeld 2
+:SpanishTitle
+IDS - Ataque contra el campo aÇreo 2
+:ItalianTitle
+IDS - Attacco contro il campo d'aviazione 2
+:Description
+Aircraft@ 6
+Airfield@ 1
+Target X@ Enemy Airfield 1
+Target Y@ Enemy Airfield 2
+Weapons@ ALARM 
+Take-off Time@ 22:00
+Flight Time@ 19 min
+Visibility@ Clear
+Your task is to provide defence suppression for low-
+level strikes against two enemy airfields. You are
+assigned one Indirect ALARM launch against each
+target, but you may load further ALARMs for Direct
+use against targets of opportunity.
+:French
+Avions@ 6
+Terrain d'aviation@ 1
+Cible X@ Terrain d'aviation ennemi 1
+Cible Y@ Terrain d'aviation ennemi 2
+Armes@ ALARM 
+Heure de dÇcollage@ 22:00
+DurÇe de vol@ 21 min
+VisibilitÇ@ Bonne
+Votre mission est de supprimer les dÇfenses en vue
+d'attaques Ö basse altitude contre deux terrains
+d'aviation ennemis. On vous a confiÇ un lancement
+ALARM indirect contre chaque cible mais vous pouvez
+charger des ALARM supplÇmentaires pour usage direct
+contre des cibles qui se prÇsentent par chance.
+:German
+Flugzeug@ 6
+Flugplatz@ 1
+Ziel X@ Feindlicher Flugplatz 1
+Ziel Y@ Feindlicher Flugplatz 2
+Waffen@ ALARM 
+Startzeit@ 22:00
+Flugdauer@ 21 Min.
+Sicht@ Klar
+Ihre Aufgabe besteht in der VerteidigungsunterdrÅckung
+bei einem Tiefflugangriff auf zwei feindliche FlugplÑtze.
+Sie kînnen pro Ziel eine ALARM-Rakete indirekt
+abwerfen, es dÅrfen jedoch noch weitere ALARM-
+Raketen fÅr den direkten Einsatz auf mîgliche Ziele
+geladen werden.
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 1
+Objetivo X@ Campo aÇreo enemigo 1
+Objetivo Y@ Campo aÇreo enemigo 2
+Armas@ ALARM 
+Hora de despegue@ 22:00
+Tiempo de vuelo@ 21 min
+Visibilidad@ Despejado
+Su tarea consiste en eliminar las defensas para la
+ejecuci¢n posterior de ataques rasantes contra dos
+campos aÇreos. Vd. debe lanzar en forma indirecta
+un misil ALARM contra cada uno de los objetivos, pero
+puede cargar otros misiles del mismo tipo para uso
+directo contra objetivos de oportunidad.
+:Italian
+Aereo@ 6
+Campo d'aviazione@ 1
+Obiettivo X@ Campo d'aviazione nemico 1
+Obiettivo Y@ Campo d'aviazione nemico 2
+Armi@ ALARM 
+Ora di decollo@ 22:00
+Tempo di volo@ 21 min
+VisibilitÖ@ Buona
+Il vostro compito consiste nell'eliminare le difese
+nemiche per poter sferrare degli attacchi a bassissima
+quota contro due campi d'aviazione. Dovrete lanciare in
+forma indiretta un missile ALARM contro ciascun
+obiettivo, e caricare altri missili dello stesso tipo
+da usare direttamente contro obiettivi di convenienza.
+:Time
+22:00:00
+:Winddir
+42
+:Wind
+7
+:Visibility
+0
+:AirSuper
+:TargetAA
+:EWR
+5
+:Data
+miss6.dta
+
+

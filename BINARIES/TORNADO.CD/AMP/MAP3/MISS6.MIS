@@ -1,0 +1,106 @@
+:Title
+IDS - MiG-31 airbase strike
+:FrenchTitle
+IDS - Attaque de base aÇrienne MiG-31
+:GermanTitle
+IDS - MiG-31 Angriff auf LuftwaffenstÅtzpunkt 
+:SpanishTitle
+IDS - Ataque a la base aÇrea de MiG-31 
+:ItalianTitle
+IDS - Attacco alla Base dei MIG-31
+:Description
+Aircraft@ 4
+Airfield@ 4
+Target X@ Airfield 4 Runway 09-27
+Weapons X@ JP.233
+Take-off time@ 03:00
+Flight time@ 16 min
+Visibility@ Clear     
+A formation night attack on enemy airfield 4. Charlie
+and Delta begin the attack with an indirect ALARM
+launch into the target area.  Alpha will take out the
+main runway with JP.233 while Bravo drops BL.755
+across the apron. Your load includes 2 ALARM to
+use as required in Direct mode on the egress run. 
+Note the high speeds required after waypoint B; you
+may wish to top up to full internal fuel.
+:French
+Avions@ 4
+Champs d'aviation@ 4
+Cible X@ Champ d'aviation 4 Piste 09-27
+Armes X@ JP.233
+Heure de dÇcollage@ 03:00
+DurÇe de vol@ 16 min
+VisibilitÇ@ Bonne
+Une attaque de nuit en formation sur le champ 
+d'aviation ennemi no. 4. Charlie et Delta commencent 
+l'attaque par un lancement ALARM indirect dans la 
+zone ciblÇe. Alpha prendra la piste principale avec 
+JP.233 alors que Bravo lance BL.755 sur la zone de 
+sÇcuritÇ. Votre chargement comprend 2 ALARM Ö 
+utiliser selon vos besoins en mode direct lorsque 
+ous sortez de la zone ciblÇe. Notez les vitesses 
+ÇlevÇes nÇcessaires apräs le point B.
+:German
+Flugzeug@ 4
+Flugplatz@ 4
+Ziel X@ Flugplatz 4 Landebahn 09-27
+Waffen X@ JP.233
+Startzeit@ 03:00
+Flugdauer@ 16 Min.
+Sicht@ Klar  
+Ein Formationsangriff auf den feindlichen Flugplatz 4. 
+Charlie und Delta erîffnen den Angriff und werfen 
+im indirekten Modus ALARM-Raketen Åber dem 
+Zielgebiet ab. Alpha setzt die Hauptlande-bahn 
+mit JP.233 au·er Gefecht, wÑhrend Bravo BL.755 
+Åber dem Vorfeld abwirft. Ihre Ladung besteht aus 
+2 ALARM-Raketen, die nach Bedarf auf dem RÅckzug 
+im Direktmodus eingesetzt werden kînnen. 
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 4
+Objetivo X@ Campo aÇreo 4 Pista 09-27
+Armas X@ JP.233
+Hora de despegue@ 03:00
+Tiempo de vuelo@ 16 min
+Visibilidad@ despejado
+Un ataque nocturno de formaci¢n sobre el campo 
+aÇreo 4. Charlie y Delta empiezan el ataque con 
+un lanza- miento indirecto de misiles ALARM sobre 
+el †rea del objetivo. Alpha se encarga de la pista 
+principal con proyectiles JP.233 mientras que Bravo 
+lanza bombas BL.755 en el †rea de los hangares. La 
+carga est†compuesta por 2 ALARMs que se deben 
+utilizar en cualquier momento en el modo Directo en la 
+pista de despegue.
+:Italian
+Aerei@ 4
+Campi d'Aviazione@ 4
+Bersaglio X@ Aereoporto 4 pista 09-27
+Armi X@ JP.233
+Ora del Decollo@ 03:00
+Tempo di volo@ 16 min
+VisibilitÖ@ Buona
+Un attacco notturno all'aereoporto nemico 4. Charlie
+e Delta iniziano l'attacco con lancio indiretto di ALARM
+nell'area del bersaglio. Alpha colpirÖ la pista principale
+con i JP.233 mentre Bravo sgancerÖ le BL.755 nella zona
+liberata. Il vostro carico include 2 ALARM da usare in
+Modo diretto nella ritirata. Notate che bisogna acquisire
+una grande velocitÖ dopo il punto B; potreste voler
+aumentare la capacitÖ di carburante interno.
+:Data
+miss6.dta
+:Winddir
+490
+:Wind
+9
+:Visibility
+0
+:Time
+03:00:00
+:Alarm
+2
+
+

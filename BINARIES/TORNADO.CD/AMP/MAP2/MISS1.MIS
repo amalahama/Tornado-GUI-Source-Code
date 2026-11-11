@@ -1,0 +1,104 @@
+:Title
+IDS - Military base attack
+:FrenchTitle
+IDS - Attaque base militaire
+:GermanTitle
+IDS - Angriff auf Milit„rsttzpunkt
+:SpanishTitle
+IDS - Ataque a la base militar
+:ItalianTitle
+IDS - Attacco alla base militare
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target X@ Munitions store 
+Y@ Rail bridge
+Weapons X@ 1000lb RET
+Y@ 1000lb RET
+Take-off time@ 09:00
+Flight Time@ 20 min
+Visibility@ Clear
+Solo daytime mission to laydown four retarded bombs
+on a munitions store at a military base. A defended
+rail bridge at Y is your second target. Four ALARM
+missiles are fitted for defence suppression, plus the
+standard defensive load.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible X@ Magasin de munitions 
+Y@ Pont ferroviaire
+Armes X@ 1000lb RET
+Y@ 1000lb RET
+Heure de d‚collage@ 09:00
+Dur‚e de vol@ 20 min
+Visibilit‚@ Bonne
+Mission solo durant la jour‚e pour lƒcher quatre 
+bombes … retardement sur un magasin de munitions 
+dans une base militaire. Un pont ferroviaire 
+d‚fendu … Y est votre seconde cible. Quatre 
+missiles ALARM sont install‚s pour la suppression 
+des d‚fenses, plus la charge d‚fensive normale.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel X@ Munitionslager
+Y@ Brcke
+Waffen X@ 1000lb RET
+Y@ 1000lb RET
+Startzeit@ 09:00
+Flugdauer@ 20 Min.
+Sicht@ Klar
+Einzelangriff bei dem vier Bomben mit Sp„tzndung
+auf ein Munitionslager in einem Milit„rsttzpunkt 
+abgeworfen werden. Eine Eisenbahnbrcke mit guter 
+Verteidigung bei Y bildet das zweite Ziel. Zur 
+Verteidigungsunterdrckung stehen vier ALARM-
+Missiles sowie die standardm„áige 
+Verteidigungsladung zur Verfgung.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 4
+Objetivo X@ Dep¢sito de municiones 
+Y@ Puente del camino 
+Armas X@ 1000lb RET
+Y@ 1000lb RET
+Hora de despegue@ 09:00
+Tiempo de vuelo@ 20 min
+Visibilidad@ Despejado
+Misi¢n diurna individual que consiste en lanzar 
+cuatro bombas retardadas sobre un dep¢sito de
+municiones en una base militar. Un puente f‚rreo
+protegido en Y es el segundo objetivo. Para eliminar
+la defensa, se dispone de cuatro misiles de ALARM,
+adem s de la carga defensiva est ndar.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 4
+Bersaglio X@ Deposito Munizioni
+Y@ Ponte Ferroviario
+Armi X@ 1000 libbre RET
+Y@ 1000 libbre RET
+Ora del Decollo@ 09:00
+Tempo di Volo@ 20 min
+Visibilit…@ Buona
+Una missione in solitario in pieno giorno per sganciare
+delle bombe a scoppio ritardato su un deposito di
+munizioni in una base militare. Un ponte ferroviario con
+difese antiaeree Š il vostro secondo obbiettivo. Quattro
+missili ALARM sono disponibili per eliminare le difese,
+pi— il carico difensivo standard.
+:Data
+miss1.dta
+:Time
+09:00:00
+:Wind
+0
+:Visibility
+0
+:Awacs
+22,4
+:Alarm
+4
+
+

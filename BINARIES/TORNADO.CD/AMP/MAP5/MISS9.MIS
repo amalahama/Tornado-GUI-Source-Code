@@ -1,0 +1,94 @@
+:Title
+IDS - Dive Bombing Trial
+:FrenchTitle
+IDS - Essai de bombardement en piquÇ
+:GermanTitle
+IDS - Sturzflug-Versuch
+:SpanishTitle
+IDS - Bombardeo en picada
+:ItalianTitle
+IDS - Bombardamento in picchiata
+:Description
+Aircraft@ 2
+Airfield@ 3
+Target X@ Oil Pumping Station
+Weapons@ GPB1000
+Take-off Time@ 08:00
+Flight Time@ 16 mins
+Visibility@ Clear
+The Coalition now seems to have air supremacy, so the
+time has come to try out medium-level tactics. Use the
+dive-bombing technique described in the manual to
+attack this target. Your wingman will perform a standard
+level bombing run.
+:French
+Avion@ 2
+Terrain d'aviation@ 3
+Cible X@ Poste de pompage de pÇtrole
+Armes@ GPB1000
+Heure de dÇcollage@ 08:00
+DurÇe du vol@ 16 min
+VisibilitÇ@ Bonne
+La coalition semble maintenant avoir la suprÇmatie
+aÇrienne. Il est donc temps d'essayer des tactiques
+Ö moyenne altitude. Utilisez la technique de
+bombardement en piquÇ dÇcrite dans le manuel pour
+attaquer cette cible. Votre ailier effectuera un
+bombardement Ö niveau standard.
+:German
+Flugzeug@ 2
+Flugplatz@ 3
+ZielX@ ôlpumpstation
+Weapons@ GPB1000
+Startzeit@ 08:00
+Flugdauer@ 16 Min.
+Sicht@ Klar
+Die Koalitionstruppen beherrschen den Luftraum, die 
+Zeit ist reif fÅr mittlere Angriffstaktiken. Dieses
+Ziel mit der im Handbuch beschriebenen Sturzflug-
+technik angreifen. Der Tornado an Ihrem FlÅgel fÅhrt
+einen Angriff aus normaler Hîhe durch.
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 3
+Objetivo X@ Estaci¢n de bombeo de petr¢leo
+Armas@ GPB1000
+Hora de despegue@ 08:00
+Tiempo de vuelo@ 16 mins
+Visibilidad@ Despejado
+Parece que los aliados han logrado el dominio del
+aire, es el momento de practicar t†cticas de nivel
+medio. Para destruir este objetivo, utilice la 
+tÇcnica de bombardeo en picada tal como est† descrita
+en el manual. Su escolta realizar† una pasada de
+bombardeo rasante normal.
+:Italian
+Aereo@ 2
+Campo d'aviazione@ 3
+Obiettivo X@ Sede di trivellazione del petrolio
+Armi@ GPB1000
+Ora di decollo@ 08:00
+Tempo di volo@ 16 min
+VisibilitÖ@ Buona
+Sembra che gli alleati siano riusciti ad imporsi
+nell'aria, per cui ä giunto il momento di usare
+tattiche di livello medio. Per distruggere questo
+obiettivo, usate la tecnica di bombardamento in
+picchiata, come descritto nel manuale. La vostra
+scorta effettuerÖ un'azione di bombardamento rasente
+normale.
+:Time
+08:00:00
+:Winddir
+20
+:Wind
+5
+:Visibility
+0
+:AirSuper
+:EWR
+8
+:Data
+miss9.dta
+
+

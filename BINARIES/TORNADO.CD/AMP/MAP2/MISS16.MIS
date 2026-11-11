@@ -1,0 +1,94 @@
+:Title
+ADV - Deny CAS
+:FrenchTitle
+ADV - Refuser CAS
+:GermanTitle
+ADV - CAS Verweigerung 
+:SpanishTitle
+ADV - Rechazar CAS
+:ItalianTitle
+ADV - Rifiutare CAS
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target@ Enemy Close-support aircraft 
+Weapons@ Air-to-air   
+Take-off time@ 20:00
+Flight time@ Variable  
+Visibility@ Clear
+Your primary mission is to destroy enemy CAS aircraft
+operating in the vicinity of waypoint C. If you still have
+sufficient weapons and fuel after accomplishing this,
+you may at your discretion make a sweep towards D
+and engage any enemy aircraft encountered in Allied 
+airspace.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible@ Avions de soutien ennemis 
+Armes@ Air-Ö-air   
+Heure de dÇcollage@ 20:00
+DurÇe de vol@ Variable  
+VisibilitÇ@ Bonne
+Votre mission principale est de dÇtruire les avions 
+CAS ennemis prÇsents präs du point C. S'il vous 
+reste suffisamment de munitions et de carburant 
+apräs avoir accompli cette mission, vous pouvez 
+si vous le voulez vous diriger vers le point D et 
+attaquer les avions ennemis rencontrÇs dans 
+l'espace aÇrien alliÇ.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel@ Feindliche Versorgungsmaschinen
+Waffen@ Luft-Luft 
+Startzeit@ 20:00
+Flugdauer@ Variabel
+Sicht@ Klar
+Das primÑre Ziel ist die Zerstîrung feindlicher 
+CAS-Maschinen in der NÑhe von Streckenpunkt C. 
+Wenn danach noch genÅgend Waffen und Brennstoff 
+vorhanden sind, die Richtung von Streckenpunkt 
+D einschlagen und sÑmtliche feindlichen Flugzeuge 
+im alliierten Luftraum angreifen. 
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 4
+Objetivo@ Nave de soporte
+Armas@ Aire aire
+Hora de despegue@ 20:00
+Tiempo de vuelo@ Variable  
+Visibilidad@ Despejado
+La misi¢n principal es destruir una nave de soporte
+aÇreo cercano que est† operando cerca del punto de
+ruta C. Si dispone de suficientes armas y combustible
+para finalizar la misi¢n, se puede virar hacia D e 
+interceptar una nave enemiga en el espacio aÇreo 
+aliado.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 4
+Bersaglio@ Supporto aereo Nemico
+Armi@ Aria-Aria
+Ora del decollo@ 20:00
+Tempo di volo@ Variabile
+VisibilitÖ@ Buona
+La vostra prima missione ä quella di distruggere gli
+aerei CAS nemici nelle vicinanze del punto C. Se avete
+ancora armi sufficienti e benzina disponibile dopo aver
+portato a termine la missione, potete passare attraverso 
+il punto D e affrontare ogni aereo nemico che si trova
+nello spazio aereo alleato.
+:Data
+miss16.dta
+:Time
+20:00:00
+:Winddir
+135
+:Wind
+5
+:Visibility
+0
+:TargetCas
+
+

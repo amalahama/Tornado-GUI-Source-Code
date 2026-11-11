@@ -1,0 +1,101 @@
+:Title
+ADV - Sweep
+:FrenchTitle
+ADV - Balayage
+:GermanTitle
+ADV - R„umung des Luftraumes
+:SpanishTitle
+ADV - Operaci¢n de barrido
+:ItalianTitle
+ADV - Pulizia
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target@ Any enemy aircraft
+Weapons@ Air-to-air
+Take-off time@ 19:00
+Flight time@ Variable
+Visibility@ Light fog             
+Though the Allies have air supremacy, enemy aircraft
+are operating under cover of poor weather conditions.
+Your mission is to sweep enemy rear areas and en-
+gage any targets you find. SAMs are inhibited by poor
+IR visibility, but be careful of AAA if you descend
+below 10000 feet.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible@ Tous les avions ennemis
+Cibles@ Air-…-air
+Heure de d‚collage@ 19:00
+Dur‚e de vol@ Variable
+Visibilit‚@ Brouillard l‚ger
+Bien que les alli‚s aient la supr‚matie a‚rienne, 
+les avions ennemis opŠrent sous couvert de 
+mauvaises conditions atmosph‚riques. Votre mission 
+est de balayer les arriŠres de l'ennemi et d'entrer 
+en combat avec toutes les cibles que vous trouvez. 
+Les SAM sont gˆn‚s par la mauvaise visibilit‚ IR, 
+mais attention aux AAA si vous descendez au 
+dessous de 10.000 pieds.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel@ Feindliche Flugzeuge
+Waffen@ Luft-Luft
+Startzeit@ 19:00
+Flugdauer@ Variabel 
+Sicht@ Leichter Nebel         
+Obwohl die alliierten Truppen den Luftraum 
+beherrschen, machen sich feindliche Flugzeuge die   
+schlechten Wetterbedingungen zunutze. Die Aufgabe 
+besteht darin, die feindliche Nachhut abzusuchen 
+und s„mtliche feindlichen Flugzeuge abzuschieáen. 
+SAM sind durch schlechte IR-Sicht auáer Gefecht 
+gesetzt, beim Abstieg unter 10000 Fuá sollten 
+Sie jedoch mit AAA rechnen. 
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 4
+Objetivo@ Cualquier aeronave enemiga
+Armas@ Aire aire
+Hora de despegue@ 19:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Niebla ligera
+A pesar de la supremac¡a a‚rea de los aliados, la
+aviaci¢n enemiga est  operando amparada por las 
+malas condiciones clim ticas. Su misi¢n consiste
+en eliminar al enemigo de las  reas cercanas a la 
+retaguardia y destruir cualquier objetivo que encuentre
+en la ruta. Los misiles SAM no se pueden utilizar por
+la poca visibilidad IR, tenga cuidado con el fuego
+AA si desciende a menos de 10000 pies.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 4
+Bersaglio@ Ogni aereo Nemico
+Armi@ Aria-aria
+Ora di decollo@ 19:00
+Tempo di volo@ Variabile
+Visibilit…@ Leggera Nebbia
+Anche se gli alleati possiedono la supremazia aerea,
+gli aerei nemici continuano ad operare con la copertura
+del cattivo tempo. La vostra missione Š quella di colpire
+le retrovie nemiche abbattendo ogni aereo che riuscite a
+trovare. I SAM sono neutralizzati dal cattivo tempo, ma
+fate attenzione agli AAA se scendete al di sotto dei
+10000 piedi.
+:Data
+miss18.dta
+:Time
+19:00:00
+:Visibility
+2
+:AirSuper
+:Winddir
+415
+:Wind
+8
+:TargetVehicles
+
+

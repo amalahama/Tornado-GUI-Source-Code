@@ -1,0 +1,124 @@
+:Title
+IDS - TWCU - ALARM
+:FrenchTitle
+IDS - TWCU - ALARM
+:GermanTitle
+IDS - TWCU - ALARM
+:SpanishTitle
+IDS - TWCU - ALARM
+:ItalianTitle
+IDS - TWCU - ALARM
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Air defences (AAA)
+Y@ Air defences (SAM and AAA)
+-@ Air defences (SAM and AAA)
+Weapons @ ALARM 
+Take-off time@ 08:30
+Flight time@ Variable
+Visibility@ Clear
+This mission starts in flight approaching waypoint X.
+Use your first package of 4 ALARM in Direct mode to
+clear a way through the AAA there. Launch package
+Y (2 ALARM, Indirect mode) at waypoint Y, and con-
+tinue far enough towards Y to trigger the defences
+before turning away. Finally, shoot your way through
+waypoint D with the last two ALARM in Direct mode.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ D‚fenses a‚riennes
+Y@ D‚fenses a‚riennes
+-@ D‚fenses a‚riennes
+Armes @ ALARM 
+Heure de d‚collage@ 08:30
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Cette mission d‚marre en vol prŠs du point X. 
+Utilisez votre premier lot de 4 ALARM en mode 
+Direct pour vous frayer un passage dans les AAA. 
+Lancez le lot Y (2 ALARM, mode Indirect) au point 
+Y, et continuez suffisamment loin vers Y pour 
+d‚clencher les d‚fenses avant de rebrousser chemin. 
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Luftschutz (AAA)
+Y@ Luftschutz (SAM und AAA)
+-@ Luftschutz (SAM und AAA)
+Waffen @ ALARM 
+Startzeit@ 08:30
+Flugzeit@ Variabel
+Sicht@ Klar
+Diese Mission beginnt mit dem Anflug an Wendepunkt 
+X. Setzen Sie Ihr erstes Paket an 4 ALARM im 
+Direktmodus ein,  um den Weg durch den AAA dort 
+freizumachen. Paket Y (2 ALARM, indirekter Modus) 
+am Wendepunkt Y ausl”sen und sich weit genug Y 
+n„hern, um den Luftschutz vor dem Abdrehen 
+auszul”sen.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 1
+Objetivo X@ Defensas a‚reas (AAA)
+Y@ Defensas a‚reas (SAM y AAA)
+-@ Defensas a‚reas (SAM y AAA)
+Armas @ ALARM 
+Hora de despegue@ 08:30
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado 
+Esta misi¢n comienza con un vuelo de aproximaci¢n 
+al punto X. Utilice el primer paquete de 4 misiles 
+ALARM en modo directo para despejar el camino a 
+trav‚s de las defensas a‚reas. Lance el paquete Y 
+(2 ALARMs en modo indirecto) en el punto Y, y siga
+hasta Y para desactivar las defensas antes de 
+emprender la retirada.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Difese Aeree (AAA)
+Y@ Difese Aeree (SAM e AAA)
+-@ Difese Aeree (SAM e AAA)
+Armi @ ALARM
+Ora del Decollo@ 08:30
+Durata del Volo@ Variabile
+Visibilit…@ Buona
+Questa missione inizia in volo dirigendosi verso il
+punto di riferimento X. Utilizzate il vostro primo
+gruppo di 4 ALARM nel modo Diretto per aprire un varco
+attraverso gli AAA. Sganciate il gruppo Y (2 ALARM,
+modo Indiretto) al punto di riferimento Y, e continuate
+attraverso il punto Y per colpire le difese prima
+di ritornare indietro.
+:Data
+simu10.dta
+:Time
+08:30:00
+:Wind
+0
+:Winddir
+0
+:Visibility
+0
+:Alarm
+2
+:Airborne
+:AirborneZft
+200
+:AirborneHdg
+456
+:AirborneSpeed
+550
+:AirborneX
+11
+:AirborneY
+17
+:AutoTrack
+:WaypointNum
+3
+:AirSuper
+:TargetAA
+
+

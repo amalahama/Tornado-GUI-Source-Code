@@ -1,0 +1,105 @@
+:Title
+IDS - OCU - Six-Tornado strike
+:FrenchTitle
+IDS - OCU - Offensive Ö six Tornados
+:GermanTitle
+IDS - OCU - Angriff mit sechs Tornados
+:SpanishTitle
+IDS - OCU - Ataque de seis tornados
+:ItalianTitle
+IDS - OCU - Attacco con sei Tornado
+:Description
+Aircraft@ 6
+Airfield@ 1
+Target X@ Industrial unit
+Weapons X@ 1000lb RET
+Take-off time@ 06:00
+Flight time@ 15 min
+Visibility@ Overcast
+This is an example of a multi-aircraft strike mission.
+The six aircraft are divided into pairs, and each pair
+attacks from a different direction. One pair (aircraft
+Echo and Foxtrot) are devoted entirely to defence
+suppression; each launches two indirect ALARM
+attacks to clear the target area and the escape route.
+Make sure you know what speed is planned for each
+leg; you may need to exceed it, but it helps to know
+what to expect.
+:French
+Avions@ 6
+Champs d'aviation@ 1
+Cible X@ UnitÇ industrielle
+Armes X@ 1000lb RET
+Heure de dÇcollage@ 06:00
+DurÇe de vol@ 15 min
+VisibilitÇ@ Couverte
+Voici un exemple de mission offensive Ö plusieurs 
+appareils. Les six avions sont divisÇs en paires. 
+Chaque paire attaque dans une direction diffÇrente. 
+Une paire (Echo et Foxtrot) se consacre exclusivement 
+Ö la suppression des dÇfenses; chacunlance deux 
+ALARM indirects pour dÇgager la zone ciblÇe et 
+l'itinÇraire de sortie. Attention, vous devez connaåtre 
+la vitesse prÇvue pour chaque Çtape.
+:German
+Flugzeuge@ 6
+Flugfeld@ 1
+Ziel X@ Industriegebiet
+Waffen X@ 1000lb RET
+Startzeit@ 06:00
+Flugzeit@ 15 min
+Sicht@ Bedeckt
+Dies ist ein Beispiel fÅr einen Angriffseinsatz mit 
+mehreren Flugzeugen. Die sechs Flugzeuge werden 
+paarweise eingeteilt, und jedes Paar greift aus einer 
+anderen Richtung an. Ein Paar (Flugzeuge Echo und 
+Foxtrot) dienen nur der Verteidigungsabwehr; jedes 
+von ihnen lîst zwei direkte ALARM Angriffe aus, 
+umden Zielbereich und den Fluchtweg freizuhalten. 
+Sie mÅssen genau wissen, welche Geschwindigkeit 
+fÅr jede der Etappen geplant ist.
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 1
+Objetivo X@ Unidad industrial
+Armas X@ 1000lb RET
+Hora de despegue@ 06:00
+Tiempo de vuelo@ 15 min
+Visibilidad@ Nublado 
+Este es un ejemplo de un ataque con aviaci¢n 
+combinada. Los seis cazas est†n divididos de a 
+dos, y cada par ataca desde una direcci¢n diferente. 
+Un par (naves del tipo Echo y Foxtrot) est†n 
+dedicadas exclusivamente a la eliminaci¢n de la 
+defensa; cada uno lanza dos ataques indirectos con 
+misiles ALARM para despejar el †rea del objetivo y 
+la ruta de escape.
+:Italian
+Aerei@ 6
+Campo di aviazione@ 1
+Bersaglio@ UnitÖ Industriale
+Armi X@ 1000 libbre RET
+Ora di decollo@ 06:00
+Durata del volo@ 15 min
+VisibilitÖ@ Coperto
+Questo ä un esempio di una missione con pió aerei.
+I sei velivoli sono divisi in coppie, e ogni coppia
+attacca da direzioni differenti. La prima coppia
+(gli aerei Echo e Foxtrot) hanno il compito di
+sopprimere le difese; ognuno lancia due ALARM indiretti
+per liberare il bersaglio e la rotta di fuga. Siate sicuri
+di sapere la velocitÖ decisa per ogni gruppo; potreste
+doverla superare, ma ä meglio sapere cosa vi aspetta.
+:Data
+simu15.dta
+:Time
+06:00:00
+:Wind
+10
+:Winddir
+123
+:Visibility
+1
+
+
+

@@ -1,0 +1,1203 @@
+{
+  "root_strings_count": 2376,
+  "vsegs": {
+    "1": {
+      "file": "vseg_01.bin",
+      "size": 2711,
+      "strings": [
+        "?&*:"
+      ],
+      "keywords": []
+    },
+    "2": {
+      "file": "vseg_02.bin",
+      "size": 99,
+      "strings": [
+        "DD]M"
+      ],
+      "keywords": []
+    },
+    "3": {
+      "file": "vseg_03.bin",
+      "size": 351,
+      "strings": [],
+      "keywords": []
+    },
+    "4": {
+      "file": "vseg_04.bin",
+      "size": 658,
+      "strings": [],
+      "keywords": []
+    },
+    "5": {
+      "file": "vseg_05.bin",
+      "size": 8264,
+      "strings": [
+        "_^]M",
+        "?:\"%",
+        "?:5,",
+        "?:6+",
+        "?:@+",
+        "?:,+",
+        "pKRS",
+        "p[RP",
+        "pORS",
+        "pSRS",
+        "pWRS",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "6": {
+      "file": "vseg_06.bin",
+      "size": 5875,
+      "strings": [
+        "_^]M"
+      ],
+      "keywords": []
+    },
+    "7": {
+      "file": "vseg_07.bin",
+      "size": 4174,
+      "strings": [
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M"
+      ],
+      "keywords": []
+    },
+    "9": {
+      "file": "vseg_09.bin",
+      "size": 21806,
+      "strings": [
+        "t0RP",
+        "_VRP",
+        "!\"7\"M\"v\"",
+        "?$?$?$?$:$EU",
+        "_^]M",
+        "t%IQ",
+        "&+G ",
+        "WOWPRV",
+        "a'|'",
+        "?$1)",
+        "_^]M",
+        "_^]M",
+        "?$1)",
+        "iaSRP",
+        "t,RP",
+        "/bP1",
+        "tBRP",
+        "ebP1",
+        "PPPP",
+        "/P@P",
+        "PPPP",
+        "/P@P",
+        "PPPP",
+        "/P@P",
+        "PPPP",
+        "PPPP",
+        "/P@P",
+        "HVJcJpJ}JEU",
+        "K#KEU",
+        "DD]M"
+      ],
+      "keywords": []
+    },
+    "10": {
+      "file": "vseg_10.bin",
+      "size": 9521,
+      "strings": [
+        "},SQHP",
+        "},HPQV"
+      ],
+      "keywords": []
+    },
+    "11": {
+      "file": "vseg_11.bin",
+      "size": 2554,
+      "strings": [
+        "ePVW",
+        "ePVW",
+        "DD_^"
+      ],
+      "keywords": []
+    },
+    "13": {
+      "file": "vseg_13.bin",
+      "size": 4271,
+      "strings": [
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "u*9N",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "t*9N",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "14": {
+      "file": "vseg_14.bin",
+      "size": 1484,
+      "strings": [],
+      "keywords": []
+    },
+    "15": {
+      "file": "vseg_15.bin",
+      "size": 276,
+      "strings": [
+        "QQRP",
+        "QQRP"
+      ],
+      "keywords": []
+    },
+    "16": {
+      "file": "vseg_16.bin",
+      "size": 998,
+      "strings": [
+        "?Hs ",
+        "$aDD]M",
+        "?Hs "
+      ],
+      "keywords": []
+    },
+    "17": {
+      "file": "vseg_17.bin",
+      "size": 421,
+      "strings": [],
+      "keywords": []
+    },
+    "18": {
+      "file": "vseg_18.bin",
+      "size": 5410,
+      "strings": [
+        "_^]M",
+        "t(PP",
+        "VSRQP",
+        "whSRP",
+        "hSRP"
+      ],
+      "keywords": []
+    },
+    "19": {
+      "file": "vseg_19.bin",
+      "size": 6020,
+      "strings": [],
+      "keywords": []
+    },
+    "20": {
+      "file": "vseg_20.bin",
+      "size": 1535,
+      "strings": [],
+      "keywords": []
+    },
+    "21": {
+      "file": "vseg_21.bin",
+      "size": 1093,
+      "strings": [],
+      "keywords": []
+    },
+    "23": {
+      "file": "vseg_23.bin",
+      "size": 1169,
+      "strings": [
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "24": {
+      "file": "vseg_24.bin",
+      "size": 22455,
+      "strings": [
+        "tVW1",
+        "lPVW",
+        "lPVW",
+        "lSVW",
+        "DD_^",
+        "li@P",
+        "7&+D",
+        "DD_^",
+        "DD_^",
+        "DD_^",
+        "_^]M",
+        "_^]M",
+        "t,;F",
+        "t,;F",
+        "_^]M",
+        "_^]M",
+        "}K;F",
+        "}K;F",
+        "_^]M",
+        "_^]M",
+        "}x;F",
+        "}s;F",
+        "}x;F",
+        "}s;F",
+        "}w;F",
+        "}r;F",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "}#;F",
+        "}#;F",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "T*T8TFTTTEU",
+        "U%UJUaUxU"
+      ],
+      "keywords": []
+    },
+    "25": {
+      "file": "vseg_25.bin",
+      "size": 25328,
+      "strings": [
+        "nSVP",
+        "oSVQ",
+        "oSVP",
+        "oSVP",
+        "HS@P",
+        "+oSVQ",
+        "8oSVP",
+        "DoSVP",
+        "PoSVP",
+        "dPPQ",
+        "_^]M",
+        "t^9F",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "?&`A",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "Dara",
+        "a)bVb"
+      ],
+      "keywords": []
+    },
+    "26": {
+      "file": "vseg_26.bin",
+      "size": 1904,
+      "strings": [
+        "!PSQR",
+        "PSQR",
+        "PSQR",
+        "!PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "!PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "27": {
+      "file": "vseg_27.bin",
+      "size": 25504,
+      "strings": [
+        "QQRP",
+        "@t11",
+        "P%P%P%P%P%P%P%\"%\"%\"%\"%\"%\"%P%P%P%.%P%P%P%P%P%P%P%P%P%P%:%:%:%:%:%:%P%P%P%F%P%P%P%P%P%EU",
+        "<Ct9<Dt5<Et1",
+        "%(%(%(%(%(%(8(K(^(^(^(^(^(q(q(q(q(q(q(q(",
+        ")j)j)j)",
+        ")|)|)j)j)j)|)|)|)j)j)j)j)j)j)j)j)j)",
+        ")X)X)X)",
+        ")E)E)E)E)E)E)E)",
+        "(2)2)2)2)EU",
+        "wtP1",
+        "DD]M",
+        "?,.b",
+        "?$1)",
+        "4v5v5v5v5",
+        "4v5v5",
+        "4v5v5v5",
+        "4v5v5v5",
+        "4B5B5v5v5v5B5v5v5v5B5v5v5B5v5B5B5B5B5v5v5B5B5v5B5v5B5B5v5v5B5B5B5B5B5B5B5B5B5B5B5B5B5B5B5B5B5",
+        "56666",
+        "566666666666666",
+        "56666",
+        "66666",
+        "666666666",
+        "66666",
+        "66666",
+        "6oBDBQBQBQB",
+        "QQRP",
+        "VWRQ",
+        "THhJTHhJTHhJTHhJpIhJTHEU",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "DD^]M",
+        "V'W'WbWbW",
+        "&9G&t",
+        "DV)F",
+        "GR)F"
+      ],
+      "keywords": []
+    },
+    "29": {
+      "file": "vseg_29.bin",
+      "size": 14226,
+      "strings": [
+        "4&+D",
+        "y(9F",
+        "4;6XZt",
+        "4;6XZt",
+        "4;6XZt",
+        "4;6XZt",
+        "4;6XZt",
+        "4;6XZt",
+        "4;6XZt",
+        "4;6XZt",
+        "4;6XZuK",
+        "DD^]M",
+        "PSQR",
+        "\"_\"@)",
+        ")H*y+A-"
+      ],
+      "keywords": []
+    },
+    "30": {
+      "file": "vseg_30.bin",
+      "size": 2904,
+      "strings": [
+        "4&+D",
+        "NVW1",
+        "PSQR",
+        "DD^]M"
+      ],
+      "keywords": []
+    },
+    "31": {
+      "file": "vseg_31.bin",
+      "size": 17882,
+      "strings": [
+        "7PHP",
+        "_^]M",
+        "_^]M",
+        "P&+G ",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "P&+G ",
+        "K#K#K#",
+        " K#K#K#K#K#K#K#K#K#EU",
+        "_^]M",
+        "_^]M",
+        "_^]M",
+        "b(b(j(j(r(r(z(z(",
+        "(z(z(r(r(j(j(EU",
+        "_^]M",
+        "=@8r",
+        "=`5r",
+        "=`Tr",
+        "=@8r",
+        "=`5r",
+        "=`Tr",
+        "nVW1",
+        "QAQQP",
+        "P@PP",
+        "QAQQP",
+        "QQVP",
+        "DD_^]M",
+        "QQAQP",
+        "DD_^]M",
+        "QQAQP",
+        "DD_^",
+        "QAQQP",
+        "_^]M",
+        "DD]M",
+        "sBsBsBsBsBsBsBsBsBEU"
+      ],
+      "keywords": []
+    },
+    "33": {
+      "file": "vseg_33.bin",
+      "size": 454,
+      "strings": [
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "34": {
+      "file": "vseg_34.bin",
+      "size": 8220,
+      "strings": [
+        " } WP"
+      ],
+      "keywords": []
+    },
+    "35": {
+      "file": "vseg_35.bin",
+      "size": 1666,
+      "strings": [
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "36": {
+      "file": "vseg_36.bin",
+      "size": 11907,
+      "strings": [
+        "WSRP",
+        "$_^]M",
+        "SRPW",
+        "dPPW",
+        "?:,%",
+        "<PHP",
+        "DD_^]M",
+        "VFVVS",
+        "VRPV",
+        "_^]M"
+      ],
+      "keywords": []
+    },
+    "37": {
+      "file": "vseg_37.bin",
+      "size": 532,
+      "strings": [],
+      "keywords": []
+    },
+    "38": {
+      "file": "vseg_38.bin",
+      "size": 16901,
+      "strings": [
+        "pKRP",
+        "p[QS",
+        "pORV",
+        "pSRS",
+        "pWRS",
+        "?\"n\"",
+        "\")#W#",
+        "&%&%&2&2&?&?&?&?&?&?&?&?&?&?&2&2&%&%&",
+        "QQRP",
+        ";%;2;?;L;Y;",
+        ";)<X<",
+        "QQRP",
+        "hVW1"
+      ],
+      "keywords": []
+    },
+    "39": {
+      "file": "vseg_39.bin",
+      "size": 11140,
+      "strings": [
+        "DDWV1",
+        "PVW1",
+        "DD_^",
+        "9PHP",
+        "_^]M",
+        "QPIQ",
+        "QPIQ",
+        "QPIQ",
+        "QPIQ",
+        "QPIQ",
+        "QPIQ",
+        "QPAQ",
+        "QPAQ",
+        "QPAQ",
+        "QPAQ"
+      ],
+      "keywords": []
+    },
+    "40": {
+      "file": "vseg_40.bin",
+      "size": 1733,
+      "strings": [],
+      "keywords": []
+    },
+    "41": {
+      "file": "vseg_41.bin",
+      "size": 1140,
+      "strings": [
+        "_^]M",
+        "x:= ",
+        "x:= "
+      ],
+      "keywords": []
+    },
+    "42": {
+      "file": "vseg_42.bin",
+      "size": 4081,
+      "strings": [
+        "PQ@PQ",
+        "_^]M",
+        "_^]M"
+      ],
+      "keywords": []
+    },
+    "43": {
+      "file": "vseg_43.bin",
+      "size": 245,
+      "strings": [
+        "_^]M"
+      ],
+      "keywords": []
+    },
+    "44": {
+      "file": "vseg_44.bin",
+      "size": 25295,
+      "strings": [
+        "_^]M",
+        "XZu#",
+        "XZu#",
+        "XZu#",
+        "XZu#",
+        "XZu#",
+        "XZu#",
+        "XZu#",
+        "XZu#",
+        "'y-d6",
+        "QAQP",
+        "W@PP",
+        "RSWQ",
+        "RSWQ",
+        "RPPQ",
+        "_^]M",
+        "5CMCeC}C",
+        "D4DJD`DvD",
+        "_^]M"
+      ],
+      "keywords": []
+    },
+    "45": {
+      "file": "vseg_45.bin",
+      "size": 75,
+      "strings": [],
+      "keywords": []
+    },
+    "46": {
+      "file": "vseg_46.bin",
+      "size": 646,
+      "strings": [],
+      "keywords": []
+    },
+    "47": {
+      "file": "vseg_47.bin",
+      "size": 3380,
+      "strings": [],
+      "keywords": []
+    },
+    "48": {
+      "file": "vseg_48.bin",
+      "size": 8002,
+      "strings": [
+        "fVW_^",
+        "EdZ;",
+        "GdPR",
+        "ZX&+Dd&",
+        "GdPR",
+        "dZX&+",
+        "EdZ;",
+        "GdPR",
+        "ZX&+Dd&",
+        "EdZ;",
+        "GdPR",
+        "ZX&+Dd&",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "50": {
+      "file": "vseg_50.bin",
+      "size": 14856,
+      "strings": [
+        "_^]M",
+        "_^]M",
+        " }SP",
+        "\"VW1",
+        "ug_^",
+        "uG_^",
+        "u'_^",
+        "hVW1",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "0\"0,070A0EU"
+      ],
+      "keywords": []
+    },
+    "51": {
+      "file": "vseg_51.bin",
+      "size": 15813,
+      "strings": [
+        "_^]M",
+        "_^]M",
+        "@}SP",
+        "um_^",
+        "uK_^",
+        "u)_^",
+        "RVW1",
+        "X&+G",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "8)858B8N8EU"
+      ],
+      "keywords": []
+    },
+    "52": {
+      "file": "vseg_52.bin",
+      "size": 1714,
+      "strings": [
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "53": {
+      "file": "vseg_53.bin",
+      "size": 9358,
+      "strings": [
+        "DD^]M",
+        "DD^]M",
+        "s=+F"
+      ],
+      "keywords": []
+    },
+    "54": {
+      "file": "vseg_54.bin",
+      "size": 2031,
+      "strings": [
+        "_^]M",
+        "_^]M"
+      ],
+      "keywords": []
+    },
+    "55": {
+      "file": "vseg_55.bin",
+      "size": 5624,
+      "strings": [
+        "?&`A",
+        "?$1)1",
+        "n6DD",
+        "\"|3=X",
+        "|[=X"
+      ],
+      "keywords": []
+    },
+    "56": {
+      "file": "vseg_56.bin",
+      "size": 1497,
+      "strings": [],
+      "keywords": []
+    },
+    "57": {
+      "file": "vseg_57.bin",
+      "size": 1101,
+      "strings": [
+        "'PSV",
+        "<PRV",
+        "RBRVWP",
+        "PRSV",
+        "'PRV",
+        "<PRV",
+        "OQPV",
+        "_^]M",
+        "DD]M",
+        "DD]M",
+        "DD]M",
+        "DD]M",
+        "DD]M",
+        "DD]M"
+      ],
+      "keywords": []
+    },
+    "58": {
+      "file": "vseg_58.bin",
+      "size": 13598,
+      "strings": [
+        "X&+G",
+        "PSQR",
+        "7PHP",
+        "7PHP",
+        "7PHP",
+        "9PHP",
+        "+PHP",
+        "\"PHPHPHPHP",
+        "?PHPHP",
+        "KPHPHPHPHPHPHPHP",
+        "7PHP",
+        "7PHP",
+        "9PHP",
+        "PSQR",
+        "PSQR",
+        "&'&4&A&N&",
+        "&[&h&u&EU",
+        ")%)=)U)m)",
+        "*D*[*r*EU",
+        "QPWV",
+        "?IS ",
+        "?IS ",
+        "/6/P/",
+        "3&3@3Z3EU"
+      ],
+      "keywords": []
+    },
+    "59": {
+      "file": "vseg_59.bin",
+      "size": 4713,
+      "strings": [
+        "DD_^",
+        "7&+D",
+        "DD_^",
+        "DD_^",
+        "_^]M",
+        "_^]M",
+        "PPWV@P",
+        "PPWVP"
+      ],
+      "keywords": []
+    },
+    "60": {
+      "file": "vseg_60.bin",
+      "size": 5275,
+      "strings": [
+        "PPIQ",
+        "DD_^",
+        "?,L`",
+        "?,x^"
+      ],
+      "keywords": []
+    },
+    "61": {
+      "file": "vseg_61.bin",
+      "size": 3994,
+      "strings": [
+        "$VW1",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "62": {
+      "file": "vseg_62.bin",
+      "size": 6650,
+      "strings": [
+        "GdPR",
+        "ZX&+Dd&",
+        "GdPR",
+        "ZX&+Dd&",
+        "ZX&+D",
+        "GdPR",
+        "ZX&+Gd&",
+        "GdPR",
+        "ZX&+Gd&",
+        "sfRP",
+        "vdRP",
+        "GdPR",
+        "ZX&+Dd&",
+        "GdPR",
+        "ZX&+Dd&",
+        "GdPR",
+        "ZX&+Dd&",
+        "GdPR",
+        "ZX&+Dd&",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "GdPR",
+        "ZX&+Dd&",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "63": {
+      "file": "vseg_63.bin",
+      "size": 2576,
+      "strings": [
+        "DDOWV"
+      ],
+      "keywords": []
+    },
+    "66": {
+      "file": "vseg_66.bin",
+      "size": 4262,
+      "strings": [
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "s8z6",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "GtPR"
+      ],
+      "keywords": []
+    },
+    "67": {
+      "file": "vseg_67.bin",
+      "size": 99,
+      "strings": [],
+      "keywords": []
+    },
+    "68": {
+      "file": "vseg_68.bin",
+      "size": 5249,
+      "strings": [
+        "u19^",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "69": {
+      "file": "vseg_69.bin",
+      "size": 23481,
+      "strings": [
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "L$ZX",
+        "-~H=",
+        "&9G\"u",
+        "pVW1",
+        "S@PV",
+        "SW@PV",
+        "S@PV",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "&9G&t21",
+        "xVW1",
+        "KPQW",
+        "pSVW",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "_^]M",
+        "_^]M",
+        ">7>d>",
+        "+?+?X?",
+        "QVAQ",
+        "_^]M",
+        "QPAQ",
+        "QVAQ",
+        "_^]M",
+        "GRHcGEU",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "SSaS",
+        "oU|U",
+        "DD_^"
+      ],
+      "keywords": []
+    },
+    "70": {
+      "file": "vseg_70.bin",
+      "size": 4578,
+      "strings": [
+        "(RRQ",
+        "G.PR",
+        "?IS ",
+        "?Ij\"",
+        "rLPR",
+        "_^]M"
+      ],
+      "keywords": []
+    },
+    "71": {
+      "file": "vseg_71.bin",
+      "size": 2599,
+      "strings": [],
+      "keywords": []
+    },
+    "72": {
+      "file": "vseg_72.bin",
+      "size": 9059,
+      "strings": [
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "GFP&",
+        "PSQR",
+        "PSQR",
+        "G.PR",
+        "G2PR",
+        "G.PR",
+        "G2PR",
+        "G.PR",
+        "G2PR",
+        "?I2 ",
+        "~CHP",
+        "QSPVW",
+        "_^]M",
+        "t)RP",
+        "t)RP"
+      ],
+      "keywords": []
+    },
+    "73": {
+      "file": "vseg_73.bin",
+      "size": 8960,
+      "strings": [
+        "Gx_^",
+        "_^]M",
+        "_^]M",
+        "G&_^]M",
+        "G*_^]M",
+        "G\"_^]M",
+        "GN_^",
+        "_^]M",
+        "&9O4|",
+        "&9w2r",
+        "_^]M",
+        "_^]M",
+        "_N+^",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR",
+        "PSQR"
+      ],
+      "keywords": []
+    },
+    "74": {
+      "file": "vseg_74.bin",
+      "size": 14664,
+      "strings": [
+        "DDWV",
+        "u!_^"
+      ],
+      "keywords": []
+    },
+    "75": {
+      "file": "vseg_75.bin",
+      "size": 864,
+      "strings": [],
+      "keywords": []
+    }
+  }
+}

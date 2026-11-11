@@ -1,0 +1,91 @@
+:Title
+ADV - CAP on top
+:FrenchTitle
+ADV - CAP en altitude
+:GermanTitle
+ADV - CAP Åber Wolkendecke
+:SpanishTitle
+ADV - CAP sobre el techo de nubes
+:ItalianTitle
+ADV - CAP in altitudine
+:Description
+Aircraft@ 1
+Airfield@ 3  
+Target@ Enemy aircraft     
+Weapons@ Air-to-air     
+Take-off time@ 14:45
+Flight time@ Variable
+Visibility@ Overcast
+Your mission is to fly CAP above the cloud layer and
+wait for intruding Floggers. Try to avoid becoming in-
+volved in combat with other enemy aircraft. Remember
+that Sidewinders will not lock on or track through the
+cloud layer.
+:French
+Avions@ 1
+Champs d'aviation@ 3  
+Cible@ Avions ennemis     
+Armes@ Air-Ö-air     
+Heure de dÇcollage@ 14:45
+DurÇe de vol@ Variable
+VisibilitÇ@ Couverte
+Votre mission est de voler CAP au dessus de la 
+couche de nuages et d'attendre les Floggers intrus. 
+Essayez d'Çviter d'entrer en combat avec d'autres 
+avions ennemis. N'oubliez pas que Sidewinders ne 
+suivront pas une cible Ö travers la couche de 
+nuages.
+:German
+Flugzeug@ 1
+Flugplatz@ 3  
+Ziel@ Feindliche Flugzeuge     
+Waffen@ Luft-Luft     
+Startzeit@ 14:45
+Flugdauer@ Variabel
+Sicht@ Bewîlkt
+Die Aufgabe besteht darin, CAP oberhalb der 
+Wolkendecke zu fliegen und eindringenden Floggers 
+aufzulauern. Direkte Kampfhandlungen mit anderen 
+Flugzeugen vermeiden. Nicht vergessen, da· die 
+Koppelung der Sidewinders durch die Wolkendecke 
+nicht mîglich ist und die Verfolgung nicht 
+aufgenommen werden kann.  
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 3  
+Objetivo@ Aviaci¢n enemiga
+Armas@ Aire aire
+Hora de despegue@ 14:45
+Tiempo de vuelo@ Variable
+Visibilidad@ Nublado
+Su misi¢n es volar el CAP por encima de las nubes y 
+esperar a los Floggers del enemigo. Evite el combate
+con otras aeronaves enemigas. Recuerde que los
+Sidewinders no lo aseguran en, o cuando hay una 
+capa de nubes.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 3
+Bersaglio@ Aereo Nemico
+Armi@ Aria-Aria
+Ora del decollo@ 14:45
+Tempo di Volo@ Variabile
+VisibilitÖ@ Coperto
+La vostra missione ä quella di volare in modo CAP sopra
+le nuvole e aspettare l'arrivo di aerei nemici. Cercate
+di evitare di entrare in combattimento con altri aerei
+nemici. Ricordatevi che i Sidewinders non sono in grado
+di agganciare il bersaglio attraverso le nuvole.
+:Data
+miss15.dta
+:Time
+14:45:00
+:Visibility
+1
+:Wind
+5
+:Winddir
+350
+:TargetStrike
+
+

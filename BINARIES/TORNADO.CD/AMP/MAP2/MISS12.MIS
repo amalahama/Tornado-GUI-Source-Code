@@ -1,0 +1,106 @@
+:Title
+IDS - Command bunkers
+:FrenchTitle
+IDS - Bunkers de contrìle
+:GermanTitle
+IDS - Kommandobunker
+:SpanishTitle
+IDS - Refugio de comandos
+:ItalianTitle
+IDS - Bunker di Comando
+:Description
+Aircraft@ 1
+Airfield@ 2
+Target X@ Bunker
+Y@ Bunker 
+Weapons X@ 1000lb GPB
+Y@ 1000lb GPB
+Take-off time@ 16:15
+Flight time@ 19 min
+Visibility@ Light fog
+This is a solo strike against two command bunkers.
+Poor visibility provides protection from IR SAMs, but
+be prepared for AAA activity. To minimise EWR ex-
+posure, you will approach each target in terrain
+following mode at 200 feet, then pop up to attack.
+ALARM is fitted for defence suppression.
+:French
+Avion@ 1
+Champ d'aviation@ 2
+Cible X@ Bunker
+Y@ Bunker 
+Armes X@ 1000lb GPB
+Y@ 1000lb GPB
+Heure de dÇcollage@ 16:15
+DurÇe de vol@ 19 min
+VisibilitÇ@ LÇger brouillard
+Attaque en solo contre deux bunkers de contrìle. 
+GrÉce Ö la mauvaise visibilitÇ vous serez protÇgÇ 
+contre deux SAM IR, mais attention Ö l'activitÇ AAA. 
+Pour minimiser votre exposition au EWR, vous vous 
+approcherez de chaque cible en mode suivi de terrain 
+Ö 200 pieds, puis vous monterez pour attaquer. Un 
+ALARM est installÇ pour suppression des dÇfenses.
+:German
+Flugzeug@ 1
+Flugplatz@ 2
+Ziel X@ Bunker
+Y@ Bunker 
+Waffen X@ 1000lb GPB
+Y@ 1000lb GPB
+Startzeit@ 16:15
+Flugdauer@ 19 Min.
+Sicht@ Leichter Nebel
+Einzelangriff auf zwei Kommandobunker. Die schlechte 
+Sicht schÅtzt vor IR SAM, jedoch ist mit AAA 
+AktivitÑten zu rechnen.Um die EWR-Erfassung gering 
+zu halten, jedes Ziel in Tiefflughîhe bei 200 Fu· 
+anfliegen und zum Angriff die Maschine hochziehen. 
+Zur VerteidigungsunterdrÅckung stehen ALARM-
+Missiles zur VerfÅgung.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 2
+Objetivo X@ Refugio 
+Y@ Refugio 
+Armas X@ 1000lb GPB
+Y@ 1000lb GPB
+Hora de despegue@ 16:15
+Tiempo de vuelo@ 19 min
+Visibilidad@ Niebla ligera
+Esta es una misi¢n de ataque individual contra dos
+refugios de comandos. La poca visibilidad ofrece
+protecci¢n contra los misiles IR SAM, pero hay que
+estar preparado para la actividad antiaÇrea. Para
+minimizar la exposici¢n EWR, los objetivos deben
+accederse a 200 pies siguiendo el procedimiento,
+luego se asciende para atacar.
+:Italian
+Aereo@ 1
+Campi d'aviazione@ 2
+Bersaglio X@ Bunker
+Y@ Bunker
+Armi X@ 1000 libbre GPB
+Y@ 1000 libbre GPB
+Ora del decollo@ 16:15
+Tempo di volo@ 19 min
+VisibilitÖ@ Nebbia leggera
+Questa ä una missione solitaria contro due bunker.
+La bassa visibilitÖ fornisce le difese contro i SAM IR,
+ma state attenti all'attivitÖ da parte degli AAA. Per
+minimizzare l'esposizione all'EWR, vi avvicinerete a
+ogni bersaglio seguendo il terreno all'altezza di 200
+piedi, per poi alzarvi per attaccare. Per distruggere
+le difese sono disponibili gli ALARM.
+:Data
+miss12.dta
+:Time
+16:15:00
+:Visibility
+2
+:Awacs
+8,2
+:Alarm
+2
+
+

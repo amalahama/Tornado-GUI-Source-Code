@@ -1,0 +1,94 @@
+:Title
+IDS - Cross-wind landing practice
+:FrenchTitle
+IDS - Aterrissage par vent latÇral
+:GermanTitle
+IDS - LandeÅbung bei Seitenwind
+:SpanishTitle
+IDS - Aterrizaje con vientos cruzados
+:ItalianTitle
+IDS - Pratica d'Atterragio con vento laterale
+:Description
+Aircraft@ 1
+Airfield@ 1
+Objective@ Landing practice with crosswind
+Take-off time@ 13:00
+Flight time@ Variable
+Visibility@ Clear
+This is exactly like the first landing practice exercise,
+but with a crosswind from 180 degrees, gusting to
+10 knots. Advice on cross-winds can be found in
+Chapter 8 of the manual (Advanced Flying Training).
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Objectif@ Aterrissage par vent latÇral
+Heure de dÇcollage@ 13:00
+DurÇe de vol@ Variable
+VisibilitÇ@ Bonne
+Exactement la màme chose que le premier 
+entraånement Ö l'atterrissage, mais avec un vent 
+latÇral Ö 180 degrÇs, avec des rafales jusqu'Ö 
+10 noeuds. Vous trouverez des conseils sur les 
+vents latÇraux au Chapitre 8 du manuel 
+(Perfectionnement au vol).
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ LandeÅbung bei Seitenwind
+Startzeit@ 13:00
+Flugzeit@ Variabel
+Sicht@ Klar
+Diese öbung ist genau wie die erste LandeÅbung, 
+aber mit einem Seitenwind aus 180 Grad und einer 
+StÑrke von 10 Knoten. Tips zum Landen bei 
+Seitenwind kînnen Sie in Kapitel 8 des Handbuchs 
+finden (Flugtraining fÅr Fortgeschrittene).
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Aterrizaje con vientos cruzados
+Hora de despegue@ 13:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+Es exactamente lo mismo que el primer ejercicio de 
+aterri-zaje pero con vientos cruzados a partir de 
+180 grados, en r†fagas de 10 nudos. Las 
+recomendaciones para situaciones con vientos 
+cruzados se encuentran en el cap°tulo 8 del 
+manual (pr†cticas avanzadas de vuelo).
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Obbiettivo@ Atterragio con vento laterale
+Ora del decollo@ 13:00
+Tempo di volo@ Variabile
+VisibilitÖ@ Buona
+Questa missione ä identica al primo esercizio di atter-
+raggio, ma con vento laterale in direzione 180 gradi,
+a una velocitÖ di 10 nodi. Consigli sul vento laterale
+si possono trovare nel capitolo 8 del manuale.
+:Data
+simu4.dta
+:Time
+13:00:00
+:Wind
+10
+:Winddir
+256
+:Visibility
+0
+:Airborne
+:AirborneZft
+4000
+:AirborneHdg
+384
+:AirborneSpeed
+450
+:AirborneX
+21
+:AirborneY
+16
+
+
+

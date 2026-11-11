@@ -1,0 +1,106 @@
+:Title
+ADV - Deny CAS
+:FrenchTitle
+ADV - Refuser CAS
+:GermanTitle
+ADV - CAS Verweigerung
+:SpanishTitle
+ADV - Rechazar CAS
+:ItalianTitle
+ADV - Eliminare CAS
+:Description
+Aircraft@ 1
+Airfield@ 3
+Target@ Enemy CAS aircraft
+Weapons@ Air-to-air   
+Take-off time@ 10:00
+Flight time@ Variable
+Visibility@ Clear
+The Allies have achieved air superiority, and your
+mission is to wipe out as many close support aircraft
+and battlefield helicopters as you can find. Two Su-25
+are believed to be operating in the area of waypoint
+C, but you may need to scout east along the front line
+to find the Hinds. Enemy AAA and SAM defences are 
+still active and dangerous, so be careful if you 
+descend below 16000 feet.
+:French
+Avions@ 1
+Champs d'aviation@ 3
+Cible@ Avions CAS ennemis
+Armes@ Air-Ö-air   
+Heure de dÇcollage@ 10:00
+DurÇe de vol@ Variable
+VisibilitÇ@ Bonne
+Les alliÇs ont obtenu la supÇrioritÇ aÇrienne et 
+votre mission est de supprimer autant d'avions de 
+soutien et d'hÇlicoptäres de champ de bataille que 
+possible. On pense que deux Su-25 fonctionnent 
+autour du point C, mais il se peut que vous ayez 
+Ö chercher le long du front pour trouver les Hinds. 
+Les dÇfenses AAA et SAM de l'ennemi sont toujours 
+actives et dangereuses, alors attention si vous 
+descendez au dessous de 16000 pieds.
+:German
+Flugzeug@ 1
+Flugplatz@ 3
+Ziel@ Feindliche CAS-Maschine
+Waffen@ Luft-Luft  
+Startzeit@ 10:00
+Flugdauer@ Variabel
+Sicht@ Klar
+Die alliierten Truppen beherrschen den Luftraum
+und die Aufgabe besteht darin, soviele 
+Versorgungsflugzeuge und Schlachtfeld-Helikopter 
+wie mîglich zu vernichten. Zwei Su-25 operieren 
+mîglicherweise im Bereich von Streckenpunkt C,
+um die Hinds aufzuspÅren ist eventuell ein 
+AufklÑrungsflug nach Osten entlang der Front 
+vorzunehmen.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 3
+Objetivo@ Aviaci¢n enemiga CAS 
+Armas@ Aire aire
+Hora de despegue@ 10:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+Los aliados han logrado la superioridad aÇrea y la
+misi¢n consiste en eliminar tanto como sea posible la 
+aviaci¢n de soporte cercana y los helic¢pteros del 
+campo de batalla que se puedan encontrar. Se cree 
+que hay dos Su-25 C en operaci¢n en el †rea del punto 
+C, pero debe explorarse el este a travÇs de la l°nea 
+del frente para detectar los Hinds. Las defensas AAA y 
+SAM del enemigo est†n activas y son peligrosas, 
+tenga cuidado si desciende a menos de 16000 pies.
+:Italian
+Aereo@ 1
+Campi d'aviazione@ 3
+BErsaglio@ Aerei nemici CAS
+Armi@ Aria-Aria
+Ora del decollo@ 10:00
+Tempo di Volo@ Variabile
+VisibilitÖ@ Buona
+Gli Alleati hanno raggiunto la superioritÖ aerea, e la
+vostra missione ä quella di spazzare i cieli dalla
+presenza di aerei nemici di supporto ravvicinato e dagli
+elicotteri da battaglia. Si ritiene che due Su-25 operino
+nella zona del punto C, ma dovrete cercare a est lungo la
+linea del fronte per trovare gli Hinds. Sam e AAA nemici
+sono sempre attivi e pericolosi, quindi state attenti
+se scendete sotto i 16000 piedi.
+:Data
+miss17.dta
+:Time
+10:00:00
+:Winddir
+390
+:Wind
+7
+:Visibility
+0
+:AirSuper
+:TargetCas
+
+

@@ -1,0 +1,91 @@
+:Title
+IDS - Solo train station attack
+:FrenchTitle
+IDS - Attaque d'une gare en solo
+:GermanTitle
+IDS - Einzelangriff auf Bahnhof
+:SpanishTitle
+IDS - Ataque individual a la estaci¢n del tren
+:ItalianTitle
+IDS - Attacco solitario a Stazione Ferroviaria
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target X@ Train station   
+Weapons X@ 1000lb GPB loft
+Take-off time@ 20:00
+Flight time@ 20 min
+Visibility@ Clear 
+This is a single-aircraft strike mission against a train
+station important to the enemy logistic system. It is
+planned as a loft attack, and four ALARM are loaded
+for defence suppression en route.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible X@ Gare ferroviaire   
+Armes X@ 1000lb GPB loft
+Heure de dÇcollage@ 20:00
+DurÇe de vol@ 20 min
+VisibilitÇ@ Bonne 
+
+Une mission d'attaque en solo contre une gare 
+ferroviaire importante pour le systäme de logisique 
+de l'ennemi. PrÇvue comme attaque en montÇe et
+vous avez quatre ALARM pour supprimer les dÇfenses
+en route.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel X@ Bahnhof
+Waffen X@ 1000lb GPB Loft
+Startzeit@ 20:00
+Flugdauer@ 20 Min.
+Sicht@ Klar 
+Hierbei handelt es sich um einen Einzel-Luftangriff 
+auf einen Bahnhof, der fÅr die feindlichen Truppen 
+von logistischer Bedeutung ist. Geplant ist ein 
+Bogenabwurf-Angriff . An Bord befinden sich vier 
+ALARM-Missiles zur VerteidigungsunterdrÅckung.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 4
+Objetivo X@ Estaci¢n del tren
+Armas X@ 1000lb GPB de altura
+Hora de despegue@ 20:00
+Tiempo de vuelo@ 20 min
+Visibilidad@ Despejado
+Este es un ataque aÇreo individual contra una 
+estaci¢n del ferrocarril que es muy importante para 
+el sistema log°stico del enemigo. Est† planificado 
+como un ataque de altura, se dispone de cuatro 
+ALARMs para la eliminaci¢n de defensas en la ruta.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 4
+Bersaglio X@ Stazione Ferroviaria
+Armi X@ 1000 libbre GPB
+Ora del decollo@ 20:00
+Tempo di volo@ 20 min
+VisibilitÖ@ Buona
+Questa missione ä un attacco solitario contro una
+stazione ferroviaria importante per il sistema logistico
+nemico. E' stato preparato come un attacco a parabola,
+e quattro ALARM sono stati caricati per distruggere le
+difese a terra.
+:Data
+miss8.dta
+:Time
+20:00:00
+:Winddir
+460
+:Wind
+10
+:Visibility
+0
+:Alarm
+4
+
+
+
+

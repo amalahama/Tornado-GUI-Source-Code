@@ -1,0 +1,105 @@
+:Title
+IDS - TV network headquarters
+:FrenchTitle
+IDS - Siäge du rÇseau TV
+:GermanTitle
+IDS - TV-Hauptquartier
+:SpanishTitle
+IDS - Oficinas centrales de la red de TV 
+:ItalianTitle
+IDS - Sede della TV
+:Description
+Aircraft@ 2
+Airfield@ 1
+Target X@ AA defences
+Y@ HQ building
+Weapons X@ ALARM
+Y@ 1000lb GPB
+Take-off time@ 14:00
+Flight time@ 21 min 
+Visibility@ Overcast             
+In an experimental attack on enemy morale and politi-
+cal control, you are tasked with a deep strike mission
+to destroy the strongly defended TV network head-
+quarters. Aircraft Bravo provides defence suppression
+and corridor clearance, supported by Alpha's indirect
+ALARM launch at target X.
+:French
+Avions@ 2
+Champs d'aviation@ 1
+Cible X@ DÇfenses AA
+Y@ BÉtiment du siäge
+Armes X@ ALARM
+Y@ 1000lb GPB
+Heure de dÇcollage@ 14:00
+DurÇe de vol@ 21 min 
+VisibilitÇ@ Couverte
+Dans le cadre d'une attaque expÇrimentale sur le 
+moral de l'ennemi et le contrìle politique, on vous 
+confie une grosse mission offensive qui dÇtruira le 
+siäge du rÇseau TV extràmement bien dÇfendu. 
+L'avion Bravo supprime les dÇfenses et dÇgage un 
+couloir, avec le soutien d'Alpha qui lance 
+indirectement un ALARM sur la cible X.
+:German
+Flugzeug@ 2
+Flugplatz@ 1
+Ziel X@ AA-Abwehranlagen
+Y@ Hauptquartier
+Waffen X@ ALARM
+Y@ 1000lb GPB
+Startzeit@ 14:00
+Flugdauer@ 21 Min. 
+Sicht@ Bewîlkt             
+Im Zuge dieses Testangriffs auf die Feindesmoral und die 
+politische Berichterstattung besteht Ihre Aufgabe darin, 
+das stark verteidigte TV-Hauptquartier des Feindes in 
+einem Tiefflugangriff zu zerstîren. Bravo Åbernimmt die 
+VerteidigungsunterdrÅckung und die RÑumung der 
+Einflug-schneise wÑhrend Alpha im indirekten Modus 
+ALARM-Raketen auf das Ziel X abfeuert.  
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 1
+Objetivo X@ Defensas AA 
+Y@ Edificio de oficinas centrales 
+Armas X@ ALARM
+Y@ 1000lb GPB
+Hora de despegue@ 14:00
+Tiempo de vuelo@ 21 min 
+Visibilidad@ Nublado
+En un ataque experimental a la moral del enemigo y
+de control pol°tico, se deben destruir las oficinas
+centrales de la red de TV. Bravo est† encargado de 
+la eliminaci¢n de la defensa y de despejar el camino,
+soportado por el lanzamiento indirecto de misiles
+ALARM por parte de Alpha en el objetivo X.
+:Italian
+Aerei@ 2
+Campo d'Aviazione@ 1
+Bersaglio X@ Difese AA
+Y@ Costruzione del Quartier generale
+Armi X@ ALARM
+Y@ 1000 Libbre GPB
+Ora di Decollo@ 14:00
+Tempo di Volo@ 21 min
+VisibilitÖ@ Coperto
+In un attacco sperimentale per minare il morale e il
+controllo politico del nemico, dovrete compiere un
+attacco nella profonditÖ delle linee nemiche per
+distruggere il quartier generale della televisione
+del regime. L'aereo Bravo si occuperÖ delle difese
+e l'apertura del corridoio d'attacco, con il supporto
+del lancio di ALARM indiretto al bersaglio X di Alpha.
+:Data
+miss13.dta
+:Time
+14:00:00
+:Visibility
+1
+:Wind
+8
+:Winddir
+21
+
+

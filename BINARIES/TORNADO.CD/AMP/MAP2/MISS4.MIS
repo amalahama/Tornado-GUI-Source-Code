@@ -1,0 +1,92 @@
+:Title
+IDS - Power station night attack
+:FrenchTitle
+IDS - Attaque de nuit d'une centrale Çlectrique
+:GermanTitle
+IDS - Nachtangriff auf Kernkraftwerk
+:SpanishTitle
+IDS - Ataque a estaci¢n de potencia
+:ItalianTitle
+IDS - Attacco Notturno a Centrale Elettrica
+:Description
+Aircraft@ 4
+Airfield@ 3
+Target X@ Cooling tower
+Weapons X@ 1000lb GPB laydown
+Take-off time@ 21:00
+Flight time@ 21 min
+Visibility@ Clear
+Charlie and Delta prepare the attack by eliminating
+two EWR sites.  All four Tornados then execute a 
+synchronised strike at the power station. Two ALARM
+are fitted for defence suppression, plus the standard
+defensive load.
+:French
+Avions@ 4
+Champ d'aviation@ 3
+Cible X@ Tour de refroidissement
+Armes X@ 1000lb GPB lancement
+Heure de dÇcollage@ 21:00
+DurÇe de vol@ 21 min
+VisibilitÇ@ Bonne
+Charlie et Delta prÇparent l'attaque en Çliminant deux 
+sites EWR. Les quatre Tornado exÇcutent alors une 
+attaque synchronisÇe sur la centrale Çlectrique. 
+Deux ALARM sont installÇs pour la suppression des 
+dÇfenses, plus la charge dÇfensive standard.
+:German
+Flugzeug@ 4
+Flugplatz@ 3
+Ziel X@ KÅhlturm
+Waffen X@ 1000lb GPB Abwurf
+Startzeit@ 21:00
+Flugdauer@ 21 Min.
+Sicht@ Klar
+Charlie und Delta bereiten den Angriff durch 
+Eliminierung von zwei EWR-Standorten vor. Danach 
+wird ein synchronisierterTornadoangriff auf das 
+Kernkraftwerk ausgefÅhrt. Zur Verteidigungs-
+unterdrÅckung stehen zwei ALARM-Missiles sowie 
+die standardmÑ·ige Ladung zur VerfÅgung. 
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 3
+Objetivo X@ Torre de enfriamiento 
+Armas X@ 1000lb GPB de ca°da 
+Hora de despegue@ 21:00
+Tiempo de vuelo@ 21 min
+Visibilidad@ Despejado
+Charlie y Delta preparan un ataque para eliminar las
+dos instalaciones EWR. Los cuatro tornados ejecutan 
+un ataque sincronizado a la estaci¢n de potencia. Se
+dispone de dos ALARMs para eliminar la defensa, 
+adem†s de la carga defensiva est†ndar.
+:Italian
+Aerei@ 4
+Campi d'Aviazione@ 3
+Bersaglio X@ Torre di raffreddamento
+Armi X@ 1000 libbre GPB
+Ora del Decollo@ 21:00
+Tempo di volo@ 21 min
+VisibilitÖ@ Buona
+Charlie e Delta preparano l'attacco per eliminare due
+EWR. Tutti e quattro i Tornado quindi eseguiranno un
+attacco sincronizzato alla centrale elettrica. Due ALARM
+sono disponibili per distruggere le difese, pió il
+carico difensivo standard.
+:Data
+miss4.dta
+:Time
+21:00:00
+:Wind
+0
+:Winddir
+0
+:Visibility
+0
+:Alarm
+2
+:Awacs
+23,4
+
+

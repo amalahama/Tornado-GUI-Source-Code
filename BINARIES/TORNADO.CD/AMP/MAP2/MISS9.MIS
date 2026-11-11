@@ -1,0 +1,101 @@
+:Title
+IDS - EWR dawn attack
+:FrenchTitle
+IDS - Attaque EWR de nuit
+:GermanTitle
+IDS - EWR Nachtangriff
+:SpanishTitle
+IDS - Ataque nocturno EWR 
+:ItalianTitle
+IDS - Attacco EWR all'Alba
+:Description
+Aircraft@ 2
+Airfield@ 3
+Target X@ EWR site
+Y@ EWR site
+Weapons X@ ALARM
+Y@ ALARM 
+Take-off time@ 06:00
+Flight time@ 23 min
+Visibility@ Overcast
+Your objective is to destroy two Early Warning Radar
+sites using ALARM in Direct mode. You will need to
+"pop up" from 200 feet to acquire the targets. Bravo
+is assigned to provide defence suppression.
+:French
+Avions@ 2
+Champ d'aviation@ 3
+Cible X@ Site EWR
+Y@ Site EWR
+Armes X@ ALARM
+Y@ ALARM 
+Heure de dÇcollage@ 06:00
+DurÇe de vol@ 23 min
+VisibilitÇ@ Couverte
+Votre objectif est de dÇtruire deux sites de radar 
+de premiäre alerte (EWR) avec ALARM en mode 
+Direct. Vous devrez monter depuis 200 pieds 
+pour obtenir les cibles. Bravo doit supprimer 
+les dÇfenses.
+:German
+Flugzeug@ 2
+Flugplatz@ 3
+Ziel X@ EWR Standort
+Y@ EWR Standort
+Waffen X@ ALARM
+Y@ ALARM 
+Startzeit@ 06:00
+Flugdauer@ 23 Min.
+Sicht@ Bewîlkt
+Ihre Aufgabe besteht darin, zwei Radar-
+FrÅhwarnsstandorte durch Einsatz von ALARM im 
+Direktabwurfmodus zu zerstîren. Um die Ziele 
+zu treffen, das Flugzeug aus einer Hîhe von 
+200 Fu· "hochziehen". Bravo hat den Auftrag, 
+die Verteidigung zu unterdrÅcken.
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 3
+Objetivo X@ Instalaci¢n EWR 
+Y@ Instalaci¢n EWR 
+Armas X@ ALARM
+Y@ ALARM 
+Hora de despegue@ 06:00
+Tiempo de vuelo@ 23 min
+Visibilidad@ Nublado
+El objetivo es destruir dos radares de detecci¢n
+anticipada utilizando ALARMs en el modo Directo. Se
+debe ascender desde 200 pies para poder alcanzar 
+los objetivos. Bravo debe eliminar las defensas.
+:Italian
+Aerei@ 2
+Campi d'Aviazione@ 3
+Bersaglio X@ Postazione EWR
+Y@ Postazione EWR
+Armi X@ ALARM
+Y@ ALARM
+Ora di decollo@ 06:00
+Tempo di Volo@ 23 min
+VisibilitÖ@ Coperto
+Il vostro obbiettivo ä quello di distruggere due radar
+utilizzando gli ALARM nel modo Diretto. Dovrete alzarvi
+da 200 piedi per acquisire il bersaglio. Bravo ha il
+compito di eliminare le difese.
+:Data
+miss9.dta
+:Time
+06:00:00
+:Wind
+15
+:Winddir
+277
+:Visibility
+1
+:Awacs
+22,2
+
+
+
+
+
+

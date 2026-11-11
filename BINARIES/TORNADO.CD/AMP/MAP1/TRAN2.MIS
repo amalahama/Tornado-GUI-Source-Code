@@ -1,0 +1,71 @@
+:Title
+IDS - Navigation exercise
+:FrenchTitle
+IDS - Exercice de navigation
+:GermanTitle
+IDS - NavigationsÅbung
+:SpanishTitle
+IDS - Ejercicio de navegaci¢n  
+:ItalianTitle
+IDS - Esercizio di Navigazione
+:Description
+Aircraft@ 1
+Airfield@ 1
+Objective@ Aircraft familiarisation
+Take-off time@ 07:00
+Flight time@ 16 min
+Visibility@ Clear
+This is much the same as the simulator navigation
+exercise, but this time for real.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Objectif@ Familiarisation avec l'appareil
+Heure de dÇcollage@ 07:00
+DurÇe de vol@ 16 min
+VisibilitÇ@ Bonne
+Träs similaire Ö l'exercice de simulation de navigation, 
+mais cette fois c'est pour de vrai.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ Vertrautmachen mit dem Flugzeug
+Startzeit@ 07:00
+Flugzeit@ 16 min
+Sicht@ Klar
+Diese öbung ist Ñhnlich wie die NavigationsÅbung 
+mit dem Simulator, aber dieses Mal geht es aufs 
+Ganze.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Familiarizaci¢n con la aeronave
+Hora de despegue@ 07:00
+Tiempo de vuelo@ 16 min
+Visibilidad@ Despejado 
+Es casi lo mismo que el ejercicio de navegaci¢n con 
+el simulador, pero esta vez es real.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Obbiettivo@ Familiarizzazione con l'Aereo
+Ora di Decollo@ 07:00
+Tempo di Volo@ 16 min
+VisibilitÖ@ Buona
+Questo ä molto simile all'esercizio di navigazione
+del simulatore, ma questa volta ä tutto reale.
+:Data
+tran2.dta
+:Time
+07:00:00
+:Enemy
+0
+:Gndfire
+0
+:Visibility
+0
+:AirSuper
+
+
+
+

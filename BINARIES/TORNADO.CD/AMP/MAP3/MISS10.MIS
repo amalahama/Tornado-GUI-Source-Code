@@ -1,0 +1,98 @@
+:Title
+IDS - POL site
+:FrenchTitle
+IDS - Site POL
+:GermanTitle
+IDS - POL-Standort
+:SpanishTitle
+IDS - Instalaci¢n POL 
+:ItalianTitle
+IDS - Installazione POL
+:Description
+Aircraft@ 4
+Airfield@ 3
+Target X@ POL storage tank
+Weapons X@ 1000lb RET
+Take-off time@ 06:45
+Flight time@ 16 min
+Visibility@ Clear 
+Reduce the enemy POL supply by striking one of
+their largest installations. ALARM are fitted to clear
+air defences on the way out of the target area. Timing
+and altitude are critical, as in any coordinated strike.
+Watch out for the tall stacks just beyond the target!
+:French
+Avions@ 4
+Champs d'aviation@ 3
+Cible X@ RÇservoir de stockage POL 
+Armes X@ 1000lb RET
+Heure de dÇcollage@ 06:45
+DurÇe de vol@ 16 min
+VisibilitÇ@ Bonne 
+RÇduisez le ravitaillement POL de l'ennemi en 
+attaquant l'une de leurs installations principales. 
+Des ALARM sont installÇs pour dÇtruire les dÇfenses 
+aÇriennes lorsque vous sortez de la zone ciblÇe. 
+Le chronomÇtrage et l'altitude sont cruciaux, comme 
+pour toutes les attaques coordonnÇes. Attention aux 
+grandes cheminÇes juste derriäre la cible!
+:German
+Flugzeug@ 4
+Flugplatz@ 3
+Ziel X@ POL-Vorratstank
+Waffen X@ 1000lb RET
+Startzeit@ 06:45
+Flugdauer@ 16 Min.
+Sicht@ Klar 
+Die feindliche POL-Versorgung ist durch einen Angriff
+auf ihre grî·te Anlage zu reduzieren. Zur Verteidigung 
+gegen angreifende Flugzeuge beim RÅckzug aus dem 
+Zielgebiet befinden sich ALARM-Raketen an Bord. 
+Wie bei allen koordinierten Angriffen, sind die 
+Zeitab-stimmung und die Flughîhe extrem wichtig. 
+GefÑhrliche Schornsteine gleich nach dem Ziel 
+beachten!
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 3
+Objetivo X@ Tanque POL de almacenamiento
+Armas X@ 1000lb RET
+Hora de despegue@ 06:45
+Tiempo de vuelo@ 16 min
+Visibilidad@ Despejado
+Reducir el suministro de POL del enemigo atacando
+una de sus instalaciones m†s importantes. Se dispone
+de misiles ALARM para eliminar las defensas aÇreas al
+momento de la retirada del †rea del objetivo. El tiempo
+y la altitud son dos factores cr°ticos, como lo son en
+cualquier ataque coordinado. ≠Tenga cuidado con las
+chimeneas altas despuÇs del objetivo!
+:Italian
+Aerei@ 4
+Campi d'Aviazione@ 3
+Bersaglio X@ Riserva di POL
+Armi X@ 1000 libbre RET
+Ora di Decollo@ 06:45
+Tempo di volo@ 16 min
+VisibilitÖ@ Buona
+Riducete i rifornimenti POL del nemico distruggendo
+una delle loro pió grosse installazioni. Gli ALARM 
+serviranno per distruggere le difese nel raggiungere
+l'area del bersaglio. Il tempismo e l'altitudine sono
+cruciali, come in ogni attacco combinato. Fate
+attenzione alle ciminiere poste subito dopo il
+bersaglio!
+:Data
+miss10.dta
+:Visibility
+0
+:Time
+06:45:00
+:Wind
+8
+:Winddir
+377
+:Alarm
+2
+
+

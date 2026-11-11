@@ -1,0 +1,114 @@
+:Title
+IDS - TWCU - JP.233
+:FrenchTitle
+IDS - TWCU - JP.233
+:GermanTitle
+IDS - TWCU - JP.233
+:SpanishTitle
+IDS - TWCU - JP.233
+:ItalianTitle
+IDS - TWCU - JP.233
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Enemy airfield 1 runway 18-36
+Weapons X@ JP.233
+Take-off time@ 15:00
+Flight time@ Variable
+Visibility@ Clear
+This JP.233 practice attack starts you in flight just
+short of waypoint D (the initial point) at 500 knots
+at 200 feet. Once you finish the turn towards X, you
+should accelerate to 550 kts and arm. When you've 
+got the hang of the attack, try experimenting with
+the external views - a JP.233 attack is well worth
+watching.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Piste d'envol
+Armes X@ JP.233
+Heure de d‚collage@ 15:00
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Cet entraŒnement JP.233 vous fait d‚marrer en vol 
+juste avant le point D (point initial) … 500 noeuds 
+… 200 pieds. Lorsque vous avez termin‚ le virage 
+vers X, vous devez acc‚l‚rer jusqu'… 550 noeuds et 
+armer. Lorsque vous comprenez le principe, essayez 
+les vues externes : une attaque JP.233 vaut la peine 
+d'ˆtre vue.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Feindliches Flugfeld 1 Startbahn 18-36
+Waffen X@ JP.233
+Startzeit@ 15:00
+Flugzeit@ Variabel
+Sicht@ Klar
+Zu Beginn dieses JP.233 šbungsangriffs sind Sie im 
+Flug, nicht weit vom Wendepunkt D (dem 
+Anfangspunkt) mit 500 Knoten bei 200 Fuá. Wenn 
+Sie die Kehre in Richtung X abgeschlossen haben,
+ sollten Sie auf 550 Knoten beschleunigen und sich 
+bewaffnen. Wenn Sie den Angriff gemeistert haben, 
+versuchen Sie mit den Auáenansichten zu 
+experimentieren - es lohnt sich n„mlich, bei einem 
+JP.233 Angriff zuzusehen.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 1
+Objetivo X@ Campo 1 pistas 18-36
+Armas X@ JP.233
+Hora de despegue@ 15:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado 
+Este ataque de pr ctica con JP.233 empieza con 
+vuelo cerca del punto D (el punto inicial) a 500 
+nudos y 200 pies. Una vez finaliza el giro hacia 
+X, se debe acelerar a 550 nudos y montar las armas. 
+Cuando tome la posici¢n de ataque, experimente con 
+las vistas externas - un ataque con JP.233 es un 
+gran espect culo.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Aereoporto nemico 1 pista 18-36
+Armi X@ JP.233
+Ora del Decollo@ 15:00
+Tempo di volo@ Variabile
+Visibilit…@ Buona
+Questo attacco per la pratica con i JP.233 inizia a
+poca distanza del punto D (il punto iniziale) a 500
+nodi e a 200 piedi. Una volta che avete finito di
+virare verso X, dovrete accelerare a 550 nodi e armare.
+Quando siete pronti all'attacco, provate a sperimentare
+le viste esterne - un attacco con i JP.233 vale la
+pena di essere visto.
+:Data
+simu9.dta
+:Time
+15:00:00
+:Visibility
+0
+:Wind
+11
+:Winddir
+199
+:Airborne
+:AirborneZft
+200
+:AirborneHdg
+54
+:AirborneSpeed
+500
+:AirborneX
+25
+:AirborneY
+10
+:AutoTrack
+:WaypointNum
+3
+
+
+

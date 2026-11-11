@@ -1,0 +1,96 @@
+:Title
+IDS - Counter-Air 
+:FrenchTitle
+IDS - Contre-air 
+:GermanTitle
+IDS - Gegenangriff aus der Luft
+:SpanishTitle
+IDS - Contraataque aÇreo
+:ItalianTitle
+IDS - Contrattacco aereo
+:Description
+Aircraft@ 4
+Airfield@ 3
+Target X@ Enemy Airfield 4 Runway 36L
+Weapons@ JP.233
+Take-off Time@ 21:00
+Flight Time@ 16 min
+Visibility@ Clear
+In the first mission of the war you've drawn the short
+straw, so you get to deliver the JP.233. The three other
+aircraft of your formation are making simultaneous bomb
+runs across the field. Two other Tornados are making
+defence suppression runs through the approach and
+target areas seconds before you arrive, launching
+ALARMs in Indirect mode.
+:French
+Avions@ 4
+Terrains d'aviation@ 3
+Cible X@ Piste d'envol
+Armes@ JP.233
+Heure de dÇcollage@ 21:00
+DurÇe de vol@ 17 min
+VisibilitÇ@ Bonne
+C'est la premiäre mission de la guerre. Vous avez tirÇ
+la courte paille et vous devez lancer les JP.233. Les trois
+autres avions de votre formation font des
+bombardements simultanÇs sur le terrain d'aviation.
+Deux autres Tornados suppriment les dÇfenses dans les
+zones d'approche et zones cibles quelques secondes
+avant votre arrivÇe, en lanáant des ALARM en mode
+indirect.
+:German
+Flugzeug@ 4
+Flugplatz@ 3
+Ziel X@ Flugplatz 4 Landebahn 36L
+Waffen@ JP.233
+Startzeit@ 21:00
+Flugdauer@ 17 Min.
+Sicht@ Klar
+In dieser ersten Mission haben Sie den kÅrzeren gezogen
+und erhalten die Aufgabe, JP.233 abzuwerfen. Die drei
+anderen Flugzeuge Ihrer Formation fÅhren ebenfalls
+Bombenangriffe auf das Flugfeld durch. Zwei weitere
+Tornados sind mit der VerteidigungsunterdrÅckung
+beauftragt; sie durchfliegen das Anflugs und
+Angriffsgebiet nur wenige Sekunden vor Ihnen und
+werfen ALARM-Bomben im indirekten Modus ab.
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 3
+Objetivo X@ Campo aÇreo enemigo 4 pista 36L
+Armas@ JP.233
+Hora de despegue@ 21:00
+Tiempo de vuelo@ 17 min
+Visibilidad@ Despejado
+Su primera misi¢n consiste en lanzar bombas JP.233.
+Tres naves del escuadr¢n bombardean simult†neamente 
+el campo de batalla; y los otros dos Tornados 
+eliminan las defensas con misiles ALARM en modo
+indirecto antes de su llegada al objetivo principal.
+:Italian
+Aereo@ 4
+Campo d'aviazione@ 3
+Obiettivo X@ Aereporto Nemico 4 pista 36L
+Armi@ JP.233
+Ora di decollo@ 21:00
+Tempo di volo@ 17 min
+VisibilitÖ@ Buona
+La vostra prima missione consiste nel lancio di
+bombe JP.233. Tre aerei dello squadrone bombardano
+simultaneamente il campo di battaglia e gli altre 
+due Tornado eliminano le difese nemiche con missili 
+ALARM in modo indiretto prima del vostro arrivo 
+sull'obiettivo principale.
+:Time
+21:00:00
+:Winddir
+056
+:Wind
+5
+:Visibility
+0
+:Data
+miss1.dta
+
+

@@ -1,0 +1,94 @@
+:Title
+ADV - Strike package cover 
+:FrenchTitle
+ADV - Couverture d'une mission d'attaque 
+:GermanTitle
+ADV - Angriffsdeckung
+:SpanishTitle
+ADV - Cubierta del plan de ataque 
+:ItalianTitle
+ADV - Copertura di una missione d'Attacco
+:Description
+Aircraft@ 2
+Airfield@ 3
+Target@ Fighters on CAP near waypoint F  
+Weapons@ Air-to-air   
+Take-off time@ 20:00
+Flight time@ 15 min or more
+Visibility@ Clear
+6 IDS are briefed to strike a POL/Power Station com-
+plex and suppress the local defences. Your mission
+is to engage enemy fighters on CAP overhead while
+the strike aircraft pass through the target area.
+You are free to disengage at any time after 20:09.
+:French
+Avions@ 2
+Champs d'aviation@ 3
+Cible@ Avions de combat sur CAP
+Armes@ Air-Ö-air   
+Heure de dÇcollage@ 20:00
+DurÇe de vol@ 15 min ou plus
+VisibilitÇ@ Bonne
+6 IDS doivent attaquer un complexe POL/centrale 
+Çlectrique et supprimer les dÇfenses locales. Votre
+mission est d'attaquer les avions de combat ennemis 
+sur CAP au dessus pendant que les avions d'attaque 
+traversent la zone ciblÇe. Vous pouvez terminer vos 
+attaques Ö n'importe quel moment apräs 20:09.
+:German
+Flugzeug@ 2
+Flugplatz@ 3
+Ziel@ Kampfflugzeuge auf CAP
+Waffen@ Luft-Luft  
+Startzeit@ 20:00
+Flugdauer@ 15 Min. oder mehr
+Sicht@ Klar
+6 IDS wurden instruiert einen POL/
+Kernkraftwerkkomplex anzugreifen und die 
+lokale Verteidigung zu unterdrÅcken. Ihre 
+Mission besteht darin, feindliche Kampfflugzeuge 
+auf CAP von oben anzugreifen, wÑhrend die 
+Angriffsmaschine das Zielgebiet durchfliegt. 
+Nach 20:09 kann die Mission jederzeit abgebrochen 
+werden.
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 3
+Objetivo@ Aviones sobre el CAP
+Armas@ Aire aire   
+Hora de despegue@ 20:00
+Tiempo de vuelo@ 15 min o m†s 
+Visibilidad@ Despejado
+6 IDS est†n listos para atacar un complejo de 
+estaciones de potencia y POL y eliminar las defensas
+locales. La misi¢n consiste en interceptar al enemigo 
+sobre el CAP mientras que se realiza el ataque sobre 
+el †rea del objetivo. La misi¢n puede abandonarse en
+cualquier momento despuÇs de las 20:09.
+:Italian
+Aerei@ 2
+Campi d'Aviazione@ 3
+Bersaglio@ Caccia in CAP presso punto F
+Armi@ Aria-Aria
+Ora del decollo@ 20:00
+Tempo di volo@ 15 min o pió
+VisibilitÖ@ Buona
+6 IDS sono indicati per attaccare una Stazione/POL e
+sopprimere le difese a terra. La vostra missione ä
+quella di ingaggiare i caccia nemici sopra il CAP
+mentre gli aerei d'attacco passano sopra l'area
+bersaglio. Siete liberi di disimpegnarvi in
+qualsiasi momento dopo le 20:09.
+:Data
+miss18.dta
+:Time
+20:00:00
+:Winddir
+30
+:Wind
+2
+:Visibility
+0
+:TargetCap
+
+

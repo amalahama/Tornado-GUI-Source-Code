@@ -1,0 +1,95 @@
+:Title
+IDS - LGB Train attack
+:FrenchTitle
+IDS - Attaque LGB train
+:GermanTitle
+IDS - LGB-Angriff auf Zug
+:SpanishTitle
+IDS - Ataque desde gran altura contra un tren
+:ItalianTitle
+IDS - Atttacco ad alta quota contro un treno
+:Description
+Aircraft@ 1
+Airfield@ 3
+Target @ Supply Train
+Weapons@ LGB1000
+Take-off Time@ 21:00
+Flight Time@ Indefinite
+Visibility@ Clear
+Intelligence has given us the timetable of an enemy
+supply train moving south. You can expect to find it
+between waypoints C and X. Use your three LGB to
+stop the train and destroy as much of it as possible.
+:French
+Avions@ 1
+Terrain d'aviation@ 3
+Cible @ Train de ravitaillement
+Armes@ LGB1000
+Heure de dÇcollage@ 21:00
+DurÇe de vol@ Variable
+VisibilitÇ@ Bonne
+Les services secrets nous ont donnÇ le calendrier d'un
+train de ravitaillement ennemi en direction du sud. Vous
+le trouverez entre les points C et X. Utilisez vos trois
+LGB pour arràter le train et en dÇtruire le plus possible.
+:German
+Flugzeug@ 1
+Flugplatz@ 3
+Ziel @ Versorgungszug
+Waffen@ LGB1000
+Startzeit@ 21:00
+Flugdauer@ Unbegrenzt
+Sicht@ Klar
+Der Nachrichtendienst hat den Zeitplan eines feind-
+lichen Versorgungszuges nach SÅden ermittelt. Er 
+befindet sich vermutlich zwischen den Wegmarken C
+und X. Setzen Sie Ihre drei LGB-Bomben ein, um den
+Zug aufzuhalten und soviel davon wie mîglich zu
+zerstîren.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 3
+Objetivo @ Tren de abastecimiento
+Armas@ LGB1000
+Hora de despegue@ 21:00
+Tiempo de vuelo@ Indefinido
+Visibilidad@ Despejado
+Inteligencia pas¢ un informe del horario de un tren
+de abastecimiento enemigo desplaz†ndose hacia el sur.
+Es posible que estÇ entre los puntos C y X. Utilice
+los tres misiles LGB para detener el tren y destruirlo.
+:Italian
+Aereo@ 1
+Campo d'aviazione@ 3
+Obiettivo @ Treno di approvvigionamento
+Armi@ LGB1000
+Ora di decollo@ 21:00
+Tempo di volo@ Indefinito
+VisibilitÖ@ Buona
+L'intelligenza ha fatto circolare un comunicato 
+sull'ora di passaggio di un treno di 
+approvvigionamento nemico diretto al sud. Puï
+darsi che si trovi tra i punti C e X. Usate i 
+tre missili LGB per fermare e distruggere il treno.
+:Time
+21:00:00
+:Winddir
+500
+:Wind
+2
+:Visibility
+0
+:AirSuper
+:Gndfire
+70
+:TrainDepart3
+28,3
+:TrainArrive3
+30,8
+:TargetTrain
+:EWR
+8
+:Data
+miss16.dta
+
+

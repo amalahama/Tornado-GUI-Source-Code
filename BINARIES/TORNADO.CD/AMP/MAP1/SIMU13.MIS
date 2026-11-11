@@ -1,0 +1,105 @@
+:Title
+IDS - OCU - Simple loft attack
+:FrenchTitle
+IDS - OCU - Attaque simple en montÇe
+:GermanTitle
+IDS - OCU - Einfacher Bombenangriff 
+:SpanishTitle
+IDS - OCU - Ataque de lanzamiento simple
+:ItalianTitle
+IDS - OCU - Attacco semplice
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Military building
+Weapons X@ 1000lb GPB
+Take-off time@ 21:00
+Flight time@ 15 min
+Visibility@ Clear
+A simple night exercise involving all of the elements
+required in the sucessful execution of a mission; take-
+off, navigation, timekeeping, weapon delivery and also
+a cross-wind landing. Your target is a military base
+with air defences, and the attack is planned as a loft
+delivery. If you turn away quickly after release, you
+will not come within SAM range. Study the flightplan
+to find how fast you should fly on each leg and where
+the defences are sited.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ BÉtiment militaire
+Armes X@ 1000lb GPB
+Heure de dÇcollage@ 21:00
+DurÇe de vol@ 15 min
+VisibilitÇ@ Bonne
+Un simple exercice de nuit mettant en jeu tous les 
+ÇlÇments nÇcessaires pour l'exÇcution d'une mission : 
+le dÇcollage, la navigation, le chronomÇtrage, le 
+lancement des armes et Çgalement un atterrissage 
+avec vent transversal. Votre objectif est une base 
+militaire avec dÇfenses aÇriennes, et l'attaque est 
+prÇvue avec lancement en montÇe. Si vous vous 
+dÇtournez rapidement apräs le lancement, vous 
+n'entrerez pas dans la portee des SAM.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ MilitÑrgebÑude
+Waffen X@ 1000lb GPB
+Startzeit@ 21:00
+Flugzeit@ 15 min
+Sicht@ Klar
+Eine einfache NachtÅbung mit allen zur erfolgreichen 
+DurchfÅhrung eines Einsatzes erforderlichen 
+Elementen; Start, Navigation, PÅnktlichkeit, Abschu· 
+der Waffen sowie Landung mit Seitenwind. Ihr Ziel 
+ist eine MilitÑrbasis mit Luftschutz, und der Angriff 
+wurde als Sturzbombardierangriff geplant. Wenn Sie 
+nach dem Abwurf rasch abdrehen, so bleiben Sie 
+au·er SAM Reichweite. 
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo X@ Edificio militar
+Armas X@ 1000lb GPB
+Hora de despegue@ 21:00
+Tiempo de vuelo@ 15 min
+Visibilidad@ Despejado 
+Un ejercicio nocturno simple en el que est†n incluidos
+todos los elementos que se requieren para la 
+ejecuci¢n exitosa de una misi¢n; despegue, 
+navegaci¢n, control del tiempo, lanzamiento de 
+proyectiles y aterrizaje con vientos cruzados. El 
+objetivo es una base militar con defensas aÇreas, 
+y el ataque esta programado como un lanzamiento en 
+ascenso. Si vira r†pidamente, despuÇs del 
+lanzamiento, no se accede al rango de los misiles 
+SAM.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Costruzione Militare
+Armi X@ 1000 libbre GPB
+Ora di decollo@ 21:00
+Durata del Volo@ 15:00 min
+VisibilitÖ@ Buona
+Un semplice esercizio notturno che comprende tutti
+gli elementi richiesti per un'esecuzione di successo;
+decollo, navigazione, controllo del tempo,
+bombardamento e anche atterraggio contro vento. Il
+vostro bersaglio ä una base militare con difese aeree,
+e l'attacco ä pianificato con sgancio ad alta quota.
+Se ve ne andate velocemente dopo aver sganciato,
+non entrerete nel raggio dei SAM.
+:Data
+simu13.dta
+:Time
+21:00:00
+:Wind
+10
+:Winddir
+334
+:AirSuper
+
+

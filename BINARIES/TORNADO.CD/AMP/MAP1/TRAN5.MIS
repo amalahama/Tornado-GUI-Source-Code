@@ -1,0 +1,87 @@
+:Title
+IDS - OCU - Old factory complex
+:FrenchTitle
+IDS - OCU - Ancien complexe industriel
+:GermanTitle
+IDS - OCU - Alter Fabrikkomplex
+:SpanishTitle
+IDS - OCU - Antiguo complejo industrial
+:ItalianTitle
+IDS - OCU - Vecchio Complesso Industriale
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Old factory complex
+Weapons X@ 1000lb GPB
+Take-off time@ 16:00
+Flight time@ 13 min
+Visibility@ Overcast
+This is a practice laydown bombing mission using an
+old factory as the target. Your Tornado is also fitted
+with two AIM-9L and defence pods.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Ancien complexe industriel
+Armes X@ 1000lb GPB
+Heure de d‚collage@ 16:00
+Dur‚e de vol@ 13 min
+Visibilit‚@ Couverte
+Une mission d'entraŒnement au bombardement avec 
+une ancienne usine comme cible. Votre Tornado est 
+‚galement ‚quip‚ de deux AIM-9L et de capsules de 
+d‚fense.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Alter Fabrikkomplex
+Waffen X@ 1000lb GPB
+Startzeit@ 16:00
+Flugzeit@ 13 min
+Sicht@ Bedeckt
+Dies ist ein šbungseinsatz mit gelenkten Bomben, das 
+Ziel ist eine alte Fabrik. Ihr Tornado ist auáerdem 
+mit zwei AIM-9L und Verteidigungsaggregaten 
+ausgestattet.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 1
+Objetivo X@ Antiguo complejo industrial
+Armas X@ 1000lb GPB
+Hora de despegue@ 16:00
+Tiempo de vuelo@ 13 min
+Visibilidad@ Nublado 
+Este es un ejercicio pr ctico de bombardeo exacto
+utilizando como objetivo una vieja factor¡a. Su
+Tornado est  equipado con dos AIM-9L y armamento 
+de defensa.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Vecchio Complesso Industriale
+Armi X@ 1000 libbre GPB
+Ora del Decollo@ 16:00
+TEmpo di Volo@ 13 min
+Visibilit…@ Coperto
+Questa Š una missione di pratica di bombardamento
+utilizzando una vecchia fabbrica  come bersaglio.
+Sul vostro Tornado ci sono anche due AIM-9L e i
+pod difensivi.
+:Data
+tran5.dta
+:Time
+16:00:00
+:Visibility
+1
+:Enemy
+0
+:Gndfire
+100
+:AirSuper
+
+
+
+
+
+
+

@@ -1,0 +1,115 @@
+================================================================================
+  SVGA TORNADO & OPERATION DESERT STORM (800x600 VESA 256-COLOR)
+  DOSBox Performance & Audio Tuning Recommendations
+================================================================================
+
+1. OVERVIEW & THE SVGA CHALLENGE
+--------------------------------------------------------------------------------
+SVGA Tornado renders the 3D world, cockpit instrumentation, and flight avionics
+at VESA Mode 103h (800x600, 256 colors). This requires 480,000 pixels per frame,
+which represents a 7.5x increase in pixel fillrate compared to the original
+320x200 Mode 13h (64,000 pixels). 
+
+With full 32-bit fractional flight physics integration enabled, the engine can
+reach up to 50 FPS (MaxFrameRate = 2, i.e., 50 frames/sec).
+
+In DOSBox, high rendering throughput combined with uncalibrated cycle settings
+can cause audio buffer underruns (stuttering, pops, or crackling audio). This
+occurs when a polygon-heavy scene (low-altitude flight, complex airbase layouts,
+or horizon sky gradients) temporarily takes longer to render, exhausting the
+sound mixer buffer before new audio samples can be generated.
+
+Following the configuration recommendations below ensures rock-solid 50 FPS
+visuals and perfectly smooth, crackle-free audio playback.
+
+
+2. RECOMMENDED DOSBOX CONFIGURATION (dosbox.conf)
+--------------------------------------------------------------------------------
+Add or update the following sections in your dosbox.conf:
+
+[cpu]
+core=dynamic
+cputype=pentium
+cycles=fixed 75000
+# NOTE: Avoid unbounded 'cycles=max'. Running 'cycles=max' pegs 100% of a host
+# CPU core, starving the SDL/Windows audio callback thread and causing frame-time
+# jitter. A calibrated fixed cycle count between 70000 and 80000 provides smooth
+# 50 FPS without starving audio. If dynamic cycle scaling is preferred, use:
+# cycles=max 85%
+
+[mixer]
+rate=48000
+blocksize=2048
+prebuffer=70
+# NOTE: 
+# - 'rate=48000' matches modern Windows Audio (WASAPI) native mixer rate,
+#   eliminating OS-level real-time resampling overhead and jitter.
+# - 'blocksize=2048' (default 1024 or 512) gives greater headroom during 3D
+#   rendering spikes.
+# - 'prebuffer=70' (default 20-25 ms) is critical. At 50 FPS, one visual frame
+#   takes 20 ms. The default 20 ms buffer holds only 1 frame of audio, meaning
+#   any momentary render spike immediately empties the buffer. Setting 70 ms
+#   provides a 3-4 frame safety cushion with imperceptible latency.
+
+[sblaster]
+sbtype=sb16
+sbbase=220
+irq=7
+dma=1
+hdma=5
+sbmixer=true
+oplmode=opl3
+oplrate=48000
+# NOTE: 'oplrate=48000' must match the mixer rate to prevent internal dual
+# resampling of AdLib FM music and engine rumble.
+
+[sdl]
+output=opengl
+# NOTE: Hardware-accelerated output (opengl, direct3d, or texture) delegates
+# 800x600 blitting and scaling to the host GPU, freeing host CPU cycles for
+# guest x86 emulation and audio mixing. Avoid 'output=surface'.
+
+[render]
+scaler=none
+# NOTE: DO NOT use software scalers (such as normal2x, hq2x, advmame) with
+# 800x600 SVGA. Attempting to scale 800x600 in software multiplies the CPU
+# workload dramatically, immediately causing audio stuttering.
+
+
+3. RECOMMENDED DOSBOX FLAVORS
+--------------------------------------------------------------------------------
+- DOSBox-Staging (Recommended):
+  https://dosbox-staging.github.io/
+  Features a modern SDL2 rewrite with dedicated multithreaded audio rendering
+  and dynamic buffer rate control. It automatically adjusts audio delivery to
+  prevent underruns, even during extreme CPU load spikes.
+
+- DOSBox-X:
+  https://dosbox-x.com/
+  Offers excellent high-resolution VESA support, dedicated audio thread options
+  ('audiothread=true'), and flexible audio buffer sizing.
+
+- Vanilla DOSBox 0.74-3 / ECE:
+  Works well when configured with the exact [mixer] and [cpu] parameters
+  detailed in Section 2 above to mitigate SDL 1.2 buffer limitations.
+
+
+4. IN-GAME SOUND DRIVER SELECTION & COMMAND-LINE SWITCHES
+--------------------------------------------------------------------------------
+Tornado provides several sound drivers:
+- /sb : Sound Blaster digitized effects + AdLib FM background
+- /sa : Pure AdLib FM synthesis (lightest CPU load)
+- /sn : Sound disabled
+
+For maximum smoothness on modest host PCs, launching with '/sa' (AdLib sound)
+reduces guest interrupt and DMA port overhead. On modern PCs configured with
+the settings above, '/sb' runs with full digitized voice and sound effects
+without stuttering.
+
+Useful launch commands:
+- Desert Storm Quickstart:     DESERT.EXE /qs
+- European Theater Quickstart:   FLIGHT.EXE /qs
+- Sound Blaster + Airborne:     FLIGHT.EXE /a /sb
+- AdLib Sound + Airborne:       FLIGHT.EXE /a /sa
+
+================================================================================

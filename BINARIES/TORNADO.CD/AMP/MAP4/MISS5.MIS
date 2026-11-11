@@ -1,0 +1,107 @@
+:Title
+IDS - Strike military base
+:FrenchTitle
+IDS - Attaque d'une base militaire
+:GermanTitle
+IDS - Angriff auf MilitÑrstÅtzpunkt
+:SpanishTitle
+IDS - Atacar base militar
+:ItalianTitle
+IDS - Attacco a Base Militare
+:Description
+Aircraft@ 6
+Airfield@ 1
+Target X@ Hangar 
+Weapons X@ 1000lb RET 
+Take-off time@ 14:00
+Flight time@ 23 min
+Visibility@ Thick fog 
+This mission exploits poor weather for a deep strike
+operation aimed at a major enemy military base.
+Enemy SAM systems are disabled by poor IR visibility,
+but AAA is still a threat. You carry 4 ALARM to use
+at your discretion en route.
+N.B. Low visibility and an extremely tight attack plan 
+mean that perfect time-keeping is vital in order to 
+avoid collisions and blast damage.
+:French
+Avions@ 6
+Champs d'aviation@ 1
+Cible X@ Hangar 
+Armes X@ 1000lb RET 
+Heure de dÇcollage@ 14:00
+DurÇe de vol@ 23 min
+VisibilitÇ@ Brouillard Çpais 
+Cette mission exploite le mauvais temps pour rÇaliser 
+une opÇration d'attaque intense d'une grande base 
+militaire ennemie. Les systämes SAM ennemis sont 
+rendus inactifs par une mauvaise visibilitÇ IR, mais 
+AAA reste dangereux. Vous avez 4 ALARM que vous 
+pouvez utiliser Ö votre guise en route. N.B. Il est 
+crucial de respecter les horaires parfaitement pour 
+Çviter les collisions et les dÇgÉts.
+:German
+Flugzeug@ 6
+Flugplatz@ 1
+Ziel X@ Hangar 
+Waffen X@ 1000lb RET 
+Startzeit@ 14:00
+Flugdauer@ 23 Min.
+Sicht@ Dichter Nebel
+Feindliche SAM-Systeme sind durch schlechte
+IR-Sicht au·er Gefecht gesetzt, aber AAA stellen
+immer noch eine Bedrohung dar. Die Ladung besteht
+aus 4 ALARM-Missiles, die je nach Bedarf abgefeuert
+werden kînnen. N.B. Schlechte SichtverhÑltnisse
+und ein genau festgelegter Angriffsplan setzen
+perfekte Zeiteinteilung	voraus, um Zusammenstî·e
+und ExplosionsschÑden zu vermeiden. 
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 1
+Objetivo X@ Hangar 
+Armas X@ 1000lb RET 
+Hora de despegue@ 14:00
+Tiempo de vuelo@ 23 min
+Visibilidad@ Niebla espesa
+Esta misi¢n aprovecha el mal tiempo para un ataque
+intensivo que tiene como objetivo la principal base
+militar del enemigo. Los sistemas SAM del enemigo
+est†n desactivados por la poca visibilidad IR, pero
+el sistema AAA est† activado. Se dispone de 
+4 ALARMs que se pueden utilizar a discreci¢n en la 
+ruta. Nota: la poca visibilidad y lo ajustado del 
+plan de	ataque hacen que el tiempo sea vital para
+evitar las colisiones y los da§os por explosiones.
+:Italian
+Aerei@ 6
+Campo d'Aviazione@ 1
+Bersaglio X@ Hangar
+Armi X@ 1000 libbre RET
+Ora del Decollo@ 14:00
+Tempo di Volo@ 23 min
+VisibilitÖ@ Nebbia Fitta
+Questa missione sfrutta il brutto tempo per portare
+un profondo attacco a una delle maggiori basi militari
+nemiche. I SAM nemici sono disabilitati dalla scarsa
+visibilitÖ, ma gli AAA rappresentano sempre un pericolo.
+Portate 4 ALARM da usare come meglio credete.
+N.B. La scarsa visibilitÖ e l'attacco estremamente
+preciso significa che la sincronia ä vitale per
+evitare le collisioni e danni da esplosioni.
+:Data
+miss5.dta
+:Time
+14:00:00
+:Winddir
+100
+:Wind
+2
+:Visibility
+3
+:Alarm
+4
+
+
+
+

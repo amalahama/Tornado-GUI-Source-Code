@@ -1,0 +1,121 @@
+:Title
+ADV - OCU - Target practice 
+:FrenchTitle
+ADV - OCU - Entraånement cible 
+:GermanTitle
+ADV - OCU - ZielÅbung 
+:SpanishTitle
+ADV - OCU - Pr†ctica del objetivo
+:ItalianTitle
+ADV - OCU - Pratica di Bersaglio
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target@ Enemy aircraft
+Weapons@ Sky Flash, AIM-9L, cannon
+Take-off time@ 19:30
+Flight time@ Variable
+Visibility@ Clear
+This exercise starts you in flight at 400 knots and
+20000 feet - above AAA and SAM range. It is inten-
+ded to give you practice in using the air radar and air-
+to-air weapons. Turn on the radar, select long range,
+and within one minute you will see a low-level forma-
+tion of four Floggers moving west at 400-600 knots.
+As the range closes, try out each weapon in turn.
+Nine other enemy aircraft are flying around the map;
+none of them are fighters, and none will shoot back.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible@ Avion ennemi
+Armes@ Sky Flash, AIM-9L, canon
+Heure de dÇcollage@ 19:30
+DurÇe de vol@ Variable
+VisibilitÇ@ Bonne
+Cet exercice vous fait dÇmarrer en vol Ö 400 noeuds 
+et 20.000 pieds. Son objectif est de vous entraåner 
+Ö utiliser le radar aÇrien et les armes air-Ö-air. 
+Mettez le radar en marche, choisissez longue portÇe 
+et en une minute vous verrez une formation Ö basse 
+altitude de quatre Floggers se dÇplaáant vers l'ouest 
+Ö 400-600 noeuds. Neuf autres avions ennemis volent 
+dans la carte; ce ne sont pas des avions de combat, 
+et aucun ne rÇpliquera.
+:German
+Flugzeug@ 1
+Flugzeug@ 4
+Ziel@ Feindliches Flugzeug
+Waffen@ Sky Flash, AIM-9L, Kanone
+Startzeit@ 19:30
+Flugzeit@ Variabel
+Sicht@ Klar
+Bei dieser öbung beginnen Sie im Flug bei 400 Knoten 
+und 20000 Fu· - Åber der AAA und SAM Reichweite. 
+Sie sollen hier den Einsatz von Luftradar und 
+Luft-zu-Luft-Waffen Åben. Schalten Sie den Radar 
+ein, wÑhlen Sie Langstrecke und in einer Minute 
+sehen Sie eine tieffliegende Formation von vier 
+Flogger, die mit 400-600 Knoten westwÑrts fliegen. 
+WÑhrend sich die Reichweite verringert, probieren 
+Sie nacheinander alle Waffen aus.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 4
+Objetivo@ Aviaci¢n enemiga 
+Armas@ Flash aÇreo, AIM-9L, ca§¢n
+Hora de despegue@ 19:30
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+El objetivo consiste en realizar una pr†ctica en 
+el uso del radar aÇreo y las armas aire aire. Active 
+el radar, seleccione rango amplio y al minuto aparecen
+cuatro Floggers desplaz†ndose hacia el occidente a 
+una velocidad entre 400-600 nudos. A medida que se 
+acercan, pruebe cada una de las armas. Nueve naves 
+enemigas vuelan cerca del mapa; ninguno es un caza 
+de combate, y ninguno disparar†.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 4
+Bersaglio@ Aereo Nemico
+Armi@ Sky Flash, AIM-9L, cannoncino
+Ora di Decollo@ 19:30
+Durata del Volo@ Variabile
+VisibilitÖ@ Buona
+Questo esercizio inizia in volo a 400 nodi e a
+20000 piedi - al di sopra del raggio d'azione degli AAA
+e dei SAM. Si intende fornirvi una certa pratica
+nell'utilizzo del radar aereo e delle armi aria-aria.
+Accendete il radar, selezionate il raggio lungo, entro un
+minuto vedrete una formazione a livello basso di quattro
+aerei che si stanno spostando verso ovest a una
+velocitÖ di 400-600 nodi. Avvicinandovi, provate le
+varie armi una dopo l'altra.
+:Data
+simu11.dta
+:Time
+19:30:00
+:Visibility
+0
+:Winddir
+0
+:Wind
+0
+:Airborne
+:AirborneZft
+20000
+:AirborneHdg
+84
+:AirborneSpeed
+400
+:AirborneX
+15
+:AirborneY
+9
+:WaypointNum
+3
+:AirSuper
+:TargetStrike
+
+

@@ -1,0 +1,100 @@
+:Title
+IDS - Airfield dawn attack 
+:FrenchTitle
+IDS - Attaque d'un champ d'aviation Ö l'aube 
+:GermanTitle
+IDS - Angriff auf Flughafen 
+:SpanishTitle
+IDS - Ataque al amanecer a un campo aÇreo 
+:ItalianTitle
+IDS - Attacco all'alba all'Aereoporto
+:Description
+Aircraft@ 6
+Airfield@ 1
+Target X@ Runway 
+Weapons X@ JP233 
+Take-off time@ 06:00
+Flight time@ 20 min
+Visibility@ Clear
+Synchronised attack on enemy airfield. Two flights of
+Tornados approach from opposite sides of the target
+area at different altitudes, splitting to confuse and
+saturate the defences. Targets are runway, 3 HAS,
+munitions bunker and fuel store. The load of JP233
+plus 2 ALARM gives you a high take-off weight. 
+:French
+Avions@ 6
+Champ d'aviation@ 1
+Cible X@ Piste d'envol 
+Armes X@ JP233 
+Heure de dÇcollage@ 06:00
+DurÇe de vol@ 20 min
+VisibilitÇ@ Bonne
+Attaque synchronisÇe sur un champ d'aviation ennemi. 
+Deux vols de Tornados arrivent de chaque cìtÇ de la 
+cible Ö des altitudes diffÇrentes et se divisent pour 
+saturer les dÇfenses et les embrouiller. Les cibles 
+sont la piste d'envol, 3 HAS, un bunker de munitions 
+et une rÇserve de carburant. La charge de JP233 plus 
+2 ALARM vous rend träs lourd au dÇcollage. 
+:German
+Flugzeug@ 6
+Flugplatz@ 1
+Ziel X@ Landebahn
+Waffen X@ JP233 
+Startzeit@ 06:00
+Flugdauer@ 20 Min.
+Sicht@ Klar
+Synchronisierter Angriff auf feindlichen Flughafen. 
+Zwei Torpedo-Formationen nÑhern sich dem Ziel von 
+gegenÅberliegenden Seiten und in verschiedenen 
+Flughîhen und trennen sich, um die Verteidigung zu 
+verwirren und deren Aufmerksamkeit voll auf sich zu 
+lenken. Die Ziele sind die Landebahn, 3 HAS, der 
+Munitionsbunker und das Brennstofflager. Durch die 
+Ladung von JP233 und 2 ALARM haben Sie ein 
+hohes Startgewicht.
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 1
+Objetivo X@ Pista 
+Armas X@ JP233 
+Hora de despegue@ 06:00
+Tiempo de vuelo@ 20 min
+Visibilidad@ Despejado
+Ataque sincronizado sobre un campo aÇreo enemigo. 
+Dos Tornados se aproximan desde lados opuestos 
+del †rea ataque a diferentes altitudes, se separan 
+para onfundir y saturar las defensas. Los objetivos 
+son l pista, 3 HAS, los dep¢sitos de municiones y 
+combustible. La carga del JP233 y los 2 ALARM 
+aumentan el peso para el despegue. 
+:Italian
+Aerei@ 6
+Campo d'Aviazione@ 1
+Bersaglio X@ Pista di decollo
+Armi X@ JP233
+Ora del decollo@ 06:00
+Tempo di volo@ 20 min
+VisibilitÖ@ Buona
+Attacco sincronizzato all'aereoporto nemico. Due voli
+di Tornado si avvicinano da due parti opposte verso
+il bersaglio a diverse altitudini, divise per confondere
+e saturare le difese. I Bersagli sono la pista di
+decollo, 3 HAS, un bunker di munizioni e un deposito
+carburante. Il carico di JP233 pió due ALARM vi
+garantisce un grosso peso di decollo.
+:Data
+miss11.dta
+:Time
+06:00:00
+:Wind
+16
+:Winddir
+71
+:Visibility
+0
+:Alarm
+2
+
+

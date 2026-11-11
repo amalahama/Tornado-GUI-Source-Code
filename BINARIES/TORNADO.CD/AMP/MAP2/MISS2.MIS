@@ -1,0 +1,97 @@
+:Title
+IDS - Weapons factory
+:FrenchTitle
+IDS - Usine d'armement
+:GermanTitle
+IDS - Waffenfabrik
+:SpanishTitle
+IDS - F†brica de armas 
+:ItalianTitle
+IDS - Fabbrica di Armi
+:Description
+Aircraft@ 1
+Airfield@ 3
+Target X@ Large industrial unit
+Y@ Hangar
+Weapons X@ 1000lb GPB loft 
+Y@ 1000lb GPB loft
+Take-off time@ 14:45
+Flight time@ 21 min
+Visibility@ Clear
+Solo deep strike mission using loft delivery on a 
+weapons factory and a hangar at airfield 3. Two
+ALARM are fitted for defence suppression, plus the
+standard defensive load. 
+:French
+Avions@ 1
+Champs d'aviation@ 3
+Cible X@ Grande unitÇ industrielle
+Y@ Hangar
+Armes X@ 1000lb GPB montÇe 
+Y@ 1000lb GPB montÇe
+Heure de dÇcollage@ 14:45
+DurÇe de vol@ 21 min
+VisibilitÇ@ Bonne
+Mission d'attaque intensive avec lancement en montÇe 
+sur une usine d'armement et un hangar au champ 
+d'aviation 3. Deux ALARM sont installÇs pour la 
+suppression des dÇfenses plus la charge dÇfensive 
+standard. 
+:German
+Flugzeug@
+Flugplatz@
+Ziel X@ Gro·e Industrieanlage
+Y@ Hangar
+Waffen X@ 1000lb GPB Loft
+Y@ 1000lb GPB Loft
+Startzeit@ 14:45
+Flugdauer@ 21 Min.
+Sicht@ Klar
+Einzel-Tiefflugangriff mit Bogenabwurf auf eine 
+Waffenfabrik und einen Hangar auf Flugplatz 3. 
+FÅr die VerteidigungsunterdrÅckung stehen zwei 
+ALARM-Missiles sowie die standardmÑ·ige 
+Verteidigungs-ladung zur VerfÅgung.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 3
+Objetivo X@ Una gran unidad industrial 
+Y@ Hangar
+Armas X@ 1000lb GPB de altura 
+Y@ 1000lb GPB de altura
+Hora de despegue@ 14:45
+Tiempo de vuelo@ 21 min
+Visibilidad@ Despejado
+Misi¢n de ataque individual intenso que consiste en 
+bombardear desde gran altura una f†brica de armas 
+y un hangar en el campo aÇreo 3. Se dispone de 2 
+ALARMs para la eliminaci¢n de las defensas, adem†s 
+de la carga defensiva est†ndar.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@3
+Bersaglio X@ Grande Complesso Industriale
+Y@ Hangar
+Armi X@ 1000 Libbre GPB a parabola
+Y@ 1000 Libbre GPB a parabola
+Ora di decollo@ 14:45
+Tempo di Volo@ 21 min
+VisibilitÖ@ Buona
+Attacco solitario utilizzando bombe per distruggere
+una fabbrica d'armi e un hangar dell'aereoporto 3.
+Due ALARM sono disposti per la soppressione delle
+difese, pió il solito carico difensivo.
+:Data
+miss2.dta
+:Time
+14:45:00
+:Wind
+9
+:Winddir
+156
+:Visibility
+0
+:Alarm
+2
+
+

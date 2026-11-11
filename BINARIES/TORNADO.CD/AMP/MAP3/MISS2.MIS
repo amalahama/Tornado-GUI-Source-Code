@@ -1,0 +1,102 @@
+:Title
+IDS - Counter-air operations
+:FrenchTitle
+IDS - Op‚rations anti-a‚riennes
+:GermanTitle
+IDS - Vergeltungs-Luftangriff
+:SpanishTitle
+IDS - Operaciones de contraataque a‚reo
+:ItalianTitle
+IDS - Operazione Contraerea
+:Description
+Aircraft@ 6
+Airfield@ 4
+Target@ Enemy Airfield 1
+Weapons@ JP.233
+Take-off time@ 04:30
+Flight time @ 20 min 
+Visibility@ Clear     
+A dangerous counter-air operation striking a heavily-
+defended target deep inside enemy territory. Your
+task is to lead six Tornados on a airfield night attack,
+hitting the main runway, three HAS and two munitions
+stores. With a heavy weapon load you will need to
+work hard to stay on time. 
+:French
+Avions@ 6
+Champs d'aviation@ 4
+Cible@ Champ d'aviation ennemi no. 1
+Armes@ JP.233
+Heure de d‚collage@ 04:30
+Dur‚e de vol @ 20 min 
+Visibilit‚@ Bonne     
+Une op‚ration anti-a‚rienne dangereuse contre une 
+cible trŠs bien d‚fendue au coeur des territoires 
+ennemis. Vous devez diriger six Tornados dans une 
+attaque nocturne sur un champ d'aviation. Vous 
+devez d‚truire la piste principale, trois HAS et deux 
+hangars de munitions. Avec votre lourde charge 
+d'armes, vous devrez travailler dur pour rester 
+… l'heure.
+:German
+Flugzeug@ 6
+Flugplatz@ 4
+Ziel@ Feindlicher Flugplatz 1
+Waffen@ JP.233
+Startzeit@ 04:30
+Flugdauer @ 20 Min.
+Sicht@ Klar     
+Ein gef„hrlicher Vergeltungs-Luftangriff auf ein Ziel 
+weit innerhalb des Feindesgebietes mit sehr guten 
+Verteidigungsanlagen. Ihre Aufgabe besteht darin, 
+sechs Tornados in einem Nachtangriff auf die 
+Hauptlandebahn, drei HAS und zwei Munitionslager 
+zu steuern. Bei der schweren Waffenladung wird es 
+einige Anstrengung kosten, den Zeitplan einzuhalten.   
+:Spanish
+Aeronave@ 6
+Campo a‚reo@ 4
+Objetivo@ Campo enemigo 1
+Armas@ JP.233
+Hora de despegue@ 04:30
+Tiempo de vuelo @ 20 min 
+Visibilidad@ Despejado
+Una peligrosa operaci¢n de contraataque a‚reo sobre
+un objetivo fuertemente defendido dentro del territorio
+enemigo. La misi¢n consiste en llevar a seis Tornados
+hasta el campo enemigo en un ataque nocturno y 
+destruir la pista principal, tres HAS y dos dep¢sitos 
+de municiones. Hay que hacer un gran esfuerzo para 
+llegar a tiempo	pues se dispone de armamento muy 
+pesado.
+:Italian
+Aerei@ 6
+Campi d'Aviazione@ 4
+Bersaglio@ Aereoporto Nemico 1
+Armi@ JP.233
+Ora del decollo@ 04:30
+Tempo di volo@ 20 min
+Visibilit…@ Buona
+Una pericolosa operazione contraerea dovr… colpire a
+fondo un bersaglio pesantemente difeso all'interno
+del territorio nemico. Il vostro compito Š quello di
+condurre sei Tornado in un attacco notturno a un
+aereoporto, colpire la pista principale, tre HAS e due
+depositi di munizioni. Con le armi pesanti che avete
+come carico dovrete muovervi se volete arrivare in
+tempo.
+:Data
+miss2.dta
+:Winddir
+483
+:Wind
+11
+:Visibility
+0
+:Time
+04:30:00
+:Awacs
+23,3
+
+
+

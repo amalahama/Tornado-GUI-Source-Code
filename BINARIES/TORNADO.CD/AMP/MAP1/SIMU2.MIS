@@ -1,0 +1,100 @@
+:Title
+IDS - Free Flight (from runway)
+:FrenchTitle
+IDS - Vol libre (depuis la piste d'envol)
+:GermanTitle
+IDS - Freiflug (von Startbahn)
+:SpanishTitle
+IDS - Vuelo libre (desde la pista)
+:ItalianTitle
+IDS - Volo Libero (dalla pista)
+:Description
+Aircraft@ 1
+Airfield@ 1
+Objective@ Aircraft familiarisation
+Take-off time@ 10:00
+Flight time@ Variable
+Visibility@ Clear
+When you click on Commit, you will find yourself on
+the Mission Planner screen. From there you can
+review this text by clicking on the button marked
+"Briefing", or move on to the cockpit by clicking on
+the "Take-off" button. Procedure for taking off is
+given at the end of Chapter 7 in the manual. Once
+airborne, you are free to do as you like.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Objectif@ Familiarisation avec l'appareil
+Heure de dÇcollage@ 10:00
+DurÇe de vol@ Variable
+VisibilitÇ@ Bonne
+Lorsque vous cliquez sur Commit, vous vous trouverez 
+Ö l'Çcran Mission Planner. A partir de lÖ vous pouvez 
+examiner ce texte en cliquant sur le bouton marquÇ 
+'Briefing' ou vous rendre au cockpit en cliquant sur 
+le bouton 'Take-off'. La procÇdure de dÇcollage est 
+donnÇe Ö la fin du chapitre 7 du manuel. Une foisen 
+vol, vous pouvez faire ce que vous voulez.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ Vertrautmachen mit dem Flugzeug
+Startzeit@ 10:00
+Flugzeit@ Variabel
+Sicht@ Klar
+Wenn Sie Commit anklicken, finden Sie sich auf dem
+Einsatzplan-Bildschirm wieder. Von dort aus kînnen
+Sie diesen Text durch Anklicken der Taste "Briefing"
+Åberarbeiten oder durch Anklicken der Taste "Take-
+off" weiter zum Cockpit gehen. Das Vorgehen fÅr den 
+Start ist am Ende von Kapitel 7 im Handbuch erlÑutert. 
+Wenn Sie in der Luft sind, kînnen Sie tun, was Sie 
+wollen.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Familiarizaci¢n con la aeronave
+Hora de despegue@ 10:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+Cuando se selecciona Commit, aparece la pantalla
+del plan de la misi¢n. A partir de este momento,
+el plan puede revisarse en cualquier instante 
+pulsando el bot¢n "Briefing" o desplaz†ndose en la
+cabina con el bot¢n "Take-off". El procedimiento
+de despegue se da al final del cap°tulo 7 del
+manual. Una vez en el aire, puede hacerse cualquier
+cosa.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Obbiettivo@ Familiarizzazione con l'aereo
+Ora del decollo@ 10:00
+Tempo di Volo@ Variabile
+VisibilitÖ@ Buona
+Quando cliccate su Commit, vi troverete nello
+schermo di Mission Planner. Da qui potete rivedere
+questo testo cliccando sui tasti "Briefing", o
+muovendovi sul cruscotto del tasto "Take-off".
+La procedura per il decollo ä spiegata nel capitolo 7
+del manuale. Una volta che vi troverete in aria, siete
+liberi di fare quello che volete.
+:Data
+simu2.dta
+:Time
+10:00:00
+:Wind
+0
+:Winddir
+0
+:Visibility
+0
+:GPB1000
+2
+:RET1000
+2
+:BL755
+2
+
+

@@ -1,0 +1,103 @@
+:Title
+IDS - Solo defence attrition
+:FrenchTitle
+IDS - Attrition d‚fense solo
+:GermanTitle
+IDS - Zermrbung der Verteidigung
+:SpanishTitle
+IDS - Desgaste de la defensa individual 
+:ItalianTitle
+IDS - Difesa d'Attrito in Solitario
+:Description
+Aircraft@ 1
+Airfield@ 2
+Target -@ AA threats 
+Weapons -@ ALARM 
+Take-off time@ 18:00
+Flight time@ 14 min
+Visibility@ Overcast 
+This raid is intended to destroy and demoralise enemy 
+air defence forces. If completely successful, you may 
+also create a gap in the forward defensive system.
+No planned target is given, but you are expected to
+carry a maximum load of ALARM and clear as many 
+threats as possible along your briefed path.
+:French
+Avions@ 1
+Champs d'aviation@ 2
+Cible -@ Dangers AA 
+Armes -@ ALARM 
+Heure de d‚collage@ 18:00
+Dur‚e de vol@ 14 min
+Visibilit‚@ Couverte 
+Ce raid doit d‚truire et d‚moraliser les forces 
+ennemies de d‚fense a‚rienne. S'il est totalement 
+r‚ussi, vous pourrez ‚galement forcer une brŠche 
+dans le systŠme de d‚fense avanc‚. Aucune cible 
+pr‚cise est donn‚e, mais vous devez emporter une 
+charge maximum de ALARM et d‚truire autant de 
+dangers que possible le long de votre itin‚raire 
+planifi‚.
+:German
+Flugzeug@ 1
+Flugplatz@ 2
+Ziel -@ AA Bedrohungen
+Waffen -@ ALARM 
+Startzeit@ 18:00
+Flugdauer@ 14 Min.
+Sicht@ Bew”lkt 
+Dieser Luftangriff zielt darauf ab, die feindliche 
+Luftverteidigung zu zerst”ren und die feindlichen 
+Truppen zu demoralisieren. Bei vollem Erfolg kann 
+auáerdem die Angriffslinie geschw„cht werden. Es ist 
+kein bestimmtes Ziel angegeben, aber die maximale 
+Ladung von ALARM-Missiles wird erwartet und auf der 
+instruierten Strecke sollen soviele Bedrohungen wie 
+m”glich beseitigt werden.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 2
+Objetivo -@ Amenazas AA 
+Armas -@ ALARMs
+Hora de despegue@ 18:00
+Tiempo de vuelo@ 14 min
+Visibilidad@ Nublado
+Este ataque tiene como objetivo destruir y 
+desmoralizar las fuerzas a‚reas de defensa enemigas.
+Si tiene ‚xito, se puede romper el sistema de defensa
+del frente. No se dispone del objetivo planeado, pero
+debe llevarse una carga m xima de ALARMs y 
+eliminar tantas defensas como sea posible en la ruta 
+especificada.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 2
+Bersaglio -@ Minaccia AA
+Armi -@ ALARM
+Ora del Decollo@ 18:00
+Tempo di Volo@ 14 min
+Visibilit…@ Coperto
+L'attacco viene portato per distruggere e demoralizzare 
+le forze di difesa aerea del nemico. Se svolto con suc-
+cesso, potreste anche creare una breccia nel sistema
+difensivo avanzato. Non c'Š nessun bersaglio pianificato,
+ma si presuppone che convenga portare il massimo degli
+ALARM e colpire pi— bersagli possibili che trovate lungo
+la vostra strada.
+:Data
+miss3.dta
+:Time
+18:00:00
+:Winddir
+230
+:Wind
+10
+:Visibility
+1
+:Alarm
+7
+:TargetAFV
+
+
+
+

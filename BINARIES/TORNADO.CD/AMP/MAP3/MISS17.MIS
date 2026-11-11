@@ -1,0 +1,101 @@
+:Title
+ADV - Coordinated cover
+:FrenchTitle
+ADV - Couverture coordonn‚e
+:GermanTitle
+ADV - Koordinierte Deckung
+:SpanishTitle
+ADV - Protecci¢n coordinada
+:ItalianTitle
+ADV - Copertura Coordinata
+:Description
+Aircraft@ 2
+Airfield@ 2
+Target@ Enemy interceptors
+Weapons@ Air-to-air
+Take-off time@ 05:45
+Flight time@ Variable
+Visibility@ Light fog
+Your mission is to engage and distract enemy inter-
+ceptors on CAP in the area of enemy airfield 3.
+This should permit four IDS to raid the airfield. Try to
+avoid engaging before reaching waypoint E, by which
+time the IDS will be on their attack runs. You are
+free to disengage at any time after 05:54:30.
+:French
+Avions@ 2
+Champs d'aviation@ 2
+Cible@ Intercepteurs ennemis
+Armes@ Air-…-air
+Horaire de d‚collage@ 05:45
+Dur‚e de vol@ Variable
+Visibilit‚@ Brouillard l‚ger
+Votre mission est d'occuper et de distraire les 
+intercepteurs ennemis sur CAP dans la zone du 
+champ d'aviation ennemi no. 3. Ceci devrait 
+permettre … quatre IDS de d‚truire le champ 
+d'aviation. Essayez d'occuper l'ennemi avant 
+d'arriver au point E. A ce moment-l… les IDS 
+auront commenc‚ leur attaque. Vous pouvez vous 
+d‚gager … n'importe quel moment aprŠs 05:54:30.
+:German
+Flugzeug@ 2
+Flugplatz@ 2
+Ziel@ Feindliche Abfangj„ger
+Waffen@ Luft-Luft
+Startzeit@ 05:45
+Flugdauer@ Variabel
+Sicht@ Leichter Nebel
+Ihre Aufgabe besteht darin, feindliche Abfangj„ger 
+auf  CAP im Gebiet des feindlichen Flugplatzes 3  
+anzugreifen und abzulenken, um so den Luftangriff 
+von vier IDS zu erm”glichen. Das Feuer erst ab dem 
+Streckenabschnitt E er”ffnen; zu diesem Zeitpunkt 
+befinden sich die IDS bereits auf ihrer Angriffstrecke. 
+Nach 05:54:30 k”nnen die Kampfhandlungen 
+jederzeit abgebrochen werden.
+:Spanish
+Aeronave@ 2
+Campo a‚reo@ 2
+Objetivo@ Interceptores enemigos
+Armas@ Aire aire
+Hora de despegue@ 05:45
+Tiempo de vuelo@ Variable
+Visibilidad@ Niebla ligera
+Su misi¢n consiste en enfrentar y distraer a los
+interceptores enemigos sobre el CAP en el  rea
+del campo a‚reo 3 del enemigo. De esta forma cuatro
+IDS pueden atacar el campo a‚reo. Trate de evitar el
+enfrentamiento antes de llegar al punto E, pues en
+‚se momento los IDS deben estar ejecutando su 
+ataque.	Se puede regresar a la base despu‚s de 
+las 05:54:30.
+:Italian
+Aerei@ 2
+Campi d'Aviazione@ 2
+Bersaglio@ Intercettatori Nemici
+Armi@ Aria-Aria
+Ora del decollo@ 05:45
+Tempo di volo@ Variabile
+Visibilit…@ Nebbia Leggera
+La vostra missione Š quella di ingaggiare e distrarre
+i caccia nemici in CAP nell'area dell'aereoporto nemico
+3. Questo dovrebbe permettere a quattro IDS di colpire
+l'aereoporto. Cercate di evitare il combattimento prima di
+raggiungere il punto E, in quel momento gli IDS
+dovrebbero essere in attacco. Siete liberi di
+disimpegnarvi in qualsiasi momento dopo le 05:54:30.
+:Data
+miss17.dta
+:Visibility
+2
+:Time
+05:45:00
+:Winddir
+070
+:Wind
+6
+:TargetCap
+
+
+

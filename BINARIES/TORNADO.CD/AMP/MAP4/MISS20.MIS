@@ -1,0 +1,65 @@
+:Title
+ADV - Free Fire
+:FrenchTitle
+ADV - Tir libre
+:GermanTitle
+ADV - Freier Angriff
+:SpanishTitle
+ADV - Fuego a discreci¢n
+:ItalianTitle
+ADV - Fuoco Libero
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target@ Your choice
+Weapons@ Your choice
+Take-off time@ Your choice
+Flight time@ Variable
+Visibility@ Clear
+Plan and fly your own ADV mission.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible@ Votre choix
+Armes@ Votre choix
+Heure de d‚collage@ Votre choix
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Planifiez et pilotez votre propre mission ADV.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel@ Frei w„hlbar
+Waffen@ Frei w„hlbar
+Startzeit@ Frei w„hlbar
+Flugdauer@ Variabel
+Sicht@ Klar
+Planen und fliegen Sie Ihre eigene ADV-Mission.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 4
+Objetivo@ El seleccionado
+Armas@ Las seleccionadas
+Hora de despegue@ La seleccionada
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+Planifique y realice su propia misi¢n ADV.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 4
+Bersaglio@ A Scelta
+Armi@ A Scelta
+Ora del decollo@ A Scelta
+Tempo di Volo@ Variabile
+Visibilit…@ Buona
+Pianificate e volate la vostra missione ADV.
+:Data
+miss20.dta
+:Visibility
+0
+:Wind
+0
+:TargetFreeFire
+
+
+

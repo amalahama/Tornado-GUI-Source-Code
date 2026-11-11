@@ -1,0 +1,110 @@
+:Title
+IDS - Locate and destroy supply train 
+:FrenchTitle
+IDS - Destruction d'un train
+:GermanTitle
+IDS - Versorgungszug zerst”ren
+:SpanishTitle
+IDS - Ataque al tren de provisiones
+:ItalianTitle
+IDS - Trovare e Distruggere un treno
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Rail Bridge
+Y@ Rail bridge 
+-@ Train 
+Weapons X@ 1000lb RET
+Y@ 1000lb RET 
+-@ BL.755, cannon
+Take-off time@ 19:00
+Flight time@ 18 min or more
+Visibility@ Clear
+Bring the train to a halt by destroying both bridges,
+then designate and attack it using radar. Enemy inter-
+ceptor activity is low. Do not stray over the nearby
+battle area.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Pont ferroviaire
+Y@ Pont ferroviaire
+-@ Train
+Armes X@ 1000lb RET
+Y@ 1000lb RET 
+-@ BL.755, canon
+Heure de d‚collage@ 19:00
+Dur‚e de vol@ 18 min ou plus
+Visibilit‚@ Bonne
+Arrˆtez le train en d‚truisant les deux ponts puis 
+d‚signez et attaquez-le au radar. L'activit‚ 
+d'interception de l'ennemi est faible. Ne vous 
+‚garez pas sur la zone de combat proche.
+:German
+Flugzeug@ 1
+Flugplatz@ 1
+Ziel X@ Eisenbahnbrcke
+Y@ Eisenbahnbrcke-@ Zug
+Waffen X@ 1000lb RET
+Y@ 1000lb RET 
+-@ BL.755 Kanone
+Startzeit@ 19:00
+Flugdauer@ 18 Min. oder l„nger
+Sicht@ Klar
+Durch Zerst”rung der beiden Brcken den Zug zum 
+Stillstand bringen, dann den Zug durch Einsatz von 
+Radar lokalisieren und angreifen. Die feindliche 
+Abfangj„geraktivit„t ist geringfgig. Das nahegelegene 
+Schlachtfeld zgig berfliegen.  
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 1
+Objetivo X@ Puente f‚rreo
+Y@ Puente f‚rreo
+-@ Tren 
+Armas X@ 1000lb RET
+Y@ 1000lb RET 
+-@ BL.755, ca¤¢n
+Hora de despegue@ 19:00
+Tiempo de vuelo@ 18 min o m s
+Visibilidad@ Despejado
+Detener el tren destruyendo ambos puentes, 
+localizarlo y atacarlo utilizando el radar. 
+La actividad de intercepci¢n del enemigo es 
+poca. No pase cerca del  rea de batalla.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Ponte Ferroviario
+Y@ Ponte Ferroviario
+-@ Treno
+Armi X@ 1000 libbre RET
+Y@ 1000 libbre RET
+-@ BL. 755, cannoncino
+Ora del decollo@ 19:00
+Tempo di volo@ 18 min o pi—
+Visibilit…@ Buona
+Fermate il treno distruggendo entrambi i ponti, poi
+attaccatelo utilizzando il radar. L'attivit… d'intercet-
+tazione nemica Š bassa. Non passate sopra l'area di 
+battaglia vicina.
+:Data
+miss8.dta
+:Time
+19:00:00
+:Wind
+0
+:Visibility
+0
+:AirSuper
+:TrainDepart3
+14,10
+:TrainArrive3
+15,14
+:TargetTrain
+:BL755
+2
+
+
+
+

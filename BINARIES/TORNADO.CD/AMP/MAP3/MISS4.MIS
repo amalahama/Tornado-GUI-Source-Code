@@ -1,0 +1,96 @@
+:Title
+IDS - Command HQ
+:FrenchTitle
+IDS - Centre de commandement
+:GermanTitle
+IDS - Hauptkommandozentrale
+:SpanishTitle
+IDS - Comando central 
+:ItalianTitle
+IDS - Quartier General
+:Description
+Aircraft@ 2 
+Airfield@ 4 
+Target X@ Bunker
+Y@ Bunker
+Weapons X@ 1000lb LGB
+Y@ 1000lb LGB
+Take-off time@ 00:30
+Flight time@ 17 min
+Visibility@ Clear     
+High altitude laser-guided bomb attack on command
+bunkers at two separate sites; a military base and
+an airfield. Two ADV Tornados are detailed to provide
+close escort.  
+:French
+Avions@ 2 
+Champs d'aviation@ 4 
+Cible X@ Bunker
+Y@ Bunker
+Armes X@ 1000lb LGB
+Y@ 1000lb LGB
+Heure de dÇcollage@ 00:30
+DurÇe de vol@ 17 min
+VisibilitÇ@ Bonne
+Attaque haute altitude avec bombes guidÇes au 
+laser sur des bunkers de commandement Ö deux sites 
+diffÇrents : une base militaire et un champ d'aviation. 
+Deux Tornados ADV fourniront une escorte.  
+:German
+Flugzeug@ 2 
+Flugplatz@ 4 
+Ziel X@ Bunker
+Y@ Bunker
+Waffen X@ 1000lb LGB
+Y@ 1000lb LGB
+Startzeit@ 00:30
+Flugdauer@ 17 Min.
+Sicht@ Klar 
+Lasergesteuerter Bombenangriff aus hoher Flughîhe 
+auf  Kommandobunker an zwei verschiedenen Stand-
+orten; einem MilitÑrstÅtzpunkt und einem Flugplatz.
+Zwei ADV Tornados wurden als Geleitschutz abko-
+mandiert.   
+:Spanish
+Aeronave@ 2 
+Campo aÇreo@ 4 
+Objetivo X@ Refugio
+Y@ Refugio
+Armas X@ 1000lb LGB
+Y@ 1000lb LGB
+Hora de despegue@ 00:30
+Tiempo de vuelo@ 17 min
+Visibilidad@ Despejado
+Ataque de gran altitud con bombas guiadas por l†ser
+sobre el refugio del comando central en dos instala-
+ciones separadas; una base militar y un campo aÇreo.
+Se dispone de dos Tornados ADV que est†n 
+encargados de escoltarlo.
+:Italian
+Aerei@ 2
+Campo d'Aviazione@ 4
+Bersaglio X@ Bunker
+Y@ Bunker
+Armi X@ 1000 LGB
+Y@ 1000 LGB
+Ora del Decollo@ 00:30
+Tempo di Volo@ 17 min
+VisibilitÖ@ Buona
+Un attacco con bombe guidate dal laser da grande
+altitudine sui bunker di comando in due luoghi separati;
+una base militare e un aereoporto. Due Tornado ADV
+sono previsti come scorta.
+:Data
+miss4.dta
+:Winddir
+412
+:Wind
+16
+:Visibility
+0
+:Time
+00:30:00
+:AirSuper
+
+
+

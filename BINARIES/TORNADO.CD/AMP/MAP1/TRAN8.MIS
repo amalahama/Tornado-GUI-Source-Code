@@ -1,0 +1,116 @@
+:Title
+IDS - OCU - Seek and destroy trucks
+:FrenchTitle
+IDS - OCU - Chercher et dÇtruire des camions
+:GermanTitle
+IDS - OCU - Laster suchen und zerstîren
+:SpanishTitle
+IDS - OCU - Localizar y destruir camiones 
+:ItalianTitle
+IDS - OCU - Cercare e distruggere dei camion
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Convoy of trucks
+Weapons X@ BL.755 or Cannon
+Take-off time@ 09:00
+Flight time@ 14 min
+Visibility@ Clear
+Your objective is to attack a stationary column of
+trucks located near waypoint X. Use your ground 
+radar to find the target, then either designate it as a
+Target of Opportunity for a laydown attack, or use
+Manual mode delivery. If you choose to make a guns
+attack, keep your dive shallow and pull up at
+minimum recommended range, if not before.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Convoi de camions
+Armes X@ BL.755 ou Canon
+Heure de dÇcollage@ 09:00
+DurÇe de vol@ 14 min
+VisibilitÇ@ Bonne
+Votre objectif est d'attaquer une colonne stationnaire 
+de camions situÇe präs du point X. Utilisez votre radar 
+au sol pour trouver la cible, puis dÇsignez-la comme 
+une cible d'opportunitÇ pour un bombardement ou 
+utilisez le mode lancement manuel. Si vous choisissez 
+de faire une attaque manuelle, gardez votre piquÇ peu
+profond et remontez Ö la portÇe minimum 
+recommandÇe, sinon avant.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Laster-Konvoi
+Waffen X@ BL.755 oder Kanone
+Startzeit @ 09:00
+Flugzeit @ 14 min
+Sicht@ Klar
+Ihr Ziel ist, eine stillstehende Reihe von Lastwagen
+in der NÑhe von Wendepunkt X anzugreifen. Machen 
+Sie das Ziel mit Ihrem Bodenradar ausfindig und 
+weisen Sie es dann entweder als Zielchance fÅr einen 
+gelenkten Angriff aus oder wÑhlen Sie den Modus fÅr 
+manuellen Abschu·. Wenn Sie sich fÅr einen Angriff 
+mit der Kanone entscheiden, so tauchen Sie flach ab 
+und ziehen Sie bei der empfohlenen Mindestreichweite 
+hoch, mîglicherweise sogar frÅher.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo X@ Convoy de camiones 
+Armas X@ BL.755 o Ca§¢n
+Hora de despegue@ 09:00
+Tiempo de vuelo@ 14 min
+Visibilidad@ Despejado
+El objetivo es atacar una columna estacionaria de 
+camiones cerca del punto X. Use el radar de tierra
+para localizar el objetivo, y se§†lelo como el de
+oportunidad para un ataque de precisi¢n, o utilice 
+el modo de lanzamiento manual. Si desea hacer un 
+ataque con ametralladoras, mantenga la nariz recta 
+y ascienda a la altura m°nima recomendada, si no lo 
+hace antes.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Convoglio di Camion
+Armi X@ BL.755 o Cannoncino
+Ora del Decollo@ 09:00
+Tempo di Volo@ 14 min
+VisibilitÖ@ Buona
+Il vostro obbiettivo ä quello di attaccare una
+colonna di camion che si trova nei pressi del punto X.
+Usate il radar di terra per trovare il bersaglio, quindi
+potete sia designarlo come OpportunitÖ di Bersaglio,
+oppure usare il modo manuale per colpirlo. Se scegliete
+di fare un attacco con il cannoncino, puntate verso il
+basso e cabrate alla minima distanza raccomandata,
+se non prima.
+:Data
+tran8.dta
+:Time
+09:00:00
+:Enemy
+0
+:Gndfire
+100
+:Visibility
+0
+:TruckDepart3
+50,20
+:TruckArrive3
+48,20
+:BL755
+2
+:AirSuper
+:TargetTruck
+
+
+
+
+
+
+
+

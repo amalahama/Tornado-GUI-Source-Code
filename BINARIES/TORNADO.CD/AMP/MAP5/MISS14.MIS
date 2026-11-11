@@ -1,0 +1,89 @@
+:Title
+IDS - Bombing Blind
+:FrenchTitle
+IDS - Bombardement aveugle
+:GermanTitle
+IDS - Blind-Bombardierung
+:SpanishTitle
+IDS - Bombardeo a ciegas
+:ItalianTitle
+IDS - Bombardamento alla cieca
+:Description
+Aircraft@ 6
+Airfield@ 2
+Target X@ Military Buildings
+Target Y@ Military Buildings
+Weapons @ GPB1000
+Take-off Time@ 06:00
+Flight Time@ 19 mins
+Visibility@ Overcast
+Cloud cover prevents the use of LGB, so your formation
+is making area attacks on two large targets, a military
+base and a supply depot.
+:French
+Avions@ 6
+Terrains d'aviation@ 2
+Cible X@ Bƒtiments militaires
+Cible Y@ Bƒtiments militaires
+Armes @ GPB1000
+Heure de d‚collage@ 06:00
+Dur‚e de vol@ 19 min
+Visibilit‚@ Couverte
+La couche nuageuse interdit le recours aux LGB, donc
+votre formation effectue des attaques de zone sur deux
+grosses cibles, une base militaire et un d‚p“t de
+ravitaillement.
+:German
+Flugzeug@ 6
+Flugplatz@ 2
+Ziel X@ Milit„rgeb„ude
+Ziel Y@ Milit„rgeb„ude
+Waffen @ GPB1000
+Startzeit@ 06:00
+Flugdauer@ 19 Min.
+Sicht@ Bew”lkt
+Die Wolkendecke verhindert den Einsatz der LGB,
+deshalb fhrt Ihre Formation Gebietsangriffe auf zwei
+groáe Angriffsziele durch - einen Milit„rsttzpunkt
+und ein Versorgungsdepot.
+:Spanish
+Aeronave@ 6
+Campo a‚reo@ 2
+Objetivo X@ Instalaciones militares
+Objetivo Y@ Instalaciones militares
+Armas @ GPB1000
+Hora de despegue@ 06:00
+Tiempo de vuelo@ 19 mins
+Visibilidad@ Nublado
+Las nubes impiden un ataque a gran altura, por 
+esta raz¢n la formaci¢n realiza un ataque sobre
+dos  reas extensas, una base militar y un dep¢sito
+de abastecimiento.
+:Italian
+Aereo@ 6
+Campo d'aviazione@ 2
+Obiettivo X@ Installazioni militari
+Obiettivo Y@ Installazioni militari
+Armi@ GPB1000
+Ora di decollo@ 06:00
+Tempo di volo@ 19 min
+Visibilit…@ Nuvoloso
+Le nubi impediscono di sferrare un attacco ad
+alta quota. Per questo motivo, la formazione
+effettua un attacco su due aree estese, una base
+militare e un deposito di approvvigionamento.
+:Time
+06:00:00
+:Winddir
+490
+:Wind
+2
+:Visibility
+1
+:AirSuper
+:EWR
+8
+:Data
+miss14.dta
+
+

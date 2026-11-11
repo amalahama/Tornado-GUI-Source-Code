@@ -1,0 +1,96 @@
+:Title
+IDS - OCU - Battlefield support
+:FrenchTitle
+IDS - OCU - Soutien au champ de bataille
+:GermanTitle
+IDS - OCU - SchlachtfeldunterstÅtzung
+:SpanishTitle
+IDS - OCU - Soporte al campo de batalla
+:ItalianTitle
+IDS - OCU - Supporto al campo di battaglia
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Enemy ground forces
+Weapons X@ BL.755
+Take-off time@ 16:30
+Flight time@ 12 min
+Visibility@ Clear
+A solo mission to provide battlefield support on the
+Western front.  You are carrying BL.755, ALARM and
+defence pods. Pinpoint targets using your ground
+radar and take care not to hit allied forces. Waypoint
+X is only an approximate position.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Forces ennemies au sol
+Armes X@ BL.755
+Heure de dÇcollage@ 16:30
+DurÇe de vol@ 12 min
+VisibilitÇ@ Bonne
+Une mission en solo pour offrir au champ de bataille 
+un soutien au front occidental. Vous portez BL.755, 
+ALARM et des capsules dÇfensives. Localisez les 
+cibles prÇcisÇment avec votre radar au sol et faites 
+attention de ne pas tirer sur les forces alliÇes. 
+Le point X n'est qu'une position approximative.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Feindliche Bodentruppen
+Waffen X@ BL.755
+Startzeit@ 16:30
+Flugzeit@ 12 min
+Sicht@ Klar
+Ein Alleingang zur Bereitstellung von 
+SchlachtfeldunterstÅtzung an der Westfront.  Sie 
+sind mit BL.755, ALARM und Verteidigungsaggregaten 
+ausgerÅstet. Ziele mit dem Bodenradar ausmachen und 
+dabei darauf achten, die alliierten StreitkrÑfte nicht 
+zu treffen. Wendepunkt X ist nur eine geschÑtzte 
+Position.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo X@ Fuerzas de tierra enemigas
+Armas X@ BL.755
+Hora de despegue@ 16:30
+Tiempo de vuelo@ 12 min
+Visibilidad@ Despejado
+Una misi¢n individual para dar soporte al campo 
+de batalla en el frente occidental. Se dispone 
+de bombas BL.755, misiles ALARM y armamento de 
+defensa. Seleccione los objetivos con el radar 
+de tierra y enga cuidado con las fuerzas aliadas. 
+El punto X corresponde a una posici¢n aproximada.
+:Italian
+Aereo@ 1
+Campo d'aviazione@ 1
+Bersaglio X@ Forze nemiche a terra
+Armi X@ BL.755
+Ora del Decollo@ 16:30
+Tempo di volo@ 12 min
+VisibilitÖ@ Buona
+Una missione in solitario per dare supporto alle truppe
+di terra sul fronte occidentale. Siete armati con BL.755,
+ALARM e pod difensivi. Trovate i bersagli utilizzando
+il radar a terra e state attenti a non colpire truppe alleate.
+Il punto di riferimento X ä solo una posizione
+approssimativa.
+:Data
+simu18.dta
+:Time
+16:30:00
+:Wind
+19
+:Winddir
+412
+:AirSuper
+:Alarm
+4
+:Visibility
+0
+:TargetAFV
+
+

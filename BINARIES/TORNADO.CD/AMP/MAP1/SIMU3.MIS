@@ -1,0 +1,102 @@
+:Title
+IDS - Landing practice
+:FrenchTitle
+IDS - Entraånement Ö l'atterrissage
+:GermanTitle
+IDS - LandeÅbung
+:SpanishTitle
+IDS - Pr†ctica de aterrizaje
+:ItalianTitle
+IDS - Pratica di Atterraggio
+:Description
+Aircraft@ 1
+Airfield@ 1
+Objective@ Landing practice
+Take-off time@ 13:00
+Flight time@ Variable
+Visibility@ Clear
+You start airborne just outside ILS range and almost
+aligned with the runway on a heading of 270. The
+stored flightplan is set up to allow "touch and go"
+circuits of the airfield, but keep an eye on your fuel
+level. Adjust the Time figure below to practise in
+different lighting conditions
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Objectif@ Entraånement Ö l'atterrissage
+Heure de dÇcollage@ 13:00
+DurÇe de vol@ Variable
+VisibilitÇ@ Bonne
+Vous dÇmarrez en vol, juste hors de la portÇe ILS et 
+presque paralläle Ö la piste d'envol Ö un angle de 
+270. Le plan de vol en mÇmoire est rÇglÇ pour 
+permettre des circuits 'toucher- dÇcoller' du champ 
+d'aviation, mais attention Ö votre niveau de carburant. 
+Ajustez l'horaire ci-dessous pour vous entraåner dans 
+diffÇrentes conditions ambiantes.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ LandeÅbung
+Startzeit@ 13:00
+Flugzeit@ Variabel
+Sicht@ Klar
+Sie beginnen im Flug gerade au·erhalb der ILS 
+Reichweite und fast parallel zur Startbahn mit einem 
+Kurs von 270. Der gespeicherte Flugplan ist dazu 
+programmiert, Umkreisungen des Flugfelds mit 
+"Durchstarten" zuzulassen, aber behalten Sie dabei 
+den Treibstoffpegel im Auge. Stellen Sie die 
+nachstehende Zeitangabe um, um unter 
+verschiedenen LichtverhÑltnissen zu Åben.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Pr†ctica de aterrizaje
+Hora de despegue@ 13:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+El vuelo comienza justamente fuera del rango ILS y
+casi alineado con la pista en la cabecera de 270
+grados. El plan de vuelo almacenado est† programado
+para permitir los circuitos de "toque y despegue" del
+campo aÇreo, pero tenga cuidado con el nivel de
+combustible. Ajuste el valor del tiempo para practicar 
+en las diferentes condiciones de luz.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Obbiettivo@ Pratica d'atterraggio
+Ora del Decollo@ 13:00
+Tempo di Volo@ Variabile
+VisibilitÖ@ Buona
+Iniziate il volo appena fuori dal raggio ILS e quasi
+allineati con la pista d'atterraggio con rotta 270 gradi.
+Il piano di volo collegato ä predisposto per permettere
+un "touch and go" sulla pista, ma tenete d'occhio il
+livello del carburante. Regolate l'orario di volo per
+esercitarvi con differenti condizioni di visibilitÖ.
+:Data
+simu3.dta
+:Time
+13:00:00
+:Wind
+0
+:Winddir
+0
+:Visibility
+0
+:Airborne
+:AirborneZft
+4000
+:AirborneHdg
+384
+:AirborneSpeed
+450
+:AirborneX
+21
+:AirborneY
+16
+
+

@@ -1,0 +1,108 @@
+:Title
+IDS - Battlefield air interdiction
+:FrenchTitle
+IDS - Interdiction aÇrienne
+:GermanTitle
+IDS - Truppenisolierung
+:SpanishTitle
+IDS - Ataque aÇreo sobre el campo de batalla
+:ItalianTitle
+IDS - Interdizione Aerea sul Campo di Battaglia
+:Description
+Aircraft@ 2
+Airfield@ 2
+Target X@ Battlefield AA threats
+Y@ Road bridge
+Z@ Ground forces
+Weapons X@ ALARM
+Y@ 1000lb RET
+Z@ BL.755
+Take-off time@ 18:15
+Flight time@ 14 min 
+Visibility@ Overcast     
+Both Tornados first launch ALARM into the battle area.
+Routes to the Eastern front are then cut before return-
+ing to attack ground forces near Z - use radar to
+designate and attack any convenient target. Take
+care to avoid striking Allied forces.
+:French
+Avions@ 2
+Champs d'aviation@ 2
+Cible X@ Dangers champ de bataille
+Y@ Pont routier
+Z@ Forces au sol
+Armes X@ ALARM
+Y@ 1000lb RET
+Z@ BL.755
+Heure de dÇcollage@ 18:15
+DurÇe de vol@ 14 min 
+VisibilitÇ@ Couverte
+Les deux Tornados commencent par lancer des 
+ALARM dans la zone de bataille. La route du front 
+oriental est ensuite coupÇe avant de revenir attaquer 
+les forces au sol präs de Z - utilisez le radar pour 
+dÇsigner et attaquer toute cible facile.
+:German
+Flugzeug@ 2
+Flugplatz@ 2
+Ziel X@ AA Schlachtfeld-Bedrohungen
+Y@ BrÅcke
+Z@ Bodentruppen
+Waffen X@ ALARM
+Y@ 1000lb RET
+Z@ BL.755
+Startzeit@ 18:15
+Flugdauer@ 14 Min. 
+Sicht@ Bewîlkt     
+Beide Tornados werfen zuerst ALARM-Raketen Åber 
+dem Schlachtfeld ab. Vor dem Angriff auf Bodentruppen 
+in der NÑhe von Streckenabschnitt Z, den Weg zur 
+Ostfront abschneiden. Unter Verwendung von Radar 
+jedes beliebige Ziel anvisieren und angreifen.   
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 2
+Objetivo X@ Bater°as AA del campo de batalla
+Y@ Puente del camino
+Z@ Fuerzas de tierra
+Armas X@ ALARM
+Y@ 1000lb RET
+Z@ BL.755
+Hora de despegue@ 18:15
+Tiempo de vuelo@ 14 min 
+Visibilidad@ Nublado
+Los dos Tornados primero lanzan misiles ALARM al 
+†rea de batalla. Las rutas al frente del este est†n 
+cortadas antes de regresar a atacar las fuerzas de 
+tierra cerca a Z - utilice el radar para localizar 
+y atacar cualquier objetivo conveniente.
+:Italian
+Aerei@ 2
+Campi d'Aviazione@ 2
+Bersaglio X@ Minaccie AA sul Campo di Battaglia
+Y@ Ponte
+Z@ Truppe di Terra
+Armi X@ ALARM
+Y@ 1000 libbre RET
+Z@ BL.755
+Ora del decollo@ 18:15
+Tempo di volo@ 14 min
+VisibilitÖ@ Coperto
+Entrambi i Tornado prima lanceranno gli ALARM nell'area
+di battaglia. Le rotte verso il fronte est devono essere
+tagliate prima di passare all'attacco a terra delle truppe
+presso il punto Z - usate il radar per designare e
+attaccare ogni bersaglio utile.
+:Data
+miss5.dta
+:Visibility
+1
+:Wind
+9
+:Winddir
+7
+:Time
+18:15:00
+:TargetAFV
+
+

@@ -1,0 +1,84 @@
+:Title
+IDS - OCU - Disused military building
+:FrenchTitle
+IDS - OCU - Bƒtiment militaire d‚saffect‚
+:GermanTitle
+IDS - OCU - Leerstehendes Milit„rgeb„ude
+:SpanishTitle
+IDS - OCU - Instalaci¢n militar en desuso    
+:ItalianTitle
+IDS - OCU - Costruzione Militare in Disuso
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Military building
+Weapons X@ 1000lb GPB
+Take-off time@ 18:45
+Flight time@ 14 min
+Visibility@ Clear
+This is a straightforward loft-bombing attack over hills
+onto a disused military site. You are also carrying two
+AIM-9L missiles and defence pods.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Bƒtiment militaire
+Armes X@ 1000lb GPB
+Heure de d‚collage@ 18:45
+Dur‚e de vol@ 14 min
+Visibilit‚@ Bonne
+Une attaque simple par bombardement en mont‚e sur 
+des collines, sur un site militaire d‚saffect‚. Vous 
+transportez ‚galement deux missiles AIM-9L et des 
+capsules de d‚fense.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Milit„rgeb„ude
+Waffen X@ 1000lb GPB
+Startzeit@ 18:45
+Flugzeit@ 14 min
+Sicht@ Klar
+Dies ist ein einfacher Sturzbombardierangriff ber 
+Hgel auf einen ehemaligen Milit„rsttzpunkt. Sie 
+sind auáerdem mit zwei AIM-9L Geschossen und 
+Verteidigungsaggregaten	ausgerstet.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 1
+Objetivo X@ Instalaci¢n militar  
+Armas X@ 1000lb GPB
+Hora de despegue@ 18:45
+Tiempo de vuelo@ 14 min
+Visibilidad@ Despejado 
+Este es un bombardeo de ascenso directo sobre las 
+colinas a una instalaci¢n militar en desuso. Se dispone 
+de dos misiles AIM-9L y armamento de defensa.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Costruzione Militare
+Armi X@ 1000 libbre GPB
+Ora di Decollo@ 18:45
+Tempo di volo@ 14 min
+Visibilit…@ Buona
+Questo Š un attacco con bombardamento a parabola
+oltre le colline a un complesso militare in disuso.
+Portate anche due missili AIM-9L e i pod difensivi.
+:Data
+tran4.dta
+:Time
+18:45:00
+:Enemy
+0
+:Gndfire
+100
+:Visibility
+0
+:AirSuper
+
+
+
+
+
+

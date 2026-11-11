@@ -1,0 +1,108 @@
+:Title
+IDS - Airfield Loft
+:FrenchTitle
+IDS - Mont‚e terrain d'aviation
+:GermanTitle
+IDS - Bogenabwurf auf Flugplatz
+:SpanishTitle
+IDS - Ataque a‚reo
+:ItalianTitle
+IDS - Attacco aereo
+:Description
+Aircraft@ 6
+Airfield@ 1
+Target @ Enemy Airfield 1
+Weapons@ GPB1000
+Take-off Time@ 22:00
+Flight Time@ 16 mins
+Visibility@ Overcast
+Your mission is to provide defence suppression for an
+airfield raid. The overcast rules out LGB and the targets
+are hardened, so it has to be a low-level attack to
+achieve adequate accuracy. As a tactical experiment,
+no ALARM will be used on this mission. You will run in
+at 1000 feet with ground radar on. There should be
+mobile defences near waypoint X, so radar-designate
+these and perform a loft attack.
+:French
+Avions@ 6
+Terrains d'aviation@ 1
+Cible @ Terrain d'aviation ennemi 1
+Armes@ GPB1000
+Heure de d‚collage@ 22:00
+Dur‚e du vol@ 16 min
+Visibilit‚@ Couverte
+Votre mission est de fournir la suppression des d‚fenses
+pour une attaque de terrain d'aviation. Le temps couvert
+interdit l'usage des LGB et les cibles sont durcies. Il
+faut donc que ce soit une attaque … basse altitude pour
+arriver … obtenir la pr‚cision ad‚quate. Comme
+exp‚rience tactique, aucun ALARM ne sera utilis‚ pour
+cette mission. Vous arriverez … 1000 pieds avec le radar
+sol en marche.
+:German
+Flugzeug@ 6
+Flugplatz@ 1
+Ziel @ Feindlicher Flugplatz 1
+Waffen@ GPB1000
+Startzeit@ 22:00
+Flugdauer@ 16 Min.
+Sicht@ Bew”lkt
+Ihr Auftrag besteht darin, die Verteidigung w„hrend
+eines Angriffes auf einen Flugplatz zu unterdrcken.
+Aufgrund der Witterungsverh„ltnisse k”nnen
+LGB-Bomben nicht eingesetzt werden; da es sich um
+uneinnehmbare Ziele handelt, kann der gewnschte
+Genauigkeitsgrad nur in einem Tiefflugangriff erreicht
+werden. Bei diesem Einsatz werden keine
+ALARM-Raketen mitgefhrt, da er als ein strategisches
+Experiment durchgefhrt wird.
+:Spanish
+Aeronave@ 6
+Campo a‚reo@ 1
+Objetivo @ Campo a‚reo enemigo 1
+Armas@ GPB1000
+Hora de despegue@ 22:00
+Tiempo de vuelo@ 16 mins
+Visibilidad@ Nublado
+La misi¢n consiste en eliminar las defensas para la
+realizaci¢n posterior de un ataque a‚reo. Las condi-
+ciones de visibilidad excluyen la posibilidad de un
+ataque LGB y adem s los objetivos est n fuertemente
+protegidos. Para mayor exactitud, el ataque debe ser
+a baja altura. Como t ctica, no se utilizar n misiles 
+ALARM. La altura de vuelo ser  de 1.000 pies y el 
+radar de tierra debe estar activado.
+:Italian
+Aereo@ 6
+Campo d'aviazione@ 1
+Obiettivo @ Campo d'aviazione nemico 1
+Armi@ GPB1000
+Ora di decollo@ 22:00
+Tempo di volo@ 16 min
+Visibilit…@ Nuvoloso
+La missione consiste nell'eliminare la difesa 
+nemica per sferrare un attacco aereo. Le
+condizioni di visibilit… escludono la possibilit…
+di un attacco con LGB; inoltre, gli obiettivi sono
+estremamente ben protetti. Per una maggiore precisione,
+l'attacco deve effettuarsi a bassa quota. Come
+tattica, non si useranno i missili ALARM. La quota di
+volo sar… di 1000 piedi e il radar di terra dovr…
+essere attivato.
+:Time
+22:00:00
+:Winddir
+20
+:Wind
+5
+:Visibility
+1
+:TargetAA
+:AirSuper
+:EWR
+8
+:Data
+miss17.dta
+
+

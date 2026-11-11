@@ -1,0 +1,58 @@
+:Title
+Level 2 - Resistance 
+:FrenchTitle
+Niveau 2 - Resistance 
+:GermanTitle
+Stufe 2 - Resistance 
+:SpanishTitle
+Nivel 2 - Resistance
+:ItalianTitle
+Livello 2 - Resistance
+:Description
+Enemy aims@ Capture Allied territory
+Allied aims@ Defend Allied territory
+
+Following the collapse of diplomatic relations, 
+invasion by Orange forces is now imminent. The Allies   
+are well prepared but expect a tough campaign. 
+:French
+Objectif ennemi@ Capturer le territoire alli‚
+Objectif alli‚@ D‚fendre le territoire alli‚
+
+AprŠs l'‚croulement des relations diplomatiques,
+l'invasion par les forces Orange est maintenant
+imminente. Les alli‚s sont bien pr‚par‚s mais
+s'attendent … une campagne difficile.
+:German
+Ziel des Feindes@ Gebiet der Alliierten zu erobern
+Ziel der Alliierten@ Gebiet der Alliierten zu verteidigen
+
+Nach dem Abbruch der diplomatischen Verbindungen,
+steht der Angriff der orangen Streitkr„fte unmittelbar
+bevor. Die Alliierten sind gut vorbereitet, erwarten aber 
+einen schwere Kampagne.
+:Spanish
+Objetivo del enemigo@ Capturar territorio aliado
+Objetivo aliado@ Defender territorio aliado
+
+Despu‚s del colapso de las relaciones diplom ticas, 
+es eminente una invasi¢n de las fuerzas Naranja. 
+Los aliados est n bien preparados pero esperan una 
+dif¡cil campa¤a.
+:Italian
+Obbiettivi Nemici@ Catturare Territori Alleati
+Obbiettivi Alleati@ Difendere Territori Alleati
+
+In seguito al collasso delle relazioni diplomatiche,
+l'invasione delle forze Arancioni Š ormai imminente.
+Gli Alleati sono ben preparati ma si aspettano una
+dura campagna.
+:Data
+camp5.dta
+:AlliedSectors
+457
+:EnemySectors
+657
+:CampaignLevel
+2
+

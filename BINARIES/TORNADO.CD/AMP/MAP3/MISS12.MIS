@@ -1,0 +1,118 @@
+:Title
+IDS - Scud hunting
+:FrenchTitle
+IDS - Chasse aux Scuds
+:GermanTitle
+IDS - Scud-Jagd
+:SpanishTitle
+IDS - Cacer¡a de misiles Scud 
+:ItalianTitle
+IDS - Caccia ai Missili Scud
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target@ Mobile Scud lanchers
+Weapons@ 1000lb LGB
+Take-off time@ 14:45
+Flight time@ 19 min or more
+Visibility@ Clear 
+Locate and destroy four MAZ-543 missile TELs
+(Transporter/Erector/Launchers) believed to be in
+the area between waypoints X and Y. Use radar to
+locate potential targets, then identify and attack
+using TIALD. The Allies have air supremacy, so you
+will not be troubled by interceptors.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible@ Lanceurs mobiles de Scuds
+Armes@ 1000lb LGB
+Heure de d‚collage@ 14:45
+Dur‚e de vol@ 19 min ou plus
+Visibilit‚@ Bonne
+Trouvez et d‚truisez quatre TEL (transporteurs/
+‚recteurs/lanceurs) de missiles MAZ-543 que l'on 
+pense se trouver entre les points X et Y. Utilisez 
+le radar pour trouver les cibles potentielles, puis 
+identifiez et attaquez avec TIALD. Les alli‚s ont la 
+supr‚matie a‚rienne : vous ne serez pas d‚rang‚ 
+par des intercepteurs.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel@ Mobile Scud-Abschuárampen
+Waffen@ 1000lb LGB
+Startzeit@ 14:45
+Flugdauer@ 19 Min. oder l„nger
+Sicht@ Klar 
+Vier MAZ-543 Raketen TEL-Abschuárampen, die 
+sich angeblich zwischen den Streckenabschnitten X 
+und Y befinden, sind zu lokalisieren und  zu zerst”ren. 
+Potentielle Ziele mit Radar ermitteln, dann mit Hilfe 
+von TIALD identifizieren und angreifen. Die alliierten 
+Truppen beherrschen den Luftraum, deshalb muá mit 
+Abfangj„gern nicht gerechnet werden.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 4
+Objetivo@ Lanzaderas m¢viles de Scud 
+Armas@ 1000lb LGB
+Hora de despegue@ 14:45
+Tiempo de vuelo@ 19 min o m s
+Visibilidad@ Despejado
+Localizar y destruir cuatro TELs (Transporte/Erector/
+Lanzadera) MAZ-543 que sirven para el lanzamiento 
+de misiles, se cree que est n en el  rea localizada 
+entre los puntos X y Y.	Utilice el radar para localizar 
+los objetivos potenciales, identifique y ataque 
+utilizando TIALD. Los aliados disponen de la 
+supremac¡a a‚rea, por lo tanto no se preocupe por 
+los interceptores.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 4
+Bersaglio@ Rampa Mobile Scud
+Armi@ 1000 libbre LGB
+Ora del decollo@ 14:45
+Tempo di Volo@ 19 min o pi—
+Visibilit…@ Buona
+Trovate e distruggete quattro rampe MAZ-543 per missili
+che si ritengono nell'area posta tra i punti X e Y.
+Usate il radar per trovare i bersagli potenziali, quindi
+identificateli e attaccate usando il TIALD. Gli alleati
+possiedono la supremazia aerea, quindi non avrete
+problemi con altri caccia.
+:Data
+miss12.dta
+:Time
+14:45:00
+:Visibility
+0
+:Scud1
+7,2
+:Scud2
+8,2
+:Scud3
+10,3
+:Scud4
+11,4
+:TrainDepart3
+4,0
+:TrainArrive3
+11,4
+:TrainDepart4
+13,1
+:TrainArrive4
+13,5
+:TruckDepart3
+23,10
+:TruckArrive3
+3,11
+:TruckDepart4
+27,3
+:TruckArrive4
+20,18
+:AirSuper
+:TargetScud
+
+

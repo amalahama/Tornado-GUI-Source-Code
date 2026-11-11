@@ -1,0 +1,104 @@
+:Title
+IDS - C-Cubed Blackout
+:FrenchTitle
+IDS - Elimination des 3C
+:GermanTitle
+IDS - C-Cubed Blackout
+:SpanishTitle
+IDS - Destrucci¢n del centro de log°stico
+:ItalianTitle
+IDS - Distruzione del centro logistico
+:Description
+Aircraft@ 4
+Airfield@ 2
+Target X@ Comms Centre
+Target Y@ Comms Centre
+Weapons@ RET1000
+Take-off Time@ 20:00
+Flight Time@ 19 min
+Visibility@ Overcast
+This is a multi-aircraft strike against the enemy's
+Command, Control and Communications (C-cubed)
+systems. Your section of two aircraft will bomb two
+sites where an EWR is co-located with a major comms
+centre, while the other pair of Tornados suppress
+the defences with indirect ALARMs.
+:French
+Avions@ 4
+Terrain d'aviation@ 2
+Cible X@ Centre Comms
+Cible Y@ Centre Comms
+Armes@ RET1000
+Heure de dÇcollage@ 20:00
+DurÇe du vol@ 21 min
+VisibilitÇ@ Couvert
+Il s'agit d'une attaque Ö plusieurs avions contre les
+systämes de Commande, Contrìle et Communication
+(3C) de l'ennemi. Votre section de deux avions
+bombardera deux sites oó se situe un EWR dans un
+grand centre de communications alors que l'autre
+paire de Tornados supprimera les dÇfenses avec des
+ALARM indirects.
+:German
+Flugzeug@ 4
+Flugplatz@ 2
+Ziel X@ Kommunikationszentrale
+Ziel Y@ Kommunikationszentrale
+Waffen@ RET1000
+Startzeit@ 20:00
+Flugdauer@ 21 Min.
+Sicht@ Bewîlkt
+Hierbei handelt es sich um einen Angriff mit mehreren 
+Flugzeugen auf die Befehls-, Steuerungs- und
+Kommunikationssysteme des Feindes. Ihre aus zwei
+Flugzeugen bestehende Abteilung nimmt zwei Standorte
+mit EWR und einer Hauptkommunikationszentrale unter
+Beschu·, wÑhrend die anderen beiden Tornados die
+Verteidigung mit indirekten ALARM-Raketen
+unterdrÅcken.
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 2
+Objetivo X@ Centro de comunicaciones
+Objetivo Y@ Centro de comunicaciones
+Armas@ RET1000
+Hora de despegue@ 20:00
+Tiempo de vuelo@ 21 min
+Visibilidad@ Nublado
+Este es un ataque combinado contra los sistemas
+de comando, control y comunicaciones. Su escuadr¢n
+de dos aeronaves bombardear† dos centros de radar
+que est†n enlazados con un centro importante de
+comunicaciones, mientras que otros dos Tornados se
+encargar†n de la eliminaci¢n de las defensas con
+misiles ALARM en forma indirecta.
+:Italian
+Aereo@ 4
+Campo d'aviazione@ 2
+Obiettivo X@ Centro delle comunicazioni
+Obiettivo Y@ Centro delle comunicazioni
+Armi@ RET1000
+Ora di decollo@ 20:00
+Tempo di volo@ 21 min
+VisibilitÖ@ Nuvoloso
+Si tratta di un attacco combinato ai sistemi di
+comando, controllo e comunicazioni. Il vostro
+squadrone di due aerei bombarderÖ altrettanti
+centri radar collegati ad un importante centro
+di comunicazioni, mentre due altri Tornado si
+occuperanno dell'eliminazione delle difese
+nemiche usando i missili ALARM in forma indiretta.
+:Time
+20:00:00
+:Winddir
+100
+:Wind
+8
+:Visibility
+1
+:EWR
+2
+:Data
+miss5.dta
+
+

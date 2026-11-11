@@ -1,0 +1,91 @@
+:Title
+Level 1 - Liberation 
+:FrenchTitle
+Niveau 1 - Liberation
+:GermanTitle
+Stufe 1 - Liberation
+:SpanishTitle
+Nivel 1 - Liberation
+:ItalianTitle
+Livello 1 - Liberation
+
+:Description
+Enemy aims@ Defend captured territory
+Allied aims@ Recapture lost territory
+
+In a recent surprise attack, Orange forces invaded
+and captured a strip of territory along the frontier.
+They are now consolidating their gains and rebuilding
+their forces. International reaction has been unusu-
+ally strong and swift, and a powerful Allied force
+with UN backing is poised to attack and recover the
+territory seized. Enemy force and stock levels are
+still depleted after the recent fighting, but there
+is no excuse for complacency.
+:French
+Objectif ennemi@ DÇfendre les territoires capturÇs
+Objectif alliÇ@ Recapturer les territoires perdus
+
+Dans une attaque surprise rÇcente, les forces Orange
+ont envahi et capturÇ une bande de terres le long
+de la frontiäre. Elles consolident Ö prÇsent leurs gains 
+et reconstruisent leurs forces. La rÇaction internationala 
+a ÇtÇ Çtonnamment forte et rapide, et des forces alliÇes 
+puissantes avec le soutien des Nations Unies sont 
+pràtes Ö attaquer et Ö reprendre le territoire pris. Les 
+forces et les stocks des ennemis restent bas apräs les 
+combats rÇcents, mais il n'y a pas d'excuse pour se 
+sentir satisfait d'avance.
+:German
+Ziel des Feindes@ Erobertes Gebiet zu verteidigen
+Ziel der Alliierten@ Verlorenes Gebiet zurÅckzuerobern
+
+In einem öberraschungsangriff besetzten die orangen 
+StreitkrÑfte kÅrzlich einen Gebietsstreifen entlang der
+Grenze. Nun konsolidieren sie ihre Gewinne und bauen
+ihre StreitkrÑfte neu auf. Die internationale Reaktion
+war ungewîhnlich hart und schnell und eine starke
+alliierte Streitmacht mit UnterstÅtzung der UNO bereitet 
+sich darauf vor, das ergriffene Gebiet anzugreifen und 
+zurÅckzuerobern. Die feindlichen StreitkrÑfte und ihre 
+Versorgung sind nach den jÅngsten Kampfhandlungen 
+noch immer erschîpft, aber das ist kein Grund, sich 
+auf seinen Lorbeeren auszuruhen.
+:Spanish
+Objetivo del enemigo@ Defender el territorio capturado
+Objetivo aliado@ Recapturar el territorio perdido
+
+En un ataque sorpresa reciente, las fuerzas Naranja
+invadieron y capturaron una franja de territorio en
+la frontera. En estos momentos est†n consolidando
+sus posiciones y reconstruyendo sus fuerzas. La 
+reacci¢n internacional fue como no es usual, r†pida
+y fuerte, y una poderosa fuerza aliada respaldada
+por las Naciones Unidas est† asignada para atacar y
+recuperar el territorio perdido. Las fuerzas enemigas
+y el nivel de abastecimientos est†n todav°a mermados
+por la lucha reciente, pero no hay disculpa para la
+complacencia.
+:Italian
+Obbiettivi Nemici@ Difendere il Territorio Catturato
+Obbiettivi Alleati@ Ricatturare i territori Persi
+
+In un recente attacco di sorpresa, le forse Arancioni
+hanno invaso e catturato una fascia del territorio lungo
+la frontiera. Ora stanno consolidando le loro conquiste
+e ricostituendo le loro forze. La reazione Internazionale
+ä stata stranamente forte e decisa, e le forze dell'ONU
+sono state incaricate di recuperare i territori occupati.
+Le forze nemiche sono ancora sfibrate dopo il recente
+attacco, ma non ä un motivo per prendersela comoda.
+
+:Data
+camp1.mis
+:AlliedSectors
+600
+:EnemySectors
+461
+:CampaignLevel
+1
+
+

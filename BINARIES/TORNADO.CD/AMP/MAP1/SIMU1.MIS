@@ -1,0 +1,122 @@
+:Title
+IDS - Free Flight (Airborne)
+:FrenchTitle
+IDS - Vol libre (En vol)
+:GermanTitle
+IDS - Freiflug (Im Flug)
+:SpanishTitle
+IDS - Vuelo libre (desde el aire)
+:ItalianTitle
+IDS - Volo Libero (In volo)
+:Description
+Aircraft@ 1
+Airfield@ 1
+Objective@ Aircraft familiarisation
+Take-off time@ 10:00
+Flight time@ Variable
+Visibility@ Clear
+You start in flight with a speed of 400 knots at 6000
+feet on a heading of 270 degrees. Autothrottle is on.
+See Chapter 7 of the manual for a tutorial. Though this
+flight is mainly intended for aircraft familiarisation, you
+have a mixed load of freefall bombs, plus the usual
+defensive pods and Sidewinders. You may attack any
+target you wish, by using Manual mode delivery or by
+setting up Target-of-opportunity waypoints. See
+Chapter 10 for details.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Objectif@ Familiarisation avec l'appareil
+Heure de dÇcollage@ 10:00
+DurÇe de vol@ Variable
+VisibilitÇ@ Bonne
+Vous commencez en vol Ö une vitesse de 400 
+noeuds Ö 6000 pieds Ö un angle de 270 degrÇs. 
+Le rÇgulateur automatique est sÇlectionnÇ. Ce 
+vol a pour but principal de vous permettre de 
+vous familiariser avec l'appareil, mais vous 
+avez un chargement mixte de bombes ordinaires 
+plus les pods dÇfensifs et les Sidewinders 
+habituels. Vous pouvez attaquer toutes les 
+cibles que vous voulez en mode lancement manuel 
+ou en mettant en place des points cibles.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ Vertrautmachen mit Flugzeug
+Startzeit@ 10:00
+Flugzeit@ Variabel
+Sicht@ Klar
+Sie beginnen den Flug mit einer Geschwindigkeit von 
+400 Knoten bei 6000 Fu· mit einem Kurs von 270 
+Grad. Autodrossel ist an. Tutorial siehe Kapitel 7 des 
+Bedienungshandbuchs. Obgleich dieser Flug in erster 
+Linie dem Vertrautwerden mit dem Flugzeug dient, 
+haben Sie eine gemischte Ladung von Freifallbomben 
+plus die Åblichen Verteidigungsaggregate und 
+Sidewinder-Geschosse. Sie kînnen jedes beliebige 
+Ziel entweder im manuellen Modus oder durch 
+Einstellen von Zielchancen-Wendepunkten angreifen. 
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Familiarizaci¢n con la aeronave 
+Hora de despegue@ 10:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+El vuelo comienza a una velocidad de 400 nudos a 
+6000 pies en una direcci¢n de 270 grados. El 
+acelerador autom†tico est† activado. Aunque el 
+objetivo de este vuelo es la familiarizaci¢n con 
+la aeronave, se dispone de una carga combinada de 
+bombas de ca°da libre, adem†s de las armas defensivas 
+y los Sidewinders. Si desea, puede atacar cualquier 
+objetivo, mediante el modo Manual o fijando los 
+puntos de objetivo de oportunidad.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Obiettivo@ Familiarizzazione con l'Aereo
+Ora del decollo@ 10:00
+Durata del Volo@ Variabile
+VisibilitÖ@ Buona
+Inizierete in volo a una velocitÖ di 400 nodi a 6000
+piedi con rotta 270 gradi. L'Autothrottle ä acceso.
+Vedi il capitolo 7 del manuale per quel che riguarda
+il tutorial. Anche se questo volo si presuppone indicato
+per familiarizzare con l'aereo, avrete un carico misto di
+bombe a caduta libera, pió i soliti armamenti difensivi
+e i Sidewinders. Potete attaccare ogni bersagio che
+volete, utilizzando il Modo Manuale o settando dei punti
+di riferimento per determinare l'opportunitÖ di bersaglio.
+Vedi il capitolo 10 per i dettagli.
+:Data
+simu1.dta
+:Time
+10:00:00
+:Wind
+0
+:Winddir
+0
+:Airborne
+:AirborneZft
+6000
+:AirborneHdg
+384
+:AirborneSpeed
+400
+:AirborneX
+16
+:AirborneY
+16
+:GPB1000
+2
+:RET1000
+2
+:BL755
+2
+:Sidewinder
+2
+
+

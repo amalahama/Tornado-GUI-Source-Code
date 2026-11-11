@@ -1,0 +1,99 @@
+:Title
+ADV - High sweep
+:FrenchTitle
+ADV - Balayage haute altitude
+:GermanTitle
+ADV - Luftraum r„umen
+:SpanishTitle
+ADV - Ataque a gran altura
+:ItalianTitle
+ADV - Pulizia ad Alta Quota
+:Description
+Aircraft@ 1
+Airfield@ 2
+Target@ Enemy air transport
+Weapons@ Air-to-air   
+Take-off time@ 12:00
+Flight time@ Variable
+Visibility@ Clear
+Your mission is to exploit Allied air supremacy to
+destroy any and all aircraft encountered over enemy
+territory. Transport aircraft and helicopters should
+take first priority as targets. Stay high to avoid SAM
+and AAA fire - and climb out as steeply as possible
+on take-off, for the same reason.
+:French
+Avions@ 1
+Champs d'aviation@ 2
+Cible@ Transport a‚rien ennemi
+Armes@ Air-…-air   
+Heure de d‚collage@ 12:00
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Votre mission est d'exploiter la supr‚matie a‚rienne 
+alli‚e pour d‚truire tous les avions rencontr‚s au 
+dessus du territoire ennemi. Les avions de transport 
+et les h‚licoptŠres sont des cibles prioritaires. 
+Restez en altitude pour ‚viter le tir des SAM et AAA, 
+et montez aussi verticalement que possible au 
+d‚collage pour la mˆme raison.
+:German
+Flugzeug@ 1
+Flugplatz@ 2
+Ziel@ Feindliche Transportflugzeuge
+Waffen@ Luft-Luft   
+Startzeit@ 12:00
+Flugdauer@ Variabel
+Sicht@ Klar
+Die Mission besteht darin, die Vorherschafft der 
+alliierten Truppen im Luftraum auszuntzen und alle 
+ber dem Feindesgebiet angetroffenen Flugzeuge zu 
+zerst”ren.Transportflugzeuge und Helikopter stellen die
+ersten Ziele dar. Dabei vor SAM- und AAA-Beschuá 
+gewappnet sein und aus dem gleichen Grund so steil
+wie m”glich starten. 
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 2
+Objetivo@ Transporte a‚reo enemigo
+Armas@ Aire aire
+Hora de despegue@ 12:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+La misi¢n consiste en aprovechar la supremac¡a 
+aliada en el aire y destruir todas las aeronaves 
+que se encuentren sobre el territorio enemigo. Los 
+transportes a‚reos y los helic¢pteros son los 
+objetivos primarios. Mant‚ngase a gran altura para 
+evitar los misiles SAM y el fuego antia‚reo - y 
+ascienda lo m s r pidamente posible despu‚s del 
+despegue por la misma raz¢n.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 2
+Bersaglio@ Trasporto Aereo Nemico
+Armi@ Aria-Aria
+Ora del Decollo@ 12:00
+Tempo di Volo@ Variabile
+Visibilit…@ Buona
+La vostra missione Š quella di sfruttare la supremazia
+per distruggere tutti gli aerei che incontrerete nel
+cielo del territorio nemico. Aerei di trasporto ed
+elicotteri sono bersagli di prima priorit…. Mantenetevi
+ad alta quota per evitare il fuoco dei SAM e delle AAA
+- e cercate di prendere quota appena possibile dopo
+il decollo, per la stessa ragione.
+:Data
+miss18.dta
+:Time
+12:00:00
+:Winddir
+20
+:Wind
+20
+:Visibility
+0
+:AirSuper
+:TargetTransport
+
+

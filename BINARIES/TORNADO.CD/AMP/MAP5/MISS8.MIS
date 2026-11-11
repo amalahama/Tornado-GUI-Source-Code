@@ -1,0 +1,113 @@
+:Title
+IDS - Scud Hunting
+:FrenchTitle
+IDS - Chasse aux Scuds
+:GermanTitle
+IDS - Scud-Jagd
+:SpanishTitle
+IDS - Cacer°a de misiles Scud 
+:ItalianTitle
+IDS - Caccia ai missili Scud
+:Description
+Aircraft@ 1
+Airfield@ 2
+Target @ Mobile Scud Launchers
+Weapons@ Your choice
+Take-off Time@ 04:00
+Flight Time@ Indefinite
+Visibility@ Clear
+A Special Forces team operating inside enemy territory
+has called in the position of a group of Scud launchers.
+Your mission is to search the vicinity of waypoints D
+and E using your ground radar to find and destroy the
+two launchers thought to be operating there. You are
+responsible for selecting and loading your weapons, but
+we suggest using BL.755 and cannon fire. Watch out
+for defences near E - you may wish to load ALARMs.
+:French
+Avion@ 1
+Terrain d'aviation@ 2
+Cible @ Lanceurs mobiles de Scuds
+Armes@ Votre choix
+Heure de dÇcollage@ 04:00
+DurÇe de vol@ Non dÇfinie
+VisibilitÇ@ Bonne
+Une Çquipe de Forces SpÇciales qui opäre au sein du
+territoire ennemi a communiquÇ la position d'un groupe
+de lanceurs de Scuds. Votre mission est de passer la
+rÇgion des points D et E au peigne fin avec votre radar
+au sol afin de trouver et de dÇtruire les deux lanceurs
+que l'on pense fonctionner Ö cet endroit. C'est vous
+qui devez choisir et charger vos armes mais nous vous
+suggÇrons d'utiliser le BL.755 et le tir au canon.
+:German
+Flugzeug@ 1
+Flugplatz@ 2
+Ziel @ Mobile Scud-Abschu·rampen
+Waffen@ Frei wÑhlbar
+Startzeit@ 04:00
+Flugdauer@ Unbegrenzt
+Sicht@ Klar
+Ein Sondertrupp auf feindlichem Gebiet hat den Standort
+einer Gruppe von Scud-Abschu·rampen ermittelt. Ihre 
+Aufgabe besteht darin, das Gebiet zwischen den
+Wegmarken D und E mit Hilfe des Bodenradars
+abzusuchen und die zwei Abschu·rampen aufzufinden
+und zu zerstîren. Die Auswahl und die Ladung der
+Waffen ist zwar Ihnen Åberlassen, wir mîchten aber
+BL.755 und Kanonen empfehlen.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 2
+Objetivo @ Lanzamisiles Scud m¢viles 
+Armas@ Las seleccionadas
+Hora de despegue@ 04:00
+Tiempo de vuelo@ Indefinido
+Visibilidad@ Despejado
+Un pelot¢n de fuerzas especiales que est† actuando
+dentro del territorio enemigo inform¢ la posici¢n
+de un grupo de lanzamisiles Scud. Su misi¢n consiste
+en buscar cerca de los puntos D y E utilizando el
+radar de tierra; y destruir los dos lanzamisiles.
+Vd. es el responsable de la selecci¢n y carga del
+armamento pero se sugiere utilizar BL.755 y fuego
+de metralleta.
+:Italian
+Aereo@ 1
+Campo d'aviazione@ 2
+Obiettivo @ Lanciamissili Scud mobili
+Armi@ A scelta
+Ora di decollo@ 04:00
+Tempo di volo@ Indefinito
+VisibilitÖ@ Buona
+Una squadra di forze speciali attive nel 
+territorio nemico ha comunicato la posizione
+di un gruppo di lanciamissili Scud. La vostra
+missione consiste nel cercare nelle vicinanze
+dei punti D e E usando il radar di terra e 
+nel distruggere infine i due lanciamissili.
+Sarete il responsabile della scelta e carica 
+delle armi ma vi consigliamo di usare BL.755 e
+i mitragliatori.
+:Time
+04:00:00
+:Winddir
+420
+:Wind
+2
+:Visibility
+0
+:AirSuper
+:Scud1
+4,3
+:Scud2
+9,3
+:TargetScud
+:FullFuel
+:Tank
+:EWR
+7
+:Data
+miss8.dta
+
+

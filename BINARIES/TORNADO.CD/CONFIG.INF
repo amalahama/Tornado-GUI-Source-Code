@@ -1,0 +1,13 @@
+PC=AT
+Processor=Intel 80486
+Coprocessor=80387/80487
+Conventional RAM=640 Kbytes
+EMS Pages=0
+XMS Free=14912 Kbytes
+XMS Largest=14912 Kbytes
+Floppy Drives=1
+Serial Ports=2
+Parallel Ports=3
+MSDOS=5.0
+Video Card=VGA
+Monitor=analog colour

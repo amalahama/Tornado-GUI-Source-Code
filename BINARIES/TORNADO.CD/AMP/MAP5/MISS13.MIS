@@ -1,0 +1,106 @@
+:Title
+IDS - Airfield LGB Strike
+:FrenchTitle
+IDS - Attaque LGB terrain d'aviation
+:GermanTitle
+IDS - LGB-Angriff auf Flugplatz
+:SpanishTitle
+IDS - Ataque desde gran altura a campo a‚reo
+:ItalianTitle
+IDS - Attacco all'Aereoporto
+:Description
+Aircraft@ 6
+Airfield@ 4
+Target X@ Hardened Aircraft Shelter
+Target Y@ Hardened Aircraft Shelter
+Weapons @ LGB1000
+Take-off Time@ 02:00
+Flight Time@ 20 mins
+Visibility@ Clear
+Your formation is tasked with LGB attacks on two air-
+fields. Memorise the layouts of the target airfields, and
+be sure you hit the correct HAS, since reconnaissance
+has told us which aircraft are in which HAS. You carry
+two LGB per target. If the first bomb does the job,
+divert the second to a nearby target of opportunity.
+:French
+Avions@ 6
+Terrains d'aviation@ 4
+Cible X@ Abri blind‚ pour avions
+Cible Y@ Abri blind‚ pour avions
+Armes @ LGB1000
+Heure de d‚collage@ 02:00
+Dur‚e de vol@ 20 min
+Visibilit‚@ Bonne
+Votre formation doit r‚aliser des attaques LGB sur deux
+terrains d'aviation. M‚morisez l'agencement des terrains
+d'aviation vis‚s et soyez certain de frapper les bons HAS
+car les reconnaissances nous ont indiqu‚ quels avions
+se trouvaient dans quel HAS. Vous transportez deux
+LGB par cible. Si la premiŠre bombe remplit la mission,
+utilisez la seconde sur une cible opportune … proximit‚.
+:German
+Flugzeug@ 6
+Flugplatz@ 4
+Ziel X@ Uneinnehmbarer Flugzeugbunker (HAS)
+Ziel Y@ Uneinnehmbarer Flugzeugbunker (HAS)
+Waffen @ LGB1000
+Startzeit@ 02:00
+Flugdauer@ 20 Min.
+Sicht@ Klar
+Ihre Formation hat den Auftrag, zwei Flugpl„tze mit 
+LGB-Bomben anzugreifen. Pr„gen Sie sich das Layout
+der Zielflugpl„tze gut ein, um die HAS zu treffen, die von
+der Aufkl„rungstruppe als vorrangig bezeichnet wurden. 
+Sie haben zwei LGB pro Ziel. Wenn die erste Bombe
+bereits das Ziel zerst”rt, die zweite auf ein in der N„he
+liegendes Ziel umleiten.
+:Spanish
+Aeronave@ 6
+Campo a‚reo@ 4
+Objetivo X@ Refugio de aeronaves protegido
+Objetivo Y@ Refugio de aeronaves protegido
+Armas@ LGB1000
+Hora de despegue@ 02:00
+Tiempo de vuelo@ 20 mins
+Visibilidad@ Despejado
+Su escuadr¢n tiene como misi¢n realizar un bombardeo
+desde gran altura a dos campos a‚reos. Memorice el 
+plan y ataque el refugio correcto, ya que se dispone
+de informaci¢n acerca de los tipos de aeronaves bajo
+protecci¢n en los mismos. Se dispone de dos bombas
+LGB por objetivo. Si alcanza el objetivo con la 
+primera, utilice la segunda contra otro objetivo 
+cercano de oportunidad.
+:Italian
+Aereo@ 6
+Campo d'aviazione@ 4
+Obiettivo X@ Rifugio protetto per aerei(HAS)
+Obiettivo Y@ Rifugio protetto per aerei (HAS)
+Armi@ LGB1000
+Ora di decollo@ 02:00
+Tempo di volo@ 20 min
+Visibilit…@ Buona
+La missione del vostro squadrone consiste nel
+bombardare ad alta quota due campi aerei.
+Memorizzate il piano e attaccate i rifugi corretti,
+dato che disponete delle informazioni sui tipi di
+aerei in essi nascosti. Potete usare due bombe
+LGB per ciascun obiettivo. Se raggiungete 
+l'obiettivo con la prima bomba, usate la seconda
+contro un altro obiettivo di convenienza.
+:Time
+02:00:00
+:Winddir
+490
+:Wind
+2
+:Visibility
+0
+:AirSuper
+:EWR
+8
+:Data
+miss13.dta
+
+

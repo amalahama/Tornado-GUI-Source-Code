@@ -1,0 +1,89 @@
+:Title
+IDS - Supply choke points 
+:FrenchTitle
+IDS - Points d'Çtranglement des fournitures 
+:GermanTitle
+IDS - VersorgungsengpÑ·e
+:SpanishTitle
+IDS - Puntos de choque de provisiones
+:ItalianTitle
+IDS - Punti di Rifornimento
+:Description
+Aircraft@ 2
+Airfield@ 1
+Target X@ Rail bridge
+Y@ Rail bridge
+Weapons X@ 1000lb LGB
+Y@ 1000lb LGB 
+Take-off time@ 08:15
+Flight time@ 19 min
+Visibility@ Clear
+Solo strike at first bridge using two LGB and TIALD.
+Combined strike at second bridge using a single LGB.
+Enemy air activity is low.
+:French
+Avions@ 2
+Champs d'aviation@ 1
+Objectif X@ Pont ferroviaire
+Y@ Pont ferroviaire
+Armes X@ 1000lb LGB
+Y@ 1000lb LGB 
+Heure de dÇcollage@ 08:15
+DurÇe de vol@ 19 min
+VisibilitÇ@ Bonne
+Attaque en solo au premier pont avec deux LGB et 
+TIALD. Attaque combinÇe au deuxiäme pont avec un 
+seul LGB. ActivitÇ aÇrienne ennemie est faible.
+:German
+Flugzeug@ 2
+Flughafen@ 1
+Ziel X@ EisenbahnbrÅcke
+Y@ EisenbahnbrÅcke
+Waffen X@ 1000lb LGB
+Y@ 1000lb LGB 
+Startzeit@ 08:15
+Flugdauer@ 19 Min.
+Sicht@ Klar
+Einzelangriff auf die erste BrÅcke unter Einsatz von 
+zwei LGB und TIALD. Konzertierter Angriff auf die 
+zweite BrÅcke und Abwurf einer LGB. GeringfÅgige 
+feindliche FlugaktivitÑt.
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 1
+Objetivo X@ Puente fÇrreo
+Y@ Puente fÇrreo
+Armas X@ 1000lb LGB
+Y@ 1000lb LGB 
+Hora de despegue@ 08:15
+Tiempo de vuelo@ 19 min
+Visibilidad@ Despejado
+Ataque individual al primer puente utilizando dos 
+LGB y TIALD. Ataque combinado al segundo puente 
+utilizando una LGB. La actividad aÇrea del enemigo 
+es poca.
+:Italian
+Aerei@ 2
+Campo d'Aviazione@ 1
+Bersaglio X@ Ponte Ferroviario
+Y@ Ponte Ferroviario
+Armi X@ 1000 libbre LGB
+Y@ 1000 libbre LGB
+Ora del Decollo@ 08:15
+Tempo di volo@ 19 min
+VisibilitÖ@ Buona
+Attacco in solitario al primo ponte utilizzando due
+LGB e il TIALD. Attacco combinato al secondo ponte
+utilizzando un singolo LGB. L'attivitÖ aerea nemica ä
+minima.
+:Data
+miss5.dta
+:Time
+08:15:00
+:Wind
+0
+:Visibility
+0
+:AirSuper
+
+

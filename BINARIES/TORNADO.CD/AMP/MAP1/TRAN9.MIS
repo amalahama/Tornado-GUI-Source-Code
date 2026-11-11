@@ -1,0 +1,109 @@
+:Title
+IDS - TWCU - Bombing range
+:FrenchTitle
+IDS - TWCU - Batterie de bombardement
+:GermanTitle
+IDS - TWCU - Bombenschieástand
+:SpanishTitle
+IDS - TWCU - Rango de bombardeo
+:ItalianTitle
+IDS - TWCU - Poligono di Bombardamento
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Bombing range
+Weapons X@ 1000lb RET
+Take-off time@ 16:00
+Flight time@ Variable
+Visibility@ Clear
+You have clearance to drop 2 live weapons on the
+bombing range.  The flightplan is set up for delivery
+of a 1000lb retarded bomb from 200ft at 550kts.
+You may change weapon type and delivery mode.
+Your score will be given at debrief: 
+"Delta Hotel" - direct hit
+"50 feet at 3 o'clock" - off centre 50 ft due East
+"Splash" - bomb missed the target
+"No spot" - you missed the target area completely!
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Batterie de bombardement
+Armes X@ 1000lb RET
+Heure de d‚collage@ 16:00
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Vous pouvez lƒcher 2 armes vives sur la batterie de 
+bombardement. Le plan de vol est r‚gl‚ pour le 
+lancement d'une bombe … retardement de 1000lb … 
+200 pieds et 550 noeuds. Vous pouvez changer de 
+type d'arme et de mode de lancement.
+"Delta Hotel" - touch‚
+"50 feet at 3 o'clock" - d‚centr‚ de 50 pieds … l'est
+"Splash" - la bombe a rat‚ la cible
+"No spot" - vous avez complŠtement rat‚ la zone cibl‚e
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Bombenschieástand
+Waffen X@ 1000lb RET
+Startzeit@ 16:00
+Flugzeit@ Variabel
+Sicht@ Klar
+Sie sind erm„chtigt, 2 scharfe Waffen auf dem Bomben-	
+schieástand abzuschieáen. Der Flugplan sieht den 
+Abwurf einer 1000lb Bombe mit verz”gerter Explosion 
+aus 200 Fuá bei 550 Knoten vor. Sie k”nnen die Art 
+der Waffe und den Abschuámodus w„hlen.
+"Delta Hotel" - Direkter Treffer
+"50 feet at 3 o'clock" - 50 Fuá ”stlich vom Zentrum
+"Splash" - Bombe hat das Ziel verfehlt
+"No spot" - Sie haben den Zielbereich v”llig verfehlt!
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 1
+Objetivo X@ Rango de bombardeo 
+Armas X@ 1000lb RET
+Hora de despegue@ 16:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+Se dispone de la oportunidad de lanzar 2 proyectiles
+sobre el rango de bombardeo. El plan de vuelo est 
+fijado para el lanzamiento de una bomba 1000lb 
+retardada desde 200 pies a 550 nudos. Puede 
+cambiarse el tipo de arma y el modo de lanzamiento. 
+"Delta Hotel" - impacto directo
+"50 feet at 3 o'clock" - errado por 50 pies al oriente
+"Splash" - objetivo errado
+"No spot" - ­ rea del objetivo totalmente errada!
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Poligono di Bombardamento
+Armi X@ 1000 libbre RET
+Ora del decollo@ 16:00
+Tempo di volo@ Variabile
+Visibilit…@ Buona
+Avete il permesso di sganciare 2 armi nella zona di
+bombardamento. Il piano di volo Š previsto per lo sgancio
+di bombe ritardate da 1000 libbre da circa 200 piedi
+a una velocit… di 550 nodi. Potete cambiare il tipo
+di armi e il modo di attacco.
+:Data
+tran9.dta
+:Time
+16:00:00
+:Wind
+0
+:Enemy
+0
+:Gndfire
+100
+:Bombing
+:Visibility
+0
+:RET1000
+1
+:AirSuper
+
+

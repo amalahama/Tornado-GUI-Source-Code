@@ -1,0 +1,107 @@
+:Title
+IDS - Deep strike mission
+:FrenchTitle
+IDS - Mission de grande offensive
+:GermanTitle
+IDS - Tiefflugangriff
+:SpanishTitle
+IDS - Misi¢n de ataque intenso
+:ItalianTitle
+IDS - Attacco in ProfonditÖ
+:Description
+Aircraft@ 2
+Airfield@ 3
+Target X@ Communications main node
+Y@ Road bridge
+Z@ Research facility
+Weapons X@ 1000lb RET
+Y@ 1000lb RET
+Z@ 1000lb RET
+Take-off time@ 16:00
+Flight time@ 20 min
+Visibility@ Clear             
+A successful strike at target X will badly damage the
+enemy comms. network. Target Y is a road bridge,
+and your attack is synchronised with Bravo's.
+Target Z is a weapons research facility. 
+:French
+Avions@ 2
+Champs d'aviation@ 3
+Cible X@ Node communications
+Y@ Pont routier
+Z@ Installation de recherche
+Armes X@ 1000lb RET
+Y@ 1000lb RET
+Z@ 1000lb RET
+Heure de dÇcollage@ 16:00
+DurÇe de vol@ 20 min
+VisibilitÇ@ Bonne             
+Une attaque rÇussie de la cible X endommagera 
+profondÇment le rÇseau de communications ennemi. 
+La cible Y est un pont routier. Votre attaque est 
+synchronisÇe avec celle de Bravo. La cible Z est 
+une installation de recherche en armement.
+:German
+Flugzeug@ 2
+Flugplatz@ 3
+Ziel X@ Hauptverkehrsknotenpunkt
+Y@ BrÅcke 
+Z@ Forschungseinrichtung
+Waffen X@ 1000lb RET
+Y@ 1000lb RET
+Z@ 1000lb RET
+Startzeit@ 16:00
+Flugdauer@ 20 Min.
+Sicht@ Klar             
+Ein erfolgreicher Angriff auf Ziel X lÑ·t das 
+Kommunikationsnetz des Feindes zusammen-
+brechen. Als Ziel Y wurde eine BrÅcke identifiziert. 
+Der Angriff ist mit Bravo synchronisiert. Als Ziel Z 
+wurde eine Forschungeinrichtung bezeichnet.   
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 3
+Objetivo X@ Central de comunicaciones
+Y@ Puente del camino
+Z@ Instalaciones de investigaci¢n
+Armas X@ 1000lb RET
+Y@ 1000lb RET
+Z@ 1000lb RET
+Hora de despegue@ 16:00
+Tiempo de vuelo@ 20 min
+Visibilidad@ Despejado
+Un ataque con Çxito al objetivo X puede causar
+graves da§os a la red de comunicaciones del enemigo. 
+El objetivo Y es un puente en el camino, y su ataque 
+est† sincronizado con el de Bravo. El objetivo Z es 
+una instalaci¢n de desarrollo de armas. 
+:Italian
+Aerei@ 2
+Campi d'Aviazione@ 3
+Bersaglio X@ Nodo delle Comunicazioni
+Y@ Ponte
+Z@ Installazione di ricerca
+Armi X@ 1000 libbre RET
+Y@ 1000 libbre RET
+Z@ 1000 libbre RET
+Ora del decollo@ 16:00
+Tempo di Volo@ 20 min
+VisibilitÖ@ Buona
+Un attacco riuscito contro il bersaglio X danneggerebbe
+le comunicazioni del nemico. Il bersaglio Y ä un ponte,
+e il vostro attacco ä sincronizzato con quello di Bravo
+al bersaglio Z che ä un impianto di ricerca.
+:Data
+miss14.dta
+:Time
+16:00:00
+:Visibility
+0
+:Wind
+14
+:Winddir
+355
+:Awacs
+18,4
+
+

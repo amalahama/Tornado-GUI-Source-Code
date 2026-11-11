@@ -1,0 +1,98 @@
+:Title
+ADV - Scramble and intercept
+:FrenchTitle
+ADV - DÇcollage rapide et interception
+:GermanTitle
+ADV - AbfangjÑger-Soforteinsatz
+:SpanishTitle
+ADV - Hostigar e interceptar
+:ItalianTitle
+ADV - Decollo e intercettazione
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target@ Enemy strike aircraft
+Weapons@ Air-to-air
+Take-off time@ 16:27
+Flight time@ Variable
+Visibility@ Clear
+Scramble to intercept four Floggers incoming at low 
+level. Cruising at 400 knots you should intercept near
+waypoint C. Disregard enemy close-support aircraft
+until and unless your primary mission is accomplished.
+Watch out for the enemy fighters on CAP to the north
+and north-west.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible@ Avions d'attaque ennemis
+Armes@ Air-Ö-air
+Heure de dÇcollage@ 16:27
+DurÇe de vol@ Variable
+VisibilitÇ@ Bonne
+DÇcollage rapide pour intercepter quatre Floggers 
+arrivant Ö basse altitude. Vous volez Ö 400 noeuds 
+et vous devez les intercepter präs du point C. 
+Ignorez les avions de soutien de l'ennemi jusqu'Ö ce 
+que votre mission principale soit accomplie. 
+Attention aux avions de combat ennemis sur CAP au 
+nord et nord-ouest.
+:German
+Flugzeug@ 1
+Flugplatz@ 1
+Ziel@ Feindliche Angriffsmaschine
+Waffen@ Luft-Luft
+Startzeit@ 16:27
+Flugdauer@ Variabel
+Sicht@ Klar
+AbfangjÑger im Soforteinsatz gegen vier imTiefflug 
+ankommende Flogger einsetzen. Bei einer 
+Geschwindigkeit von 400 Knoten sollten die Flogger 
+in der NÑhe von Streckenpunkt C abgefangen werden. 
+Feindliche UnterstÅtzungsflugzeuge erst beachten, 
+nachdem die primÑre Mission ausgefÅhrt wurde. 
+Feindliche Kampfflugzeuge auf CAP im Norden und 
+Nordwesten im Auge behalten.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Aviaci¢n de ataque enemiga 
+Armas@ Aire aire
+Hora de despegue@ 16:27
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+Hostigar para interceptar a cuatro Floggers que se
+aproximan a bajo nivel. A una velocidad de crucero
+de 400 nudos, la intercepci¢n debe hacerse cerca del
+punto C. Ignore la aviaci¢n de soporte enemiga hasta 
+y a menos que la misi¢n principal se haya realizado.
+Tenga cuidado con los ataques del enemigo sobre 
+el CAP al norte y noroeste.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 1
+Bersaglio@ Aerei nemici
+Armi@ Aria-aria
+Ora di decollo@ 16:27
+Tempo di volo@ Variabile
+VisibilitÖ@ Buona
+Decollate per intercettare quattro aerei nemici in
+avvicinamento a bassa quota. La velocitÖ di 400 nodi
+dovrebbe garantire l'intercettazione vicino al punto C.
+Evitate gli aerei nemici di supporto finchÇ la
+vostra missione non ä stata portata a termine. Fate
+attenzione agli aerei nemici in CAP da nord e
+nord-ovest.
+:Data
+miss16.dta
+:Time
+16:27:00
+:Winddir
+380
+:Wind
+10
+:Visibility
+0
+:TargetStrike
+
+

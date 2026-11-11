@@ -1,0 +1,111 @@
+:Title
+IDS - Navigation exercise
+:FrenchTitle
+IDS - Exercice de navigation
+:GermanTitle
+IDS - NavigationsÅbung
+:SpanishTitle
+IDS - Ejercicio de navegaci¢n 
+:ItalianTitle
+IDS - Esercizio di Navigazione
+:Description
+Aircraft@ 1
+Airfield@ 1
+Objective@ Aircraft familiarisation
+Take-off time@ 07:00
+Flight time@ 16 min
+Visibility@ Clear
+Use this exercise to familiarise yourself with the
+Tornado navigation systems and Track mode autopilot.
+Once you've reached 200 feet on the climb-out, en-
+gage AFDS Track mode and the Autothrottle. All legs
+of the flightplan should be flown at 420 kts, except
+the leg from waypoint C to D which simulates an
+attack at 550 knots. Don't accelerate until the turn is
+complete and the aircraft is lined up on D. The load
+represents a typical (fairly heavy) combat weight.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Objectif@ Familiarisation avec l'appareil
+Heure de dÇcollage@ 07:00
+DurÇe de vol@ 16 min
+VisibilitÇ@ Bonne
+Utilisez cet exercice pour vous familiariser avec les 
+systämes de navigation du Tornado et l'autopilote 
+en mode 'Track'. Une fois que vous avez atteint 200 
+pieds au dÇcollage, passez en mode AFDS avec le 
+rÇgulateur automatique. Toutes les Çtapes du plan 
+de vol doivent àtre parcourues Ö 420 noeuds, sauf 
+l'Çtape du point C aupiont D qui simule une attaque 
+Ö 550 noeuds. Attendez que le virage soit terminÇ 
+et que l'avion soit alignÇ sur le point D avant 
+d'accÇlÇrer.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ Vertrautmachen mit dem Flugzeug
+Startzeit@ 07:00
+Flugzeit@ 16 min
+Sicht@ Klar
+Mit dieser öbung kînnen Sie sich mit den Tornado-
+Navigationsystemem und dem Track-Modus-
+Autopiloten vertrautmachen. Wenn Sie im Steigflug 
+200 Fu· erreicht haben, schalten Sie den AFDS 
+Track-Modus und die Autodrossel ein. Alle Etappen 
+des Flugplans sollten mit 420 Knoten geflogen 
+werden, au·er der Etappe von Wendepunkt C nach D, 
+wo ein Angriff mit 550 Knoten simuliert wird. Erst 
+beschleunigen, wenn die Kehre ganz ausgefÅhrt und 
+das Flugzeug gegen D ausgerichtet ist.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Familiarizaci¢n con la aeronave
+Hora de despegue@ 07:00
+Tiempo de vuelo@ 16 min
+Visibilidad@ Despejado 
+Este ejercicio debe utilizarse para la familiarizaci¢n
+con los sistemas de navegaci¢n del Tornado y el 
+piloto autom†tico del modo Track. Una vez se han 
+alcanzado los 200 pies en el ascenso, active el modo 
+AFDS Track y el acelerador autom†tico. Todas las 
+distancias del plan de vuelo deben recorrerse a 420 
+nudos, excepto la del punto C a D que simula un 
+ataque a 550 nudos. No acelere hasta que haya 
+virado completamente y la nave estÇ en l°nea con D.
+:Italian
+Aereo@ 1
+Campo d'aviazione@ 1
+Obbiettivo@ Familiarizzazione con l'Aereo
+Ora del decollo@ 07:00
+Tempo di Volo@ 16 min
+VisibilitÖ@ Buona
+Utilizzate questo esercizio per familiarizzare con il
+sistema di navigazione del Tornado e il modo Track
+del pilota automatico. Una volta che avete raggiunto i
+200 piedi, inserite l'AFDS nel modo Track e l'Autothrottle.
+Tutte le parti del piano di volo possono essere volate a
+420 nodi, fatta eccezione del tratto posto tra C e D che
+simula un attacco a 550 nodi. Non accelerate finchÇ la
+virata non ä completa e l'aereo non ä allineato su D.
+Il carico rappresenta un tipico carico d'armi da combat-
+timento.
+:Data
+simu5.dta
+:Time
+07:00:00
+:Wind
+0
+:Winddir
+0
+:Visibility
+0
+:GPB1000
+4
+:RET1000
+4
+:Alarm
+2
+
+

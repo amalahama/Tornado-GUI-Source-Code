@@ -1,0 +1,98 @@
+:Title
+IDS - Power plant surgical strike
+:FrenchTitle
+IDS - Attaque de prÇcision
+:GermanTitle
+IDS - PrÑzisionsangriff auf Kernkraftwerk
+:SpanishTitle
+IDS - Ataque quir£rgico a planta de elÇctrica
+:ItalianTitle
+IDS - Attacco chirurgico
+:Description
+Aircraft@ 4
+Airfield@ 1
+Target X@ Cooling Tower
+Weapons X@ 1000lb LGB
+Take-off time@ 17:30
+Flight time@ 21 min
+Visibility@ Clear 
+A four-Tornado lo-hi-lo strike against a major power
+plant. Charlie and Delta are assigned to defence sup-
+pression; launching ALARM indirectly into the target
+area and remaining at low altitude throughout. Alpha
+and Bravo arrive at 20000 ft, directly above the
+ALARMs, to execute a laser-guided attack.
+:French
+Avions@ 4
+Champs d'aviation@ 1
+Cible X@ Tour de refroidissement
+Armes X@ 1000lb LGB
+Heure de dÇcollage@ 17:30
+DurÇe de vol@ 21 min
+VisibilitÇ@ Bonne
+Attaque bas-haut-bas par quatre Tornados sur 
+une grosse centrale Çlectrique. Charlie et Delta 
+suppriment les dÇfenses et lancent des ALARM 
+indirectement sur la zone ciblÇe tout en restant 
+Öbasse altitude en permanence. Alpha et Bravo 
+arrivent a 20.000 pieds directement au dessus des 
+ALARM pour rÇaliser une attaque au laser.
+:German
+Flugzeug@ 4
+Flugplatz@ 1
+Ziel X@ KÅhlturm
+Waffen X@ 1000lb LGB
+Startzeit@ 17:30
+Flugdauer@ 21 Min.
+Sicht@ Klar 
+Lo-hi-lo Angriff auf ein gro·es Kernkraftwerk mit 
+vier Tornados. Charlie und Delta sind zur 
+VerteidigungsunterdrÅckung abkommandiert - sie 
+bleiben wÑhrend der gesamten Operation im Tiefflug 
+und werfen im indirekten Modus ALARM-Raketen Åber 
+dem Zielgebiet ab. Alpha und Bravo kommen in einer 
+Flughîhe von 20000 Fu· direkt Åber den ALARM-
+Raketen herein und fÅhren den lasergesteuerten 
+Angriff durch.
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 1
+Objetivo X@ Torre de enfriamiento
+Armas X@ 1000lb LGB
+Hora de despegue@ 17:30
+Tiempo de vuelo@ 21 min
+Visibilidad@ Despejado
+Un ataque de cuatro Tornados bajo-alto-bajo contra 
+una planta elÇctrica importante. Charlie y Delta 
+deben eliminar la defensa lanzando misiles ALARM 
+indirectamente al †rea del objetivo y permaneciendo 
+a altitud baja todo el tiempo. Alpha y Bravo llegan 
+a 20000 pies, directamente encima de los ALARMs, 
+y ejecutan un ataque guiado por l†ser.
+:Italian
+Aerei@ 4
+Campi d'Aviazione@ 1
+Bersaglio X@ Torre di raffredamento
+Armi X@ 1000 libbre LGB
+Orario di Decollo@ 17:30
+Tempo di Volo@ 21 min
+VisibilitÖ@ Buona
+Un attacco di sei Tornado contro un centro energetico.
+Charlie e Delta hanno il compito di eliminare le
+difese lanciando gli ALARM indirettamente contro
+il bersaglio e restando a bassa altitudine. Alpha e Bravo
+arrivano a 20000 piedi, direttamente sopra gli ALARM,
+per eseguire un attacco guidato dai laser.
+:Data
+miss11.dta
+:Winddir
+14
+:Wind
+7
+:Visibility
+0
+:Time
+17:30:00
+:AirSuper
+
+

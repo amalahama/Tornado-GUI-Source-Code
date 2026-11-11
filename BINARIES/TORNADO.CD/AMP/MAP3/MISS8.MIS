@@ -1,0 +1,98 @@
+:Title
+IDS - Medium altitude blind raid
+:FrenchTitle
+IDS - Raid aveugle … altitude moyenne
+:GermanTitle
+IDS - Luftangriff aus mittlerer H”he
+:SpanishTitle
+IDS - Ataque a ciegas a altitud media
+:ItalianTitle
+IDS - Attacco cieco a media altezza
+:Description
+Aircraft@ 6
+Airfield@ 2
+Target X@ Military base
+Y@ Enemy Airfield 2
+Weapons X@ 1000lb GPB
+Y@ 1000lb GPB  
+Take-off time@ 06:30
+Flight time@ 19 min
+Visibility@ Overcast     
+The Allies have air supremacy.  You are tasked with
+leading a flight of six Tornados on a medium altitude
+dawn raid. Because of the low cloudbase you will be
+bombing blind through a solid cloud layer.
+:French
+Avions@ 6
+Champs d'aviation@ 2
+Cible X@ Base militaire
+Y@ Champ d'aviation ennemi no. 2
+Arnes X@ 1000lb GPB
+Y@ 1000lb GPB  
+Heure de d‚collage@ 06:30
+Dur‚e de vol@ 19 min
+Visibilit‚@ Couverte
+Les alli‚s ont la supr‚matie a‚rienne. Vous devez 
+diriger un vol de six Tornados dans un raid … l'aube 
+… altitude moyenne. A cause de la base de nuages 
+basse vous devrez bombarder … l'aveuglette … travers 
+une ‚paisse couche nuageuse.
+:German
+Flugzeug@ 6
+Flugplatz@ 2
+Ziel X@ Milit„rsttzpunkt
+Y@ Feindlicher Flugplatz 2
+Waffen X@ 1000lb GPB
+Y@ 1000lb GPB
+Startzeit@ 06:30
+Flugdauer@ 19 Min.
+Sicht@ Bew”lkt
+Die alliierten Truppen beherrschen den Luftraum.
+Ihre Aufgabe besteht darin, eine Formation mit sechs 
+Tornados auf einem Morgenangriff aus mittlerer H”he 
+zu steuern. Aufgrund der niedrigen Wolkendecke sind 
+die Bomben blind durch die Wolken abzuwerfen.
+:Spanish
+Aeronave@ 6
+Campo a‚reo@ 2
+Objetivo X@ Base militar
+Y@ Campo a‚reo enemigo 2
+Armas X@ 1000lb GPB
+Y@ 1000lb GPB  
+Hora de despegue@ 06:30
+Tiempo de vuelo@ 19 min
+Visibilidad@ Nublado
+Los aliados disponen de superioridad a‚rea. Debe
+conducir a seis Tornados en un ataque a‚reo de
+altitud media. Por la baja altura de las nubes se
+debe bombardear a ciegas a trav‚s de una s¢lida
+capa de nubes.
+:Italian
+Aerei@ 6
+Campi d'Aviazione@ 2
+Bersaglio X@ Base Militare
+Y@ Aereoporto Nemico 2
+Armi X@ 1000 libbre GPB
+Y@ 1000 libbre GPB
+Ora del Decollo@ 06:30
+Tempo di volo@ 19 min
+Visibilit…@ Coperto
+Gli alleati hanno la supremazia aerea. Il vostro compito
+Š quello di condurre una pattuglia di sei Tornado a
+media altitudine per un raid all'alba. A causa delle
+nuvole basse dovrete bombardare alla cieca attraverso
+un solido strato di nubi.
+:Data
+miss8.dta
+:Winddir
+476
+:Wind
+17
+:Visibility
+1
+:Time
+06:30:00
+:AirSuper
+
+
+

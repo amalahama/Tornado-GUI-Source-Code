@@ -1,0 +1,92 @@
+:Title
+IDS - Munitions store
+:FrenchTitle
+IDS - Magasins de munitions
+:GermanTitle
+IDS - Munitionslager
+:SpanishTitle
+IDS - Dep¢sito de municiones 
+:ItalianTitle
+IDS - Deposito Munizioni
+:Description
+Aircraft@ 6
+Airfield@ 4
+Target X@ Hangar 
+Weapons X@ 1000lb RET 
+Take-off time@ 22:00
+Flight time@ 19 min
+Visibility@ Overcast
+Night attack on a munitions store by six Tornados.
+Synchronised arrival at target area with formation
+separated by altitude - timing is critical. ALARM is 
+fitted for defence suppression.
+:French
+Avions@ 6
+Champ d'aviation@ 4
+Cible X@ Hangar 
+Armes X@ 1000lb RET 
+Heure de dÇcollage@ 22:00
+DurÇe de vol@ 19 min
+VisibilitÇ@ Couverte
+Attaque de nuit sur un magasin de munitions par six 
+Tornado. ArrivÇe synchronisÇe sur la cible avec 
+formations sÇparÇes par l'altitude. Le chronomÇtrage 
+est crucial. ALARM est installÇ pour la suppression 
+des dÇfenses.
+:German
+Flugzeug@ 6
+Flugplatz@ 4
+Ziel X@ Hangar 
+Waffen X@ 1000lb RET 
+Startzeit@ 22:00
+Flugdauer@ 19 Min.
+Sicht @ Bewîlkt
+Nachtangriff auf ein Munitionslager mit sechs 
+Tornados. Synchronisierte Ankunft der Formation 
+in unterschiedlichen Flughîhen im Zielgebiet - 
+die zeitliche Abstimmung ist absolut entscheidend. 
+Zur VerteidigungsunterdrÅckung steht ALARM zur 
+VerfÅgung. 
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 4
+Objetivo X@ Hangar 
+Armas X@ 1000lb RET 
+Hora de despegue@ 22:00
+Tiempo de vuelo@ 19 min
+Visibilidad@ Nublado
+Ataque nocturno sobre un dep¢sito de municiones 
+con seis Tornados. Llegada sincronizada al punto 
+de ataque con formaci¢n separada por la altitud - 
+el tiempo es cr°tico. Se dispone de ALARMs para 
+la eliminaci¢n de la defensa.
+:Italian
+Aerei@ 6
+Campi d'Aviazione@ 4
+Bersaglio X@ Hangar
+Armi X@ 1000 libbre RET
+Ora del decollo@ 22:00
+Tempo di volo@ 19 min
+VisibilitÖ@ Coperto
+Un attacco notturno contro un deposito di munizioni
+condotto da sei Tornado. Arrivo sincronizzato 
+sull'area del bersaglio con formazioni separate 
+dall'altitudine - il tempismo ä cruciale. Gli
+ALARM sono forniti per distruggere le difese a terra.
+:Data
+miss13.dta
+:Time
+22:00:00
+:Wind
+0
+:Visibility
+1
+:Awacs
+8,2
+:Alarm
+4
+
+
+
+
+

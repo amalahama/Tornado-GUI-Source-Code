@@ -1,0 +1,106 @@
+:Title
+IDS - Runway strike
+:FrenchTitle
+IDS - Attaque de piste d'envol
+:GermanTitle
+IDS - Landebahn-Angriff
+:SpanishTitle
+IDS - Ataque de pista 
+:ItalianTitle
+IDS - Attacco alla Pista
+:Description
+Aircraft@ 4
+Airfield@ 3
+Target X@ Air defences  
+Y@ Runway 
+Weapons X@ ALARM
+Y@ JP 233 
+Take-off time@ 19:00
+Flight Time@ 20 min
+Visibility@ Clear
+Dusk attack on enemy airfield.  Alpha and Bravo use
+ALARM to clear route to enemy airfield where Alpha
+uses JP233 on runway. Bravo, Charlie and Delta 
+laydown retarded 1000 lb GPB on two HAS and a
+munitions store. Charlie and Delta use ALARM to 
+clear the egress route.
+:French
+Avions@ 4
+Champs d'aviation@ 3
+Cible X@ DÇfenses aÇriennes  
+Y@ Piste d'envol
+Armes X@ ALARM
+Y@ JP 233 
+Heure de dÇcollage@ 19:00
+DurÇe de vol@ 20 min
+VisibilitÇ@ Bonne
+Attaque au crÇpuscule sur un champ d'aviation 
+ennemi. Alpha et Bravo utilisent ALARM pour dÇgager 
+la route jusqu'au champ d'aviation ennemi oó Alpha 
+utilise JP233 sur la piste d'envol. Bravo, Charlie et 
+Delta lancent des GPB 1000 lb Ö retardement sur deux 
+HAS et un magasin de munitions. Charlie et Delta 
+utilisent ALARM pour dÇgager l'itinÇraire de sortie.
+:German
+Flugzeug@ 4
+Flugplatz@ 3
+Ziel X@ Luftverteidigung  
+Y@ Landebahn 
+Waffen X@ ALARM
+Y@ JP 233 
+Startzeit@ 19:00
+Flugdauer@ 20 Min.
+Sicht@ Klar
+Angriff in der DÑmmerung auf feindlichen Flughafen.
+Alpha und Bravo halten die Strecke zum Zielflughafen 
+mit ALARM frei und Alpha wirft JP233 auf die 
+Landebahn ab. Bravo, Charlie und Delta werfen 
+spÑtzÅndende 1000 lb GPB auf zwei HAS und ein 
+Munitionslager ab. Charlie und Delta decken den 
+RÅckzug mit ALARM. 
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 3
+Objetivo X@ Defensas aÇreas 
+Y@ Pista 
+Armas X@ ALARM
+Y@ JP 233 
+Hora de despegue@ 19:00
+Tiempo de vuelo@ 20 min
+Visibilidad@ Despejado
+Ataque al anochecer sobre un campo enemigo. 
+Alpha y Bravo utilizan ALARMs para despejar 
+la ruta al campo aÇreo enemigo donde alpha 
+utiliza JP233 sobre la pista. Bravo, Charlie y Delta 
+dejan caer bombas retardadas de 1000 lb GBP sobre 
+dos HAS y un dep¢sito de municiones. Charlie y Delta 
+utilizan ALARMs para despejar la retirada.
+:Italian
+Aerei@ 4
+Campi d'Aviazione@ 3
+Bersaglio X@ Difese Aeree
+Y@ Pista di decollo
+Armi X@ ALARM
+Y@ JP 233
+Ora del decollo@ 19:00
+Tempo di Volo@ 20 min
+VisibilitÖ@ Buona
+Attacco all'aereoporto nemico. Alpha e Bravo usano
+gli ALARM per liberare la strada verso il campo
+d'aviazione nemico dove Alpha userÖ le JP233 sulla
+pista. Bravo, Charlie e Delta sganceranno GPB da 1000lb
+a scoppio ritardato su due HAS e un deposito munizioni.
+Charlie e Delta useranno gli ALARM per liberare la
+ritirata.
+:Data
+miss3.dta
+:Time
+19:00:00
+:Wind
+0
+:Visibility
+0
+:Awacs
+10,2
+
+

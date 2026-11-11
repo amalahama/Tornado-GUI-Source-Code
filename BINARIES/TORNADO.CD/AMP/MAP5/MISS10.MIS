@@ -1,0 +1,87 @@
+:Title
+IDS - Military Base
+:FrenchTitle
+IDS - Base militaire
+:GermanTitle
+IDS - Milit„rsttzpunkt
+:SpanishTitle
+IDS - Base militar
+:ItalianTitle
+IDS - Base militare
+:Description
+Aircraft@ 6
+Airfield@ 1
+Target X@ Military Buildings
+Weapons@ GPB1000
+Take-off Time@ 14:00
+Flight Time@ 17 mins
+Visibility@ Clear
+This is an old-fashioned carpet-bombing attack on a
+military encampment. Bomb run altitudes are slightly
+staggered through the formation to reduce the danger
+of collision. 
+:French
+Avions@ 6
+Terrains d'aviation@ 1
+Cible X@ Bƒtiments militaires
+Armes@ GPB1000
+Heure de d‚collage@ 14:00
+Dur‚e de vol@ 17 min
+Visibilit‚@ Bonne
+Une bonne vieille attaque en bombardement
+syst‚matique sur un camp militaire. Les altitudes
+de bombardement sont l‚gŠrement diff‚rentes pour
+chaque avion de la formation afin de r‚duire le
+danger de collision.
+:German
+Flugzeug@ 6
+Flugplatz@ 1
+Ziel X@ Milit„rgeb„ude
+Waffen@ GPB1000
+Startzeit@ 14:00
+Flugdauer@ 17 Min.
+Sicht@ Klar
+Bei diesem Angriff handelt es sich um einen
+herk”mmlichen Fl„chenangriff auf ein Milit„rlager. Die
+Bombenflugh”hen wurden innerhalb der Formation
+geringfgig abgestuft, um Zusammenst”áe zu
+vermeiden.
+:Spanish
+Aeronave@ 6
+Campo a‚reo@ 1
+Objetivo X@ Instalaciones militares
+Armas@ GPB1000
+Hora de despegue@ 14:00
+Tiempo de vuelo@ 17 mins
+Visibilidad@ Despejado
+Esta es una misi¢n convencional de bombardeo rasante
+sobre un campamento militar. Las aeronaves de la
+formaci¢n vuelan a alturas diferentes para reducir
+el riesgo de una colisi¢n. 
+:Italian
+Aereo@ 6
+Campo d'aviazione@ 1
+Obiettivo X@ Installazioni militari
+Armi@ GPB1000
+Ora di decollo@ 14:00
+Tempo di volo@ 17 min
+Visibilit…@ Buona
+Si tratta di una missione tradizionale di bombardamento
+a bassa quota sopra un accampamento militare. Gli aerei
+della formazione volano a quote diverse per ridurre il
+rischio di una collisione.
+:Time
+14:00:00
+:Winddir
+450
+:Wind
+8
+:Visibility
+0
+:AirSuper
+:EWR
+8
+:Data
+miss10.dta
+
+

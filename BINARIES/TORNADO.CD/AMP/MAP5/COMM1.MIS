@@ -1,0 +1,69 @@
+:Title
+Desert Storm - Command
+:FrenchTitle
+Desert Storm - Commandement
+:GermanTitle
+Wstensturm - Befehl
+:SpanishTitle
+Tormenta del desierto - Comando
+:ItalianTitle
+Tormenta del deserto - Comando
+:Description
+Enemy aims@ Defend captured territory
+Allied aims@ Recapture Kuwait
+
+You must take command of the Tornado detachment.
+You will select your own targets within the overall
+Allied Air plan, create flightplans for multiple aircraft
+and multiple missions, and lead one mission per turn
+yourself. The campaign continues until a victor emerges.
+:French
+Objectif ennemi@ D‚fendre les territoires captur‚s
+Objectif alli‚@ Reprendre le Kowe‹t
+
+Vous devez prendre le commandement du d‚tachement
+Tornado. Vous choisirez vos propres cibles dans le plan
+a‚rien alli‚ g‚n‚ral, cr‚erez des plans de vol pour les
+avions et missions multiples et prendrez la tˆte d'une
+mission sur deux vous mˆme. La campagne continue
+jusqu'… ce qu'un vainqueur ‚merge.
+:German
+Ziel des Feindes@ Verteidigung der Kuwait
+Ziel der Alliierten@ Zurckeroberung Kuwaits
+
+Sie bernehmen das Tornado-Sonderkommando. Sie
+legen im Rahmen der Luftraumstrategie der alliierten
+Truppen Ihre eigenen Ziele fest, erstellen Flugpl„ne
+fr mehrere Flugzeuge, planen mehrere Eins„tze und
+fhren sie dann der Reihe nach durch. Die Kampagne
+l„uft so lange bis ein Sieger ermittelt wird.
+:Spanish
+Objetivo del enemigo@ Defensa del territorio ocupado
+Objetivo aliado@ Recuperar Kuwait
+
+Tome el comando de un destacamento de Tornados.
+Seleccione sus propios objetivos dentro del plan
+general aliado, defina los planes de vuelo de las
+diferentes misiones y del escuadr¢n, y comande
+todas las misiones. La campa¤a no termina hasta
+lograr la victoria.
+:Italian
+Obiettivo del nemico@ Difesa del territorio occupato
+Obiettivo degli alleati@ Liberare il Kuwait
+
+Assumete il comando di un distaccamento di Tornado.
+Selezionate gli obiettivi all'interno del piano
+generale degli alleati, definite i piani di volo
+delle varie missioni e dello squadrone e dirigete
+tutte le missioni. La campagna termina solo 
+all'ottenimento della vittoria.
+:Data
+comm1.dta
+:AlliedSectors
+1024
+:EnemySectors
+1024
+:Time
+2:0:0
+
+

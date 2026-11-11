@@ -1,0 +1,93 @@
+:Title
+ADV - CAP and intercept
+:FrenchTitle
+ADV - CAP et interception
+:GermanTitle
+ADV - CAP und Abfangj„ger
+:SpanishTitle
+ADV - CAP e interceptar 
+:ItalianTitle
+ADV - CAP e Intercettazione
+:Description
+Aircraft@ 1
+Airfield@ 3
+Target@ Enemy strike aircraft 
+Weapons@ Air-to-air  
+Take-off time@ 12:00:00
+Flight time@ Variable
+Visibility@ Clear
+Intelligence suggests a strong possibility of a low-
+level raid by Floggers from enemy airfield 1. Should
+this raid appear, it becomes your primary target. Do
+not intrude or pursue into enemy airspace.
+:French
+Avions@ 1
+Champ d'aviation@ 3
+Cible@ Avions de combat de l'ennemi 
+Armes@ Air-…-air  
+Heure de d‚collage@ 12:00:00
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Les services de renseignements suggŠrent une forte 
+possibilit‚ de raid … basse altitude par des Floggers 
+provenant du champ d'aviation ennemi no. 1. Si ce 
+raid se mat‚rialise, il devient votre cible principale. 
+Ne p‚n‚trez pas dans l'espace a‚rien ennemi.
+:German
+Flugzeug@ 1
+Flugplatz@ 3
+Ziel@ Feindliche Luftwaffe
+Waffen@ Luft-Luft
+Startzeit@ 12:00:00
+Flugdauer@ Variabel
+Sicht@ Klar
+Der Nachrichtendienst meldet 
+m”glichenTieffliegerangriff durch Floggers 
+vom feindlichen Flugplatz 1. Wenn der Angriff 
+stattfindet, werden die Flogger zum Prim„rziel. 
+Verfolgungsjagd in den feindlichen Luftraum 
+vermeiden.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 3
+Objetivo@ Ataque a‚reo enemigo 
+Armas@ Aire aire 
+Hora de despegue@ 12:00:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+Inteligencia ha informado de la posibilidad de una
+incursi¢n enemiga de bajo novel con Floggers 
+partiendo del campo a‚reo 1. Si se produce este 
+ataque, es el objetivo principal. No ingrese o 
+persiga en el espacio a‚reo enemigo.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 3
+Bersaglio@ Aerei nemici in attacco
+Armi@ Aria-Aria
+Ora del decollo@ 12:00:00
+Tempo di Volo@ Variabile
+Visibilit…@ Buona
+Il Servizio segreto suppone che sia molto probabile
+un attacco a bassa quota da parte di aerei nemici
+partiti dall'aereoporto nemico 1. Se questo attacco 
+dovesse essere reale, diventer… il vostro primo
+bersaglio. Non entrate o inseguite nello spazio aereo
+nemico.
+:Data
+miss15.dta
+:Time
+12:00:00
+:Winddir
+500
+:Wind
+3
+:Visibility
+0
+:TargetStrike
+
+
+
+
+
+

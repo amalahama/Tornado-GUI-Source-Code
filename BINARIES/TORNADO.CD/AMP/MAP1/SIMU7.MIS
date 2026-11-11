@@ -1,0 +1,120 @@
+:Title
+IDS - TWCU - Freefall bombs
+:FrenchTitle
+IDS - TWCU - Bombes chute libre
+:GermanTitle
+IDS - TWCU - Freifall-Bomben
+:SpanishTitle
+IDS - TWCU - Bombas de ca°da libre 
+:ItalianTitle
+IDS - TWCU - Bombe a caduta libera
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Filling Station
+Y@ Filling Station
+Z@ Filling Station
+Weapons X@ 1000lb GPB
+Y@ 1000lb RET
+Z@ BL.755
+Take-off time@ 14:00
+Flight time@ Variable
+Visibility@ Clear
+This is a start-airborne exercise for bombing practice
+(see Chapter 10 of the Manual). Filling stations have
+been specified as targets because they are easy to
+recognise. The aircraft is carrying general-purpose,
+retarded and cluster bombs.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Station de carburant
+Y@ Station de carburant
+Z@ Station de carburant
+Armes X@ 1000lb GPB
+Y@ 1000lb RET
+Z@ BL.755
+Heure de dÇcollage@ 14:00
+DurÇe de vol@ Variable
+VisibilitÇ@ Bonne
+Exercice dÇbutant en vol pour un entraånement au 
+bombardement. Les postes de ravitaillement en 
+essence ont ÇtÇ dÇsignÇes comme cibles car elles 
+sont faciles Öreconnaåtre. L'avion porte des bombes 
+Ö retardement et des bombes groupÇes.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Tankstellen
+Y@ Tankstelle
+Z@ Tankstelle
+Waffen X@ 1000lb GPB
+Y@ 1000lb RET
+Z@ BL.755
+Startzeit@ 14:00
+Flugzeit@ Variabel
+Sicht@ Klar
+Bei dieser BombÅbung beginnen Sie im Flug (siehe 
+Kapitel 10 des Handbuchs). Die Tankstellen wurden 
+als Ziel bestimmt, weil sie leicht zu erkennen sind. 
+Das Flugzeug ist mit Allzweck-, Cluster- und Bomben 
+mit verzîgerter Explosion ausgerÅstet.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo X@ Estaci¢n de aprovisionamiento
+Y@ Estaci¢n de aprovisionamiento
+Z@ Estaci¢n de aprovisionamiento
+Armas X@ 1000lb GPB
+Y@ 1000lb RET
+Z@ BL.755
+Hora de despegue@ 14:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+Esta es una pr†ctica de arranque aÇreo para el 
+bombar-deo. Las estaciones de aprovisionamiento 
+se han se§alado como objetivos porque son f†ciles 
+de reconocer. La nave dispone de bombas retardadas 
+y de racimo de uso general.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Deposito di Carburante
+Y@ Deposito di Carburante
+Z@ Deposito di carburante
+Armi X@ 1000 libbre GPB
+Y@ 1000 libbre RET
+Z@ BL.755
+Ora di decollo@ 14:00
+Tempo di volo@ Variabile
+VisibilitÖ@ Buona
+Questo ä un esercizio per fare pratica di bombardamento
+(vedi capitolo 10 del Manuale). I depositi di carburante
+sono stati scelti come bersagli perchÇ sono facili da
+riconoscere. L'aereo ä equipaggiato con bombe
+ritardate, generiche e a deflagrazione.
+:Data
+simu7.dta
+:Time
+14:00:00
+:Visibility
+0
+:Wind
+5
+:Winddir
+405
+:Airborne
+:AirborneZft
+200
+:AirborneHdg
+324
+:AirborneSpeed
+420
+:AirborneX
+14
+:AirborneY
+17
+:WaypointNum
+2
+
+

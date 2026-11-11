@@ -1,0 +1,116 @@
+:Title
+IDS - OCU - Train-busting
+:FrenchTitle
+IDS - OCU - Attaque d'un train
+:GermanTitle
+IDS - OCU - Zug sprengen
+:SpanishTitle
+IDS - OCU - Destrucci¢n del ferrocarril
+:ItalianTitle
+IDS - OCU - Attacco al Treno
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target@ Enemy train
+Weapons@ BL.755 or Cannon
+Take-off time@ 15:15
+Flight time@ Variable
+Visibility@ Overcast
+Your objective is to find and destroy a moving train.
+You are advised to make your attack along the train's
+length, using the rail track for alignment. You will pro-
+bably find the train somewhere between waypoints E
+and F - use ground radar to search for it. Your air-
+craft is loaded with one package of ALARM for self-
+defence, plus a package of BL.755 cluster bombs to
+use against the train. You will need to deliver the
+BL.755 using Manual mode.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible@ Train ennemi
+Armes@ BL.755 ou Canon
+Heure de dÇcollage@ 15:15
+DurÇe de vol@ Variable
+VisibilitÇ@ Couverte
+Votre objectif est de trouver et de dÇtruire un train 
+en marche. Vous devez attaquer tout au long du train 
+en utilisant la voie ferrÇe comme guide. Vous trouverez 
+sans doute le train quelque part entre les points E et 
+F - utilisez le radar au sol pour lechercher. Votre 
+appareil contient un lot d'ALARM pour auto-dÇfense 
+plus un lot de bombes groupÇes BL.755 Ö utiliser 
+contre le train. Vous devrez lancer le BL.755 en 
+mode manuel.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ Feindlicher Zug
+Waffen@ BL.755 oder Kanone
+Startzeit@ 15:15
+Flugzeit@ Variabel
+Sicht@ Bedeckt
+Ihr Ziel ist, einen fahrenden Zug zu finden und zu 
+zerstîren. Es wird empfohlen, da· Sie den Zug von 
+der Seite angreifen und sich an den Schienen 
+ausrichten. Sie werden den Zug wahrscheinlich 
+irgendwo zwischen den Punkten E und F antreffen. 
+Ihr Flugzeug ist mit einem Paket ALARM zur 
+Selbstverteidigung ausgerÅstet, plus einem Paket 
+BL.755 Cluster-Bomben gegen den Zug. Die BL.755 
+werden Sie manuell auslîsen mÅssen.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Tren enemigo
+Armas@ BL.755 o ca§¢n
+Hora de despegue@ 15:15
+Tiempo de vuelo@ Variable
+Visibilidad@ Nublado 
+El objetivo es localizar y destruir un tren en movi-
+miento. El tren debe atacarse a lo largo utilizando
+la carrilera como gu°a. El tren puede estar entre los 
+puntos E y F - utilice el radar de tierra para 
+localizarlo. Su aeronave est† equipada con un 
+paquete de ALARMs para su propia defensa, adem†s 
+de uno de bombas de racimo BL.755 que se deben 
+utilizar contra el tren. Las bombas BL.755 deben 
+lanzarse utilizando el modo manual.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio@ Treno Nemico
+Armi@ BL.755 o Cannoncino
+Ora di decollo@ 15:15
+Tempo di volo@ Variabile
+VisibilitÖ@ Coperto
+Il vostro obbiettivo ä trovare e distruggere un treno
+in movimento. Il consiglio ä di condurre l'attacco
+per il lungo del treno, utilizzando le rotaie per
+l'allineamento. Probabilmente troverete il treno tra i
+punti E e F - utilizzate il radar a terra per localizzarlo.
+Il vostro aereo ä caricato con un gruppo di ALARM per
+l'auto difesa, pió un gruppo di bombe BL.755 da usare
+contro il treno. Dovrete sganciare le BL.755 utilizzando il
+modo Manuale.
+:Data
+simu17.dta
+:Time
+15:15:00
+:Visibility
+1
+:Winddir
+140
+:Wind
+5
+:TrainDepart3
+11,13
+:TrainArrive3
+24,6
+:Alarm
+4
+:BL755
+4
+:TargetTrain
+
+

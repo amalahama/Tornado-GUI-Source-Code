@@ -1,0 +1,95 @@
+:Title
+IDS - POL site attack 
+:FrenchTitle
+IDS - Attaque site POL 
+:GermanTitle
+IDS - Angriff auf POL-Standort
+:SpanishTitle
+IDS - Ataque de instalaci¢n POL 
+:ItalianTitle
+IDS - Attacco a una postazione POL
+:Description
+Aircraft@ 6
+Airfield@ 1
+Target X@ POL tank farm
+Weapons X@ 1000lb RET
+Take-off time@ 20:00
+Flight time@ 18 min
+Visibility@ Light fog 
+Multi-aircraft strike on a POL site not far behind the
+front line. Supporting aircraft are tasked with defence
+suppression, and fighter cover is provided. Note that
+your line of attack keeps you clear of tall obstruc-
+tions - be careful if you are forced off-line.
+:French
+Avions@ 6
+Champ d'aviation@ 1
+Cible X@ Parc de rÇservoirs POL
+Armes X@ 1000lb RET
+Heure de dÇcollage@ 20:00
+DurÇe de vol@ 18 min
+VisibilitÇ@ Brouillard lÇger 
+Attaque par plusieurs avions d'un site POL non loin 
+du front. Les avions de soutien doivent supprimer 
+les dÇfenses et les avions de combat sont couverts. 
+Notez que votre ligne d'attaque vous permet d'Çviter 
+les obstacles hauts. Attention si vous àtes forcÇs de
+dÇvier de votre route.
+:German
+Flugzeug@ 6
+Flugplatz@ 1
+Ziel X@ POL Panzerstandort
+Waffen X@ 1000lb RET
+Startzeit@ 20:00
+Flugdauer@ 18 Min.
+Sicht@ Leichter Nebel
+Angriff mit mehreren Flugzeugen auf einen 
+POL-Standort gleich hinter der Front. Die 
+VerteidigungsunterdrÅckung wird von 
+UnterstÅtzungsmaschinen und die Deckung von 
+Kampffliegern Åbernommen. Die Angriffsroute wurde 
+so geplant, da· keine Hindernisse vorhanden sind 
+- Vorsicht wenn die Flugzeuge von ihrem Kurs 
+abgedrÑngt werden. 
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 1
+Objetivo X@ Instalaci¢n de tanques POL 
+Armas X@ 1000lb RET
+Hora de despegue@ 20:00
+Tiempo de vuelo@ 18 min
+Visibilidad@ Niebla ligera
+Ataque aÇreo de varias naves sobre una instalaci¢n 
+POL cercana a la l°nea del frente. La aviaci¢n de 
+soporte	esta encargada de la eliminaci¢n de la 
+defensa y se dispone de protecci¢n de ataque. 
+Tenga cuidado con los obst†culos en la l°nea de 
+ataque - sea precavido si tiene que salir de la 
+l°nea.
+:Italian
+Aerei@ 6
+Campi d'Aviazione@ 1
+Bersaglio X@ Parco di riserva POL
+Armi X@ 1000 libbre RET
+Ora di decollo@ 20:00
+Tempo di Volo@ 18 min
+VisibilitÖ@ Leggera Nebbia
+Attacco di pió aerei a una sede POL posta non lontano
+dalla linea del fronte. Gli aerei di supporto hanno il
+compito di sopprimere le difese, ed ä prevista la
+copertura dei caccia. Tenete presente che la vostra
+linea di attacco vi previene da problemi di ostruzioni di
+elevate dimensioni - state attenti se doveste trovarvi
+fuori rotta.
+:Data
+miss11.dta
+:Time
+20:00:00
+:Winddir
+266
+:Wind
+18
+:Visibility
+1
+
+

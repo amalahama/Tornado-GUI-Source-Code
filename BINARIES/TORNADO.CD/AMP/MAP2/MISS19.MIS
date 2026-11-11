@@ -1,0 +1,65 @@
+:Title
+IDS - Free Fire
+:FrenchTitle
+IDS - Feu libre
+:GermanTitle
+IDS - Freier Angriff
+:SpanishTitle
+IDS - Fuego a discreci¢n 
+:ItalianTitle
+IDS - Fuoco Libero
+:Description
+Aircraft@ 1
+Airfield@ 3
+Target@ Your choice
+Weapons@ Your choice
+Take-off time@ Your choice
+Flight time@ Variable
+Visibility@ Clear
+Plan and fly your own IDS mission.
+:French
+Avions@ 1
+Champs d'aviation@ 3
+Cible@ Votre choix
+Armes@ Votre choix
+Heure de d‚collage@ Votre choix
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Planifiez et pilotez votre propre mission IDS.
+:German
+Flugzeug@ 1
+Flugplatz@ 3
+Ziel@ Frei w„hlbar
+Waffen@ Frei w„hlbar
+Startzeit@ Frei w„hlbar
+Flugdauer@ Variabel
+Sicht@ Klar
+Planen und fliegen Sie Ihre eigene IDS Mission.
+:Spanish
+Aeronave@ 1 
+Campo a‚reo@ 3
+Objetivo@ El seleccionado 
+Armas@ Las seleccionadas 
+Hora de despegue@ La seleccionada
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado
+Planifique y realice su propia misi¢n IDS.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 3
+Bersaglio@ A Scelta
+Armi@ A Scelta
+Ora di Decollo@ A Scelta
+Tempo di Volo@ Variabile
+Visibilit…@ Buona
+Pianificate e volate la vostra missione IDS.
+:Data
+miss19.dta
+:Visibility
+0
+:Wind
+0
+:AirSuper
+:TargetFreeFire
+
+

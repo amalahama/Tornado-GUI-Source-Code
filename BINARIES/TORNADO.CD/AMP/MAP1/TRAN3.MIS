@@ -1,0 +1,90 @@
+:Title
+IDS - Airfield tour
+:FrenchTitle
+IDS - Reconnaissance des champs d'aviation
+:GermanTitle
+IDS - Flugfeld-Tour
+:SpanishTitle
+IDS - Recorrido por los campos aÇreos
+:ItalianTitle
+IDS - Giro dei Campi d'Aviazione
+:Description
+Aircraft@ 1
+Airfield@ 1
+Objective@ Touch-and-go at each allied airfield
+Take-off time@ 12:30
+Flight time@ 24 min
+Visibility@ Clear
+Disengage autopilot just before each approach point,
+then engage approach mode as you enter the ILS.
+As soon as your wheels touch the runway, re-open
+the throttles to lift off for the next waypoint without
+bringing the aircraft to a halt. Don't forget to raise
+the gear and flaps again.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Objectif@ Visite de chaque aÇrodrome alliÇ
+Heure de dÇcollage@ 12:30
+DurÇe de vol@ 24 min
+VisibilitÇ@ Bonne
+DÇsengagez l'autopilote juste avant chaque point 
+d'approche, puis engagez le mode approche alors que 
+vous entrez dans l'ILS. Däs que vos roues touchent 
+la piste, rouvrez les rÇgulteurs pour dÇcoller,	jusqu'au 
+point suivant sans arràter l'avion. N'oubliez pas de 
+relever le train d'atterrisage et les volets.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ Anflug auf alliierte Flugfelder
+Startzeit@ 12:30
+Flugzeit@ 24 min
+Sicht@ Klar
+Autopilot kurz vor jedem Anflugpunkt ausschalten,
+dann Anflugmodus bei Eintritt in ILS Anflugmodus
+einschalten. Sobald Ihre RÑder die Startbahn berÅhren, 
+die Drosseln zum Abheben zum nÑchsten Wendepunkt
+wieder îffnen, ohne das Flugzeug zum Stehen zu 
+bringen. Nicht vergessen, das Fahrwerk und die 
+Klappen wieder zu heben.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Visitar los campos aÇreos aliados 
+Hora de despegue@ 12:30
+Tiempo de vuelo@ 24 min
+Visibilidad@ Despejado
+Desactive el piloto autom†tico antes de cada uno de
+los puntos de aproximaci¢n, y active el modo de 
+aproximaci¢n a medida que accede al ILS. Tan pronto
+como las ruedas toquen la pista, vuelva a abrir las
+turbinas para despegar hacia el siguiente punto sin
+dejar detener la nave. No olvide volver a subir el 
+tren de aterrizaje y los flaps. 
+:Italian
+Aereo@ 1
+Campo d'aviazione@ 1
+Obbiettivo@ Atterraggio e partenza
+Ora del Decollo@ 12:30
+Tempo di Volo@ 24 min
+VisibilitÖ@ Buona
+Disinserite il pilota automatico appena prima di
+raggiungere un punto. Quindi entrate nel modo
+d'approccio appena entrati nel ILS. Non appena le
+ruote toccano la pista, riaprite il gas per ripartire
+per il punto successivo senza fermare l'aereo. Non
+dimenticate di alzare il carrello e i flap.
+:Data
+tran3.dta
+:Time
+12:30:00
+:Enemy
+0
+:Gndfire
+100
+:Visibility
+0
+:AirSuper
+
+

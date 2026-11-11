@@ -1,0 +1,68 @@
+:Title
+Level 1 - Crackdown
+:FrenchTitle
+Niveau 1 - Crackdown
+:GermanTitle
+Stufe 1 - Crackdown
+:SpanishTitle
+Nivel 1 - Crackdown
+:ItalianTitle
+Livello 1 - Crackdown
+:Description
+Enemy aims@ Defend captured territory
+Allied aims@ Recapture lost territory
+
+Orange forces are continuing to provoke the allies
+with frequent border incursions.  Despite very stern
+warnings of the consequences, the activities continue 
+and diplomatic options have been exhausted. It is 
+time to teach the Orange forces a lesson...
+:French
+Objectif ennemi@ D‚fendre les territoires captur‚s
+Objectif alli‚@ Recapturer les territoires perdus
+
+Les forces Orange continuent de provoquer les alli‚s
+par de fr‚quentes incursions dans leur territoire. Malgr‚ 
+des avertissements s‚vŠres quant aux cons‚quences, 
+ces activit‚s se poursuivent et les options diplomatiques 
+ont ‚t‚ ‚puis‚es. Il est temps de donner une le‡on aux 
+forces Orange...
+:German
+Ziel des Feindes@ Erobertes Gebiet zu verteidigen
+Ziel der Alliierten@ Verlorenes Gebiet zurckzuerobern
+
+Durch st„ndige Grenzberschreitungen fordern die
+orangen Streitkr„fte die Alliierten weiterhin heraus.
+Trotz sehr strenger Verwarnungen ber die 
+Auswirkungen, finden diese Aktivit„ten weiterhin statt 
+und die diplomatischen M”glichkeiten sind ersch”pf. 
+Es ist an der Zeit den orangen Streitkr„ften eine 
+Lektion zu erteilen.
+:Spanish
+Objetivo del enemigo@ Defender el territorio capturado
+Objetivo aliado@ Recapturar el territorio perdido
+
+Las fuerzas Naranja siguen provocando a los aliados 
+mediante incursiones frecuentes a trav‚s de la frontera. 
+A pesar de las serias advertencias con respecto a las 
+consecuencias, se han agotado las conversaciones y 
+opciones diplom ticas. Es el momento de darle una dura 
+lecci¢n a las fuerzas Naranja.
+:Italian
+Obbiettivi Nemici@ Difendere territori catturati
+Obbiettivi Alleati@ Ricatturare i Territori Occupati
+
+Le Forze Arancioni continuano a provocare gli alleati
+con frequenti incursioni di frontiera. Nonostante gli
+avvisi diretti sulle conseguenze, le attivit… continuano
+e le opzioni diplomatiche sono ormai esaurite. E'
+arrivato il momento di dare una lezione agli Arancioni...
+:Data
+camp1.mis
+:AlliedSectors
+560
+:EnemySectors
+567
+:CampaignLevel
+1
+

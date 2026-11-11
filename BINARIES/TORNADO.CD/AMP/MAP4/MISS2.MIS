@@ -1,0 +1,109 @@
+:Title
+IDS - Solo battlefield interdiction
+:FrenchTitle
+IDS - Interdiction de champ de bataille solo
+:GermanTitle
+IDS - Truppenisolierung im Alleinangriff
+:SpanishTitle
+IDS - Aislamiento campo de batalla
+:ItalianTitle
+IDS - Interdizione solitaria sul Campo di Battaglia
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target X@ Road bridge
+Y@ Rail bridge 
+Weapons X@ 1000lb RET
+Y@ 1000lb RET 
+Take-off time@ 21:30
+Flight time@ 15 min
+Visibility@ Thick fog 
+Single-aircraft Battlefield Air Interdiction mission, in 
+very bad weather. Target bridges are choke points for 
+all enemy supply to forces engaged on the western
+front. No point defences are known, but adjacent
+forces and installations are heavily defended, and
+there is an enemy CAP station nearby.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible X@ Pont routier
+Y@ Pont ferroviaire
+Armes X@ 1000lb RET
+Y@ 1000lb RET 
+Heure de dÇcollage@ 21:30
+DurÇe de vol@ 15 min
+VisibilitÇ@ Brouillard Çpais 
+Mission d'interdiction aÇrienne sur champ de bataille par 
+avion seul. Träs mauvais temps. Les ponts visÇs sont 
+des points d'Çtranglement pour toutes les fournitures 
+aux troupes ennemies engagÇes sur le front ouest. On 
+ne connaåt pas de points de dÇfense mais les forces et 
+installations adjacentes sont lourdement dÇfendues. 
+Une station CAP ennemie se trouve Ö proximitÇ.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel X@ BrÅcke
+Y@ BrÅcke
+Waffen X@ 1000lb RET
+Y@ 1000lb RET 
+Startzeit@ 21:30
+Flugdauer@ 15 Min.
+Sicht@ Dichter Nebel
+Die Mission besteht in der Truppenisolierung im 
+Alleinangriff unter sehr schlechten Sichtbedingungen. 
+Die BrÅcken stellen EngpÑsse fÅr die Versorgung der 
+feindlichen Truppen an der Westfront dar. Sie weisen 
+an sich keine Verteidigungspunkte auf, nahegelegene 
+Truppen und Installationen haben jedoch starke 
+Verteidigungsanlagen.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 4
+Objetivo X@ Puente del camino
+Y@ Puente fÇrreo
+Armas X@ 1000lb RET
+Y@ 1000lb RET 
+Hora de despegue@ 21:30
+Tiempo de vuelo@ 15 min
+Visibilidad@ Niebla espesa
+Misi¢n individual de aislamiento del campo de batalla,
+hay muy mal tiempo. Los puentes que son el objetivo,
+son puntos cr°ticos para el aprovisionamiento de las
+fuerzas enemigas del frente occidental. No se sabe 
+de puntos de defensa, pero las fuerzas adyacentes y 
+las instalaciones est†n bien defendidas y tambiÇn hay 
+una estaci¢n CAP enemiga cercana.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 4
+Bersaglio X@ Ponte
+Y@ Ponte Ferroviario
+Armi X@ 1000 libbre RET
+Y@ 1000 libbre RET
+Ora del decollo@ 21:30
+Tempo di volo@ 15 min
+VisibilitÖ@ Nebbia Fitta
+Una missione solitaria di Interdizione sul Campo di 
+Battaglia, con tempo davvero brutto. I ponti bersaglio
+sono i punti focali per tutti i trasporti nemici per
+i rifornimenti delle truppe impegnate sul fronte 
+occidentale. Non si conoscono punti difensivi, ma
+le istallazioni adiacenti sono fortemente difese, e
+c'ä una stazione CAP nemica nelle vicinanze.
+:Data
+miss2.dta
+:Time
+21:30:00
+:Winddir
+430
+:Wind
+2
+:Visibility
+3
+
+
+
+
+

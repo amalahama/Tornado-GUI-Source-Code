@@ -1,0 +1,80 @@
+:Title
+IDS - Supply depot deep strike 
+:FrenchTitle
+IDS - Attaque dÇpìt ravitaillement 
+:GermanTitle
+IDS -Tiefflugangriff auf ein Munitionsdepot         
+:SpanishTitle
+IDS - Ataque a dep¢sito provisiones
+:ItalianTitle
+IDS - Attacco a deposito di materiale
+:Description
+Aircraft@ 4
+Airfield@ 3
+Target X@ Munitions store
+Weapons X@ 1000lb RET
+Take-off time@ 11:45
+Flight time@ 22 min
+Visibility@ Clear 
+Lead four Tornados on a deep strike mission to bomb
+the enemy's main munitions and vehicle supply depot.
+:French
+Avions@ 4
+Champs d'aviation@ 3
+Cible X@ Magasin de munitions
+Armes X@ 1000lb RET
+Heure de dÇcollage@ 11:45
+DurÇe de vol@ 22 min
+VisibilitÇ@ Bonne
+Dirigez quatre Tornados dans une mission de grande 
+offensive pour bombarder le dÇpìt ennemi principal 
+de munitions et de vÇhicules.
+:German
+Flugzeug@ 4
+Flugplatz@ 3
+Ziel X@ Munitionslager
+Waffen X@ 1000lb RET
+Startzeit@ 11:45
+Flugdauer@ 22 Min.
+Sicht@ Klar 
+Ein Bombenangriff auf das Hauptmunitionslager 
+und Hauptfahrzeugdepot des Feindes ist mit vier 
+Tornados im Tiefflug durchzufÅhren. 
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 3
+Objetivo X@ Dep¢sito de municiones
+Armas X@ 1000lb RET
+Hora de despegue@ 11:45
+Tiempo de vuelo@ 22 min
+Visibilidad@ Despejado
+Conduzca a cuatro Tornados a una misi¢n de ataque
+intenso y bombardee el dep¢sito principal de provisi¢n
+de municiones y veh°culos.
+:Italian
+Aerei@ 4
+Campi d'Aviazione@ 3
+Bersaglio X@ Deposito Munizioni
+Armi X@ 1000 libbre RET
+Ora del decollo@ 11:45
+Tempo di volo@ 22 min
+VisibilitÖ@ Buona
+Portate quattro Tornado in una missione nella profonditÖ
+delle linee nemiche per bombardare un deposito di
+munizioni e veicoli.
+:Data
+miss7.dta
+:Winddir
+362
+:Wind
+13
+:Visibility
+0
+:Time
+11:45:00
+:Awacs
+20,3
+:Alarm
+4
+
+

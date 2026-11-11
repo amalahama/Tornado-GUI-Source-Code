@@ -1,0 +1,98 @@
+:Title
+IDS - Chemical Plant strike
+:FrenchTitle
+IDS - Attaque d'usine chimique
+:GermanTitle
+IDS - Angriff auf Chemiefabrik
+:SpanishTitle
+IDS - Ataque contra una planta qu°mica
+:ItalianTitle
+IDS - Attacco ad uno stabilimento chimico
+:Description
+Aircraft@ 4
+Airfield@ 1
+Target X@ Industrial Buildings
+Weapons@ RET1000
+Take-off Time@ 05:00
+Flight Time@ 19 min
+Visibility@ Clear
+The target is a plant for manufacturing war gases and
+filling chemical warheads. Because these have a short
+shelf-life they cannot be stockpiled, so knocking out
+the factory will ensure that they cannot be used against
+Allied forces - or civilians. Be careful of the tall
+structures on the site.
+:French
+Avions@ 4
+Terrain d'aviation@ 1
+Cible X@ BÉtiments industriels
+Armes@ RET1000
+Heure de dÇcollage@ 05:00
+DurÇe de vol@ 19 min
+VisibilitÇ@ Bonne
+La cible est une usine de fabrication de gaz de combat
+et de remplissage de bombes chimiques. Comme ces
+produits ont une durÇe de vie träs courte il n'est
+pas possible d'en constituer de grands stocks. En
+dÇtruisant l'usine vous ferez en sorte que ces armes
+ne soient pas utilisÇes contre les Forces alliÇes -
+ou les civils. Attention aux cheminÇes du site.
+:German
+Flugzeug@ 4
+Flugplatz@ 1
+Ziel X@ Industrieanlagen
+Waffen@ RET1000
+Startzeit@ 05:00
+Flugdauer@ 19 Min.
+Sicht@ Klar
+Als Ziel wurde eine Anlage bezeichnet, in der
+chemische Kampfstoffe hergestellt und chemische
+Sprengkîpfe geladen werden. Da diese Kampfstoffe
+nur Åber kurze Zeit haltbar sind, kann durch die
+Zerstîrung dieser Fabrik sichergestellt werden, da·
+die Kampfstoffe nicht gegen die alliierten StreitkrÑfte
+- oder die Zivilbevîlkerung - eingesetzt werden kînnen.
+Die Hochbauten auf dem FabrikgelÑnde nicht
+unterschÑtzen.
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 1
+Objetivo X@ Instalaciones industriales
+Armas@ RET1000
+Hora de despegue@ 05:00
+Tiempo de vuelo@ 19 min
+Visibilidad@ Despejado
+El objetivo es una planta para la fabricaci¢n de gases
+venenosos que van en los proyectiles qu°micos. Ya que 
+estos productos no pueden almacenarse; la destrucci¢n
+de la planta es imperativa para la seguridad de los
+aliados y la poblaci¢n civil. Tenga cuidado con las
+estructuras altas.
+:Italian
+Aereo@ 4
+Campo d'aviazione@ 1
+Obiettivo X@ Installazioni industriali
+Armi@ RET1000
+Ora di decollo@ 05:00
+Tempo di volo@ 19 min
+VisibilitÖ@ Buona
+L'obiettivo ä uno stabilimento di fabbricazione di gas
+velenosi da usare nelle armi chimiche. PoichÇ questi
+prodotti non possono venire immagazzinati per lunghi
+periodi, ä assolutamente vitale distruggere lo
+stabilimento, per tutelare la sicurezza degli alleati
+e dei civili. Fate attenzione agli edifici alti.
+:Time
+05:00:00
+:Winddir
+090
+:Wind
+3
+:Visibility
+0
+:EWR
+1
+:Data
+miss3.dta
+
+

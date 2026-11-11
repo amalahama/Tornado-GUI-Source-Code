@@ -1,0 +1,109 @@
+:Title
+IDS - TWCU - LGB attack
+:FrenchTitle
+IDS - TWCU - Attaque LGB
+:GermanTitle
+IDS - TWCU - LGB Angriff
+:SpanishTitle
+IDS - Ataque TWCU - LGB 
+:ItalianTitle
+IDS - TWCU - Attacco LGB
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Hardened Aircraft Shelters
+Weapons X@ 1000 lb LGB
+Take-off time@ 11:00
+Flight time@ Variable
+Visibility@ Clear
+This is a high altitude airfield attack using TIALD and
+Laser Guided Bombs (see exercise in Chapter 10 of
+the manual). You start in flight heading towards
+target X at a speed of 250 kts at 23000 feet. Use
+the TIALD view on the navigator's TAB display to 
+find the targets and designate them.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Abris blind‚s pour avions
+Armes X@ 1000 lb LGB
+Heure de d‚collage@ 11:00
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Attaque de champ d'aviation … haute altitude avec 
+TIALD et bombes guid‚es au laser (voir exercice 
+au chapitre 10 du manuel). Vous d‚marrez en vol 
+en direction de la cible X … une vitesse de 250
+noeuds … 23.000 pieds. Utilisez la vue TIALD sur 
+l'affichage TAB du navigateur pour trouver les 
+cibles et les d‚signer.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Verst„rkte Flugzeugbunker
+Waffen X@ 1000 lb LGB
+Startzeit@ 11:00
+Flugzeit@ Variabel
+Sicht@ Klar
+Dies ist ein Angriff auf ein Flugfeld aus groáer H”he 
+unter Einsatz von TIALD und lasergesteuerten Bomben 
+(siehe die šbung in Kapitel 10 des Handbuchs). Sie 
+fliegen erst einmal mit einer Geschwindigkeit von 250 
+Knoten bei 23000 Fuá auf das Ziel X zu. Machen Sie 
+das Ziel auf der TIALD Ansicht auf der TAB Anzeige 
+des Navigators aus und weisen Sie es hier auch aus.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 1
+Objetivo X@ Defensas a‚reas
+Armas X@ 1000 lb LGB
+Hora de despegue@ 11:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado 
+Este es un ataque de gran altitud a un campo a‚reo 
+con el sistema TIALD y bombas guiadas por l ser 
+(v‚ase el  ejercicio del cap¡tulo 10 del manual). 
+El vuelo comienza dirigi‚ndose al objetivo X a una 
+velocidad de 250 nudos a 23000 pies. Utilice la 
+visi¢n TIALD en la pantalla TAB del navegador para 
+Localizar los objetivos y apuntarles.
+:Italian
+Aereo@ 1
+Campo d'aviazione@ 1
+Bersaglio X@ Shelter corazzati
+Ora del decollo@ 11:00
+Tempo di volo@ Variabile
+Visibilit…@ Buona
+Questo Š un attacco ad alta quota con l'utilizzo del
+TIALD e delle bombe guidate dal laser (vedi gli esercizi
+nel Capitolo 10). Partirete in volo puntando verso il
+bersaglio X a una velocit… di 250 nodi a un'altezza di
+23000 piedi. Usate il TIALD sul display TAB del
+navigatore per trovare i bersagli e designarli.
+:Data
+simu8.dta
+:Time
+11:00:00
+:Wind
+0
+:Winddir
+0
+:Visibility
+0
+:Airborne
+:AirborneZft
+23000
+:AirborneHdg
+508
+:AirborneSpeed
+250
+:AirborneX
+26
+:AirborneY
+8
+:AutoTrack
+:WaypointNum
+4
+:AirSuper
+
+

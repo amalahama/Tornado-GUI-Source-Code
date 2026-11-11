@@ -1,0 +1,1360 @@
+{
+  "serial_comm_000c": {
+    "new_name": "serial_alloc_buffer_paragraphs",
+    "brief": "Allocate conventional memory paragraphs via DOS INT 21h AH=48h for serial communication buffers (near at 2e73:000c)",
+    "details": "Converts requested byte count to 16-byte paragraphs, calls DOS memory allocation service INT 21h AH=48h, and tracks paragraph counts in DGROUP.",
+    "params": [
+      "mem_flag: Memory allocation control flag",
+      "req_bytes: Requested buffer size in bytes"
+    ],
+    "returns": "Segment address of allocated conventional memory block shifted left 16, or -1 on failure"
+  },
+  "modem_0002": {
+    "new_name": "modem_format_number_to_ascii",
+    "brief": "Convert integer to ASCII string representation with custom radix base (near at 2e79:0002)",
+    "details": "Standard runtime itoa/utoa implementation supporting arbitrary number bases (e.g. 10 for decimal phone numbers, 16 for hex baud rate divisors). Handles negative numbers and returns pointer to destination string.",
+    "params": [
+      "num_flags: Formatting flags and attributes",
+      "num_value: Integer value to convert",
+      "p_out_str: Output character destination buffer",
+      "radix_base: Number base (10 for decimal, 16 for hexadecimal)"
+    ],
+    "returns": "Pointer to destination formatted string"
+  },
+  "modem_dialer_5f90": {
+    "new_name": "modem_dialer_master_connect_far",
+    "brief": "Master Hayes modem dialer and communication link establishment engine (far at 6000:5f90)",
+    "details": "Initializes 8250/16550 UART hardware, unmasks PIC IRQ4/IRQ3, generates Hayes AT command strings (ATZ, ATDT/ATDP), executes connection loop, and monitors carrier detect.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_5f91": {
+    "new_name": "modem_dialer_master_connect",
+    "brief": "Master Hayes modem dialer and communication link establishment engine (near at 6000:5f91)",
+    "details": "Initializes 8250/16550 UART hardware, unmasks PIC IRQ4/IRQ3, generates Hayes AT command strings (ATZ, ATDT/ATDP), executes connection loop, and monitors carrier detect.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_6404": {
+    "new_name": "modem_dialer_abort_sequence_far",
+    "brief": "Abort modem dialing sequence and restore UART state (far at 6000:6404)",
+    "details": "Sends escape guard time sequence, transmits +++ to enter command mode, and issues ATH0 to force on-hook disconnect.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_6405": {
+    "new_name": "modem_dialer_abort_sequence",
+    "brief": "Abort modem dialing sequence and restore UART state (near at 6000:6405)",
+    "details": "Sends escape guard time sequence, transmits +++ to enter command mode, and issues ATH0 to force on-hook disconnect.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_66b4": {
+    "new_name": "modem_phonebook_load_entry_far",
+    "brief": "Load phonebook directory entry and format telephone number string (far at 6000:66b4)",
+    "details": "Retrieves telephone number string, peer name, and connection settings from phonebook storage buffer.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_66b5": {
+    "new_name": "modem_phonebook_load_entry",
+    "brief": "Load phonebook directory entry and format telephone number string (near at 6000:66b5)",
+    "details": "Retrieves telephone number string, peer name, and connection settings from phonebook storage buffer.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_67f9": {
+    "new_name": "modem_hardware_reset_lines_far",
+    "brief": "Reset modem RS-232 hardware control lines and flush UART FIFOs (far at 6000:67f9)",
+    "details": "Toggles Data Terminal Ready (DTR) and Request to Send (RTS) lines via Modem Control Register (MCR) and flushes 16550 FIFOs.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_67fa": {
+    "new_name": "modem_hardware_reset_lines",
+    "brief": "Reset modem RS-232 hardware control lines and flush UART FIFOs (near at 6000:67fa)",
+    "details": "Toggles Data Terminal Ready (DTR) and Request to Send (RTS) lines via Modem Control Register (MCR) and flushes 16550 FIFOs.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_690f": {
+    "new_name": "modem_check_carrier_status_far",
+    "brief": "Query active modem Data Carrier Detect (DCD) status flag (far at 6000:690f)",
+    "details": "Reads UART Modem Status Register (MSR) bit 7 to determine whether remote carrier tone is established.",
+    "params": [],
+    "returns": "Carrier detect status (non-zero if carrier detected, 0 if no carrier)"
+  },
+  "modem_dialer_6910": {
+    "new_name": "modem_check_carrier_status",
+    "brief": "Query active modem Data Carrier Detect (DCD) status flag (near at 6000:6910)",
+    "details": "Reads UART Modem Status Register (MSR) bit 7 to determine whether remote carrier tone is established.",
+    "params": [],
+    "returns": "Carrier detect status (non-zero if carrier detected, 0 if no carrier)"
+  },
+  "modem_dialer_6919": {
+    "new_name": "modem_update_dial_status_display_far",
+    "brief": "Update dialing progress status display overlay on screen (far at 6000:6919)",
+    "details": "Renders text status messages (\"Dialing...\", \"Waiting for Answer...\", \"Negotiating Baud Rate...\") in active dialog frame.",
+    "params": [],
+    "returns": "Dialog status return code"
+  },
+  "modem_dialer_691a": {
+    "new_name": "modem_update_dial_status_display",
+    "brief": "Update dialing progress status display overlay on screen (near at 6000:691a)",
+    "details": "Renders text status messages (\"Dialing...\", \"Waiting for Answer...\", \"Negotiating Baud Rate...\") in active dialog frame.",
+    "params": [],
+    "returns": "Dialog status return code"
+  },
+  "modem_dialer_6b6b": {
+    "new_name": "modem_phonebook_redraw_item_far",
+    "brief": "Redraw selected phonebook list item highlight border (far at 6000:6b6b)",
+    "details": "Invalidates and redraws selection rectangle around active telephone directory entry.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_6b6c": {
+    "new_name": "modem_phonebook_redraw_item",
+    "brief": "Redraw selected phonebook list item highlight border (near at 6000:6b6c)",
+    "details": "Invalidates and redraws selection rectangle around active telephone directory entry.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_6bda": {
+    "new_name": "modem_poll_response_code_far",
+    "brief": "Poll serial port receive buffer for Hayes modem response result codes (far at 6000:6bda)",
+    "details": "Parses incoming ASCII response lines for result codes (CONNECT, OK, BUSY, NO DIALTONE, NO CARRIER).",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_6bdb": {
+    "new_name": "modem_poll_response_code",
+    "brief": "Poll serial port receive buffer for Hayes modem response result codes (near at 6000:6bdb)",
+    "details": "Parses incoming ASCII response lines for result codes (CONNECT, OK, BUSY, NO DIALTONE, NO CARRIER).",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_dialer_768a": {
+    "new_name": "modem_phonebook_dialog_handler_far",
+    "brief": "Master modal event loop handler for Telephone Directory & Phonebook dialog (far at 6000:768a)",
+    "details": "Processes user mouse clicks, scroll bar movements, number entry, and dial command buttons.",
+    "params": [],
+    "returns": "Modal dialog result code"
+  },
+  "modem_dialer_768b": {
+    "new_name": "modem_phonebook_dialog_handler",
+    "brief": "Master modal event loop handler for Telephone Directory & Phonebook dialog (near at 6000:768b)",
+    "details": "Processes user mouse clicks, scroll bar movements, number entry, and dial command buttons.",
+    "params": [],
+    "returns": "Modal dialog result code"
+  },
+  "modem_dialer_7dde": {
+    "new_name": "modem_phonebook_dialog_close_far",
+    "brief": "Close phonebook dialog, save modified entries, and restore underlying screen (far at 6000:7dde)",
+    "details": "Writes updated phonebook entries to configuration file and restores saved planar video buffer.",
+    "params": [],
+    "returns": "Exit status code"
+  },
+  "modem_dialer_7ddf": {
+    "new_name": "modem_phonebook_dialog_close",
+    "brief": "Close phonebook dialog, save modified entries, and restore underlying screen (near at 6000:7ddf)",
+    "details": "Writes updated phonebook entries to configuration file and restores saved planar video buffer.",
+    "params": [],
+    "returns": "Exit status code"
+  },
+  "comms_handshake_7740": {
+    "new_name": "comms_verify_handshake_sync_far",
+    "brief": "Verify multiplayer link synchronization tokens and measure round-trip latency (far at 7000:7740)",
+    "details": "Transmits synchronization frame across serial line, validates echo response, and calculates packet round-trip time.",
+    "params": [],
+    "returns": "Handshake validation code (non-zero if synchronized, 0 on timeout)"
+  },
+  "comms_handshake_7741": {
+    "new_name": "comms_verify_handshake_sync",
+    "brief": "Verify multiplayer link synchronization tokens and measure round-trip latency (near at 7000:7741)",
+    "details": "Transmits synchronization frame across serial line, validates echo response, and calculates packet round-trip time.",
+    "params": [],
+    "returns": "Handshake validation code (non-zero if synchronized, 0 on timeout)"
+  },
+  "comms_handshake_7a3a": {
+    "new_name": "comms_negotiate_session_protocol_far",
+    "brief": "Negotiate multiplayer session protocol version and establish link parameters (far at 7000:7a3a)",
+    "details": "Exchanges protocol capability tokens between host and client, selecting maximum compatible packet frame size.",
+    "params": [],
+    "returns": "Session negotiation result code"
+  },
+  "comms_handshake_7a3b": {
+    "new_name": "comms_negotiate_session_protocol",
+    "brief": "Negotiate multiplayer session protocol version and establish link parameters (near at 7000:7a3b)",
+    "details": "Exchanges protocol capability tokens between host and client, selecting maximum compatible packet frame size.",
+    "params": [],
+    "returns": "Session negotiation result code"
+  },
+  "modem_carrier_de70": {
+    "new_name": "comms_init_settings_dialog_far",
+    "brief": "Initialize Communications Settings modal dialog controls and buffers (far at 7000:de70)",
+    "details": "Initializes dialog control state, loads active COM port parameters from DGROUP, and prepares UI widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_de71": {
+    "new_name": "comms_init_settings_dialog",
+    "brief": "Initialize Communications Settings modal dialog controls and buffers (near at 7000:de71)",
+    "details": "Initializes dialog control state, loads active COM port parameters from DGROUP, and prepares UI widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_fdaa": {
+    "new_name": "comms_draw_all_settings_controls_far",
+    "brief": "Draw all communications settings dialog controls, radio groups, and text fields (far at 7000:fdaa)",
+    "details": "Renders all radio button groups (Baud, Port, Parity, Data/Stop bits, Flow control) and text edit fields.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_fdab": {
+    "new_name": "comms_draw_all_settings_controls",
+    "brief": "Draw all communications settings dialog controls, radio groups, and text fields (near at 7000:fdab)",
+    "details": "Renders all radio button groups (Baud, Port, Parity, Data/Stop bits, Flow control) and text edit fields.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_fe0b": {
+    "new_name": "comms_dispatch_settings_dialog_click_far",
+    "brief": "Dispatch mouse click event to communications settings dialog controls (far at 7000:fe0b)",
+    "details": "Hit-tests mouse coordinates against dialog control bounding boxes and invokes matching click handlers.",
+    "params": [
+      "event_flags: Mouse event button flags",
+      "p_event_record: Pointer to mouse event coordinate packet"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_fe0c": {
+    "new_name": "comms_dispatch_settings_dialog_click",
+    "brief": "Dispatch mouse click event to communications settings dialog controls (near at 7000:fe0c)",
+    "details": "Hit-tests mouse coordinates against dialog control bounding boxes and invokes matching click handlers.",
+    "params": [
+      "event_flags: Mouse event button flags",
+      "p_event_record: Pointer to mouse event coordinate packet"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_feb9": {
+    "new_name": "comms_detect_uart_hardware_far",
+    "brief": "Detect installed UART chips (8250 vs 16550A) and probe available COM ports (far at 7000:feb9)",
+    "details": "Probes COM1..COM4 base I/O ports (0x3F8, 0x2F8, 0x3E8, 0x2E8), tests FIFO Control Register (FCR) scratch registers, and stores hardware capabilities.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_feba": {
+    "new_name": "comms_detect_uart_hardware",
+    "brief": "Detect installed UART chips (8250 vs 16550A) and probe available COM ports (near at 7000:feba)",
+    "details": "Probes COM1..COM4 base I/O ports (0x3F8, 0x2F8, 0x3E8, 0x2E8), tests FIFO Control Register (FCR) scratch registers, and stores hardware capabilities.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0089": {
+    "new_name": "comms_on_baud_rate_radio_click_far",
+    "brief": "Handle click on Baud Rate radio buttons (1200..57600 baud, 7 options) (far at 8000:0089)",
+    "details": "Updates active baud rate selection index (0..6) and triggers display update.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_008a": {
+    "new_name": "comms_on_baud_rate_radio_click",
+    "brief": "Handle click on Baud Rate radio buttons (1200..57600 baud, 7 options) (near at 8000:008a)",
+    "details": "Updates active baud rate selection index (0..6) and triggers display update.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_00f4": {
+    "new_name": "comms_redraw_baud_rate_radios_far",
+    "brief": "Redraw Baud Rate radio buttons group (7 options) (far at 8000:00f4)",
+    "details": "Redraws radio button circle icons and selection dots for all 7 baud rate choices.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_00f5": {
+    "new_name": "comms_redraw_baud_rate_radios",
+    "brief": "Redraw Baud Rate radio buttons group (7 options) (near at 8000:00f5)",
+    "details": "Redraws radio button circle icons and selection dots for all 7 baud rate choices.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0147": {
+    "new_name": "comms_on_dial_mode_radio_click_far",
+    "brief": "Handle click on Dialing Mode radio buttons (Tone vs Pulse) (far at 8000:0147)",
+    "details": "Selects Tone (ATDT) or Pulse (ATDP) dialing mode and updates UI.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0148": {
+    "new_name": "comms_on_dial_mode_radio_click",
+    "brief": "Handle click on Dialing Mode radio buttons (Tone vs Pulse) (near at 8000:0148)",
+    "details": "Selects Tone (ATDT) or Pulse (ATDP) dialing mode and updates UI.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_01bd": {
+    "new_name": "comms_redraw_dial_mode_radios_far",
+    "brief": "Redraw Dialing Mode radio buttons (Tone / Pulse) (far at 8000:01bd)",
+    "details": "Redraws Tone and Pulse radio button widgets with active selection dot.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_01be": {
+    "new_name": "comms_redraw_dial_mode_radios",
+    "brief": "Redraw Dialing Mode radio buttons (Tone / Pulse) (near at 8000:01be)",
+    "details": "Redraws Tone and Pulse radio button widgets with active selection dot.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_022d": {
+    "new_name": "comms_on_connection_type_radio_click_far",
+    "brief": "Handle click on Connection Type radio buttons (Modem vs Direct Cable) (far at 8000:022d)",
+    "details": "Switches between Hayes modem dialing and direct null-modem serial cable connection.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_022e": {
+    "new_name": "comms_on_connection_type_radio_click",
+    "brief": "Handle click on Connection Type radio buttons (Modem vs Direct Cable) (near at 8000:022e)",
+    "details": "Switches between Hayes modem dialing and direct null-modem serial cable connection.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_02a3": {
+    "new_name": "comms_redraw_connection_type_radios_far",
+    "brief": "Redraw Connection Type radio buttons (Modem / Direct Cable) (far at 8000:02a3)",
+    "details": "Redraws connection type radio buttons with active selection highlight.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_02a4": {
+    "new_name": "comms_redraw_connection_type_radios",
+    "brief": "Redraw Connection Type radio buttons (Modem / Direct Cable) (near at 8000:02a4)",
+    "details": "Redraws connection type radio buttons with active selection highlight.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0313": {
+    "new_name": "comms_on_carrier_detect_radio_click_far",
+    "brief": "Handle click on Carrier Detect method radio buttons (Hardware CD vs Software) (far at 8000:0313)",
+    "details": "Selects RS-232 hardware pin 8 carrier detection or software timing carrier detect.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0314": {
+    "new_name": "comms_on_carrier_detect_radio_click",
+    "brief": "Handle click on Carrier Detect method radio buttons (Hardware CD vs Software) (near at 8000:0314)",
+    "details": "Selects RS-232 hardware pin 8 carrier detection or software timing carrier detect.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0389": {
+    "new_name": "comms_redraw_carrier_detect_radios_far",
+    "brief": "Redraw Carrier Detect method radio buttons (far at 8000:0389)",
+    "details": "Redraws carrier detect radio group widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_038a": {
+    "new_name": "comms_redraw_carrier_detect_radios",
+    "brief": "Redraw Carrier Detect method radio buttons (near at 8000:038a)",
+    "details": "Redraws carrier detect radio group widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_03f9": {
+    "new_name": "comms_on_flow_control_radio_click_far",
+    "brief": "Handle click on Flow Control radio buttons (Hardware RTS/CTS vs None) (far at 8000:03f9)",
+    "details": "Enables or disables hardware RTS/CTS flow control handshaking.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_03fa": {
+    "new_name": "comms_on_flow_control_radio_click",
+    "brief": "Handle click on Flow Control radio buttons (Hardware RTS/CTS vs None) (near at 8000:03fa)",
+    "details": "Enables or disables hardware RTS/CTS flow control handshaking.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_046f": {
+    "new_name": "comms_redraw_flow_control_radios_far",
+    "brief": "Redraw Flow Control radio buttons (far at 8000:046f)",
+    "details": "Redraws flow control radio group widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0470": {
+    "new_name": "comms_redraw_flow_control_radios",
+    "brief": "Redraw Flow Control radio buttons (near at 8000:0470)",
+    "details": "Redraws flow control radio group widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_04df": {
+    "new_name": "comms_on_data_bits_radio_click_far",
+    "brief": "Handle click on Data Bits radio buttons (8 bits vs 7 bits) (far at 8000:04df)",
+    "details": "Selects 8 data bits or 7 data bits framing format in UART Line Control Register.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_04e0": {
+    "new_name": "comms_on_data_bits_radio_click",
+    "brief": "Handle click on Data Bits radio buttons (8 bits vs 7 bits) (near at 8000:04e0)",
+    "details": "Selects 8 data bits or 7 data bits framing format in UART Line Control Register.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0555": {
+    "new_name": "comms_redraw_data_bits_radios_far",
+    "brief": "Redraw Data Bits radio buttons (8 / 7 bits) (far at 8000:0555)",
+    "details": "Redraws data bits radio button widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0556": {
+    "new_name": "comms_redraw_data_bits_radios",
+    "brief": "Redraw Data Bits radio buttons (8 / 7 bits) (near at 8000:0556)",
+    "details": "Redraws data bits radio button widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_05c5": {
+    "new_name": "comms_on_com_port_radio_click_far",
+    "brief": "Handle click on COM Port selector radio buttons (COM1, COM2, COM3, COM4) (far at 8000:05c5)",
+    "details": "Selects active serial communications port and configures base I/O port address and IRQ.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_05c6": {
+    "new_name": "comms_on_com_port_radio_click",
+    "brief": "Handle click on COM Port selector radio buttons (COM1, COM2, COM3, COM4) (near at 8000:05c6)",
+    "details": "Selects active serial communications port and configures base I/O port address and IRQ.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_069e": {
+    "new_name": "comms_redraw_com_port_radios_far",
+    "brief": "Redraw COM Port selector radio buttons (COM1..COM4) (far at 8000:069e)",
+    "details": "Redraws COM1 through COM4 port radio button widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_069f": {
+    "new_name": "comms_redraw_com_port_radios",
+    "brief": "Redraw COM Port selector radio buttons (COM1..COM4) (near at 8000:069f)",
+    "details": "Redraws COM1 through COM4 port radio button widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_08b2": {
+    "new_name": "comms_on_irq_line_radio_click_far",
+    "brief": "Handle click on IRQ Line selection radio buttons (IRQ4, IRQ3, IRQ5, IRQ7) (far at 8000:08b2)",
+    "details": "Assigns hardware interrupt request line to active COM port and configures PIC mask.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_08b3": {
+    "new_name": "comms_on_irq_line_radio_click",
+    "brief": "Handle click on IRQ Line selection radio buttons (IRQ4, IRQ3, IRQ5, IRQ7) (near at 8000:08b3)",
+    "details": "Assigns hardware interrupt request line to active COM port and configures PIC mask.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0ad4": {
+    "new_name": "comms_redraw_irq_line_radios_far",
+    "brief": "Redraw IRQ Line selection radio buttons (far at 8000:0ad4)",
+    "details": "Redraws interrupt request line radio buttons.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0ad5": {
+    "new_name": "comms_redraw_irq_line_radios",
+    "brief": "Redraw IRQ Line selection radio buttons (near at 8000:0ad5)",
+    "details": "Redraws interrupt request line radio buttons.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0b8d": {
+    "new_name": "comms_on_parity_radio_click_far",
+    "brief": "Handle click on Parity selection radio buttons (None, Odd, Even) (far at 8000:0b8d)",
+    "details": "Configures UART Line Control Register parity generation and checking.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0b8e": {
+    "new_name": "comms_on_parity_radio_click",
+    "brief": "Handle click on Parity selection radio buttons (None, Odd, Even) (near at 8000:0b8e)",
+    "details": "Configures UART Line Control Register parity generation and checking.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates and control record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0c32": {
+    "new_name": "comms_redraw_parity_radios_far",
+    "brief": "Redraw Parity selection radio buttons (None / Odd / Even) (far at 8000:0c32)",
+    "details": "Redraws parity radio button group widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0c33": {
+    "new_name": "comms_redraw_parity_radios",
+    "brief": "Redraw Parity selection radio buttons (None / Odd / Even) (near at 8000:0c33)",
+    "details": "Redraws parity radio button group widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0ceb": {
+    "new_name": "comms_on_phone_number_edit_input_far",
+    "brief": "Handle text input and cursor navigation in Phone Number edit field (far at 8000:0ceb)",
+    "details": "Processes keystrokes, digit validation, backspace, and cursor positioning in telephone number field.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse or keyboard event record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0cec": {
+    "new_name": "comms_on_phone_number_edit_input",
+    "brief": "Handle text input and cursor navigation in Phone Number edit field (near at 8000:0cec)",
+    "details": "Processes keystrokes, digit validation, backspace, and cursor positioning in telephone number field.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse or keyboard event record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0dfc": {
+    "new_name": "comms_redraw_phone_number_edit_far",
+    "brief": "Redraw Phone Number edit box and text cursor (far at 8000:0dfc)",
+    "details": "Renders active phone number text string and flashing text insertion cursor.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0dfd": {
+    "new_name": "comms_redraw_phone_number_edit",
+    "brief": "Redraw Phone Number edit box and text cursor (near at 8000:0dfd)",
+    "details": "Renders active phone number text string and flashing text insertion cursor.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_0ec4": {
+    "new_name": "comms_on_modem_init_edit_input_far",
+    "brief": "Handle text input and editing in Modem Initialization String field (far at 8000:0ec4)",
+    "details": "Processes ASCII characters for custom Hayes modem initialization string (e.g. AT&F&C1&D2).",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Event record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_0ec5": {
+    "new_name": "comms_on_modem_init_edit_input",
+    "brief": "Handle text input and editing in Modem Initialization String field (near at 8000:0ec5)",
+    "details": "Processes ASCII characters for custom Hayes modem initialization string (e.g. AT&F&C1&D2).",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Event record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_10ce": {
+    "new_name": "comms_redraw_modem_init_edit_far",
+    "brief": "Redraw Modem Initialization String edit box (far at 8000:10ce)",
+    "details": "Renders initialization string text and active cursor in dialog field.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_10cf": {
+    "new_name": "comms_redraw_modem_init_edit",
+    "brief": "Redraw Modem Initialization String edit box (near at 8000:10cf)",
+    "details": "Renders initialization string text and active cursor in dialog field.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_1288": {
+    "new_name": "comms_on_connect_button_click_far",
+    "brief": "Handle click on OK / Connect push button in settings dialog (far at 8000:1288)",
+    "details": "Initiates modem dialing or direct link handshake and sets dialog exit status.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_1289": {
+    "new_name": "comms_on_connect_button_click",
+    "brief": "Handle click on OK / Connect push button in settings dialog (near at 8000:1289)",
+    "details": "Initiates modem dialing or direct link handshake and sets dialog exit status.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_12c7": {
+    "new_name": "comms_redraw_connect_button_far",
+    "brief": "Redraw OK / Connect button with bevel frame (far at 8000:12c7)",
+    "details": "Redraws Connect button in normal or depressed state.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_12c8": {
+    "new_name": "comms_redraw_connect_button",
+    "brief": "Redraw OK / Connect button with bevel frame (near at 8000:12c8)",
+    "details": "Redraws Connect button in normal or depressed state.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_131e": {
+    "new_name": "comms_on_cancel_button_click_far",
+    "brief": "Handle click on Cancel button in settings dialog (far at 8000:131e)",
+    "details": "Aborts configuration changes and dismisses modal dialog.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_131f": {
+    "new_name": "comms_on_cancel_button_click",
+    "brief": "Handle click on Cancel button in settings dialog (near at 8000:131f)",
+    "details": "Aborts configuration changes and dismisses modal dialog.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_135b": {
+    "new_name": "comms_redraw_cancel_button_far",
+    "brief": "Redraw Cancel button with bevel frame (far at 8000:135b)",
+    "details": "Redraws Cancel button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_135c": {
+    "new_name": "comms_redraw_cancel_button",
+    "brief": "Redraw Cancel button with bevel frame (near at 8000:135c)",
+    "details": "Redraws Cancel button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_13cf": {
+    "new_name": "comms_on_help_button_click_far",
+    "brief": "Handle click on Help button in settings dialog (far at 8000:13cf)",
+    "details": "Opens multiplayer serial and modem troubleshooting help screen.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_13d0": {
+    "new_name": "comms_on_help_button_click",
+    "brief": "Handle click on Help button in settings dialog (near at 8000:13d0)",
+    "details": "Opens multiplayer serial and modem troubleshooting help screen.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_140e": {
+    "new_name": "comms_redraw_help_button_far",
+    "brief": "Redraw Help button with bevel frame (far at 8000:140e)",
+    "details": "Redraws Help button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_140f": {
+    "new_name": "comms_redraw_help_button",
+    "brief": "Redraw Help button with bevel frame (near at 8000:140f)",
+    "details": "Redraws Help button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_1482": {
+    "new_name": "comms_on_dial_button_click_far",
+    "brief": "Handle click on Dial / Redial button in settings dialog (far at 8000:1482)",
+    "details": "Transmits ATDT command with active phone number to commence dialing.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_1483": {
+    "new_name": "comms_on_dial_button_click",
+    "brief": "Handle click on Dial / Redial button in settings dialog (near at 8000:1483)",
+    "details": "Transmits ATDT command with active phone number to commence dialing.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_14ed": {
+    "new_name": "comms_redraw_dial_button_far",
+    "brief": "Redraw Dial / Redial button widget (far at 8000:14ed)",
+    "details": "Redraws Dial button in active or pressed state.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_14ee": {
+    "new_name": "comms_redraw_dial_button",
+    "brief": "Redraw Dial / Redial button widget (near at 8000:14ee)",
+    "details": "Redraws Dial button in active or pressed state.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_1557": {
+    "new_name": "comms_on_hangup_button_click_far",
+    "brief": "Handle click on Hang Up / Disconnect button in settings dialog (far at 8000:1557)",
+    "details": "Forces on-hook disconnect (ATH0) and terminates active carrier link.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_1558": {
+    "new_name": "comms_on_hangup_button_click",
+    "brief": "Handle click on Hang Up / Disconnect button in settings dialog (near at 8000:1558)",
+    "details": "Forces on-hook disconnect (ATH0) and terminates active carrier link.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_15c2": {
+    "new_name": "comms_redraw_hangup_button_far",
+    "brief": "Redraw Hang Up / Disconnect button widget (far at 8000:15c2)",
+    "details": "Redraws Hang Up button.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_15c3": {
+    "new_name": "comms_redraw_hangup_button",
+    "brief": "Redraw Hang Up / Disconnect button widget (near at 8000:15c3)",
+    "details": "Redraws Hang Up button.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_1652": {
+    "new_name": "comms_on_speaker_volume_button_click_far",
+    "brief": "Handle click on Modem Speaker Volume toggle button (far at 8000:1652)",
+    "details": "Cycles modem internal monitor speaker volume level (Off, Low, Medium, High).",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_1653": {
+    "new_name": "comms_on_speaker_volume_button_click",
+    "brief": "Handle click on Modem Speaker Volume toggle button (near at 8000:1653)",
+    "details": "Cycles modem internal monitor speaker volume level (Off, Low, Medium, High).",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_167a": {
+    "new_name": "comms_redraw_speaker_volume_button_far",
+    "brief": "Redraw Modem Speaker Volume toggle button (far at 8000:167a)",
+    "details": "Redraws speaker icon and volume level indicator.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_167b": {
+    "new_name": "comms_redraw_speaker_volume_button",
+    "brief": "Redraw Modem Speaker Volume toggle button (near at 8000:167b)",
+    "details": "Redraws speaker icon and volume level indicator.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_16e6": {
+    "new_name": "comms_on_test_port_button_click_far",
+    "brief": "Handle click on Test COM Port diagnostic button (far at 8000:16e6)",
+    "details": "Performs internal UART loopback diagnostic test and reports port status.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_16e7": {
+    "new_name": "comms_on_test_port_button_click",
+    "brief": "Handle click on Test COM Port diagnostic button (near at 8000:16e7)",
+    "details": "Performs internal UART loopback diagnostic test and reports port status.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_16fe": {
+    "new_name": "comms_redraw_test_port_button_far",
+    "brief": "Redraw Test COM Port button and diagnostic status readout (far at 8000:16fe)",
+    "details": "Redraws Test Port button and loopback pass/fail indicator text.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_16ff": {
+    "new_name": "comms_redraw_test_port_button",
+    "brief": "Redraw Test COM Port button and diagnostic status readout (near at 8000:16ff)",
+    "details": "Redraws Test Port button and loopback pass/fail indicator text.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_19fd": {
+    "new_name": "comms_on_auto_answer_toggle_click_far",
+    "brief": "Handle click on Auto-Answer mode checkbox control (far at 8000:19fd)",
+    "details": "Toggles inbound automatic answering mode (ATS0=1 vs ATS0=0).",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_19fe": {
+    "new_name": "comms_on_auto_answer_toggle_click",
+    "brief": "Handle click on Auto-Answer mode checkbox control (near at 8000:19fe)",
+    "details": "Toggles inbound automatic answering mode (ATS0=1 vs ATS0=0).",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2d9a": {
+    "new_name": "comms_redraw_auto_answer_toggle_far",
+    "brief": "Redraw Auto-Answer checkbox control (far at 8000:2d9a)",
+    "details": "Redraws check box widget with checkmark indicator.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2d9b": {
+    "new_name": "comms_redraw_auto_answer_toggle",
+    "brief": "Redraw Auto-Answer checkbox control (near at 8000:2d9b)",
+    "details": "Redraws check box widget with checkmark indicator.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2df1": {
+    "new_name": "comms_on_stop_bits_radio_click_far",
+    "brief": "Handle click on Stop Bits radio button (1 stop bit vs 2 stop bits) (far at 8000:2df1)",
+    "details": "Selects 1 or 2 stop bits framing in UART Line Control Register.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_2df2": {
+    "new_name": "comms_on_stop_bits_radio_click",
+    "brief": "Handle click on Stop Bits radio button (1 stop bit vs 2 stop bits) (near at 8000:2df2)",
+    "details": "Selects 1 or 2 stop bits framing in UART Line Control Register.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_2e1a": {
+    "new_name": "comms_redraw_stop_bits_radios_far",
+    "brief": "Redraw Stop Bits radio buttons (1 / 2) (far at 8000:2e1a)",
+    "details": "Redraws stop bits radio button widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2e1b": {
+    "new_name": "comms_redraw_stop_bits_radios",
+    "brief": "Redraw Stop Bits radio buttons (1 / 2) (near at 8000:2e1b)",
+    "details": "Redraws stop bits radio button widgets.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2e32": {
+    "new_name": "comms_redraw_active_control_highlight_far",
+    "brief": "Refresh active dialog control focus highlight rectangle (far at 8000:2e32)",
+    "details": "Draws focus frame around currently selected interactive control.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2e33": {
+    "new_name": "comms_redraw_active_control_highlight",
+    "brief": "Refresh active dialog control focus highlight rectangle (near at 8000:2e33)",
+    "details": "Draws focus frame around currently selected interactive control.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2e71": {
+    "new_name": "comms_on_save_config_button_click_far",
+    "brief": "Handle click on Save Configuration button (far at 8000:2e71)",
+    "details": "Saves active serial and modem settings to configuration file on disk.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_2e72": {
+    "new_name": "comms_on_save_config_button_click",
+    "brief": "Handle click on Save Configuration button (near at 8000:2e72)",
+    "details": "Saves active serial and modem settings to configuration file on disk.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_2f07": {
+    "new_name": "comms_redraw_save_config_button_far",
+    "brief": "Redraw Save Configuration button (far at 8000:2f07)",
+    "details": "Redraws Save Config button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2f08": {
+    "new_name": "comms_redraw_save_config_button",
+    "brief": "Redraw Save Configuration button (near at 8000:2f08)",
+    "details": "Redraws Save Config button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2f3e": {
+    "new_name": "comms_on_load_config_button_click_far",
+    "brief": "Handle click on Load Configuration button (far at 8000:2f3e)",
+    "details": "Reloads saved communications parameters from configuration file.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_2f3f": {
+    "new_name": "comms_on_load_config_button_click",
+    "brief": "Handle click on Load Configuration button (near at 8000:2f3f)",
+    "details": "Reloads saved communications parameters from configuration file.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_2f67": {
+    "new_name": "comms_redraw_load_config_button_far",
+    "brief": "Redraw Load Configuration button (far at 8000:2f67)",
+    "details": "Redraws Load Config button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2f68": {
+    "new_name": "comms_redraw_load_config_button",
+    "brief": "Redraw Load Configuration button (near at 8000:2f68)",
+    "details": "Redraws Load Config button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2fa6": {
+    "new_name": "comms_on_defaults_button_click_far",
+    "brief": "Handle click on Restore Defaults button (far at 8000:2fa6)",
+    "details": "Restores factory default communication parameters (9600 baud, 8-N-1, COM1, Tone).",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_2fa7": {
+    "new_name": "comms_on_defaults_button_click",
+    "brief": "Handle click on Restore Defaults button (near at 8000:2fa7)",
+    "details": "Restores factory default communication parameters (9600 baud, 8-N-1, COM1, Tone).",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event coordinates"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_2fbe": {
+    "new_name": "comms_redraw_defaults_button_far",
+    "brief": "Redraw Restore Defaults button (far at 8000:2fbe)",
+    "details": "Redraws Defaults button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_2fbf": {
+    "new_name": "comms_redraw_defaults_button",
+    "brief": "Redraw Restore Defaults button (near at 8000:2fbf)",
+    "details": "Redraws Defaults button widget.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_3108": {
+    "new_name": "comms_settings_dialog_master_dispatcher_far",
+    "brief": "Master modal event loop dispatcher for Communications & Modem Settings dialog (far at 8000:3108)",
+    "details": "Coordinates modal event polling, mouse click dispatching, keyboard navigation, and dialog termination.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_3109": {
+    "new_name": "comms_settings_dialog_master_dispatcher",
+    "brief": "Master modal event loop dispatcher for Communications & Modem Settings dialog (near at 8000:3109)",
+    "details": "Coordinates modal event polling, mouse click dispatching, keyboard navigation, and dialog termination.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_3587": {
+    "new_name": "comms_redraw_settings_dialog_background_far",
+    "brief": "Redraw communications settings dialog background window and header bar (far at 8000:3587)",
+    "details": "Paints shaded dialog window background, drop shadow, and header bar text.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_3588": {
+    "new_name": "comms_redraw_settings_dialog_background",
+    "brief": "Redraw communications settings dialog background window and header bar (near at 8000:3588)",
+    "details": "Paints shaded dialog window background, drop shadow, and header bar text.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_35da": {
+    "new_name": "comms_render_dialog_text_labels_far",
+    "brief": "Render static descriptive text labels, section headers, and field titles (far at 8000:35da)",
+    "details": "Renders text strings for all parameter groups (Baud, Port, Framing, Mode) in dialog.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_35db": {
+    "new_name": "comms_render_dialog_text_labels",
+    "brief": "Render static descriptive text labels, section headers, and field titles (near at 8000:35db)",
+    "details": "Renders text strings for all parameter groups (Baud, Port, Framing, Mode) in dialog.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_3a74": {
+    "new_name": "comms_draw_dialog_group_boxes_far",
+    "brief": "Draw 3D beveled group boxes and visual dividers for dialog sections (far at 8000:3a74)",
+    "details": "Renders 3D sunken group boxes enclosing related configuration controls.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_3a75": {
+    "new_name": "comms_draw_dialog_group_boxes",
+    "brief": "Draw 3D beveled group boxes and visual dividers for dialog sections (near at 8000:3a75)",
+    "details": "Renders 3D sunken group boxes enclosing related configuration controls.",
+    "params": [],
+    "returns": "void"
+  },
+  "modem_carrier_3f0e": {
+    "new_name": "comms_cleanup_settings_dialog_far",
+    "brief": "Release dialog buffers and restore mouse event hooks on exit (far at 8000:3f0e)",
+    "details": "Frees temporary control buffers and restores original mouse callback handlers.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_3f0f": {
+    "new_name": "comms_cleanup_settings_dialog",
+    "brief": "Release dialog buffers and restore mouse event hooks on exit (near at 8000:3f0f)",
+    "details": "Frees temporary control buffers and restores original mouse callback handlers.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_3f4b": {
+    "new_name": "comms_commit_settings_and_close_far",
+    "brief": "Commit active communications settings, update DGROUP parameters, and close dialog (far at 8000:3f4b)",
+    "details": "Writes selected baud divisor, UART framing, and COM base port to DGROUP globals and exits dialog.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event record"
+    ],
+    "returns": "void"
+  },
+  "modem_carrier_3f4c": {
+    "new_name": "comms_commit_settings_and_close",
+    "brief": "Commit active communications settings, update DGROUP parameters, and close dialog (near at 8000:3f4c)",
+    "details": "Writes selected baud divisor, UART framing, and COM base port to DGROUP globals and exits dialog.",
+    "params": [
+      "event_flags: Event flags",
+      "p_event_record: Mouse event record"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_e610": {
+    "new_name": "multiplayer_sync_flightplan_packages_far",
+    "brief": "Master flightplan package synchronization engine across 4 flights and 10 waypoints (far at b000:e610)",
+    "details": "Iterates through 4 flight packages (10 waypoints each, stride 124 bytes), synchronizing route legs, speed, and alt between host and peer.",
+    "params": [],
+    "returns": "void"
+  },
+  "baud_rate_e611": {
+    "new_name": "multiplayer_sync_flightplan_packages",
+    "brief": "Master flightplan package synchronization engine across 4 flights and 10 waypoints (near at b000:e611)",
+    "details": "Iterates through 4 flight packages (10 waypoints each, stride 124 bytes), synchronizing route legs, speed, and alt between host and peer.",
+    "params": [],
+    "returns": "void"
+  },
+  "baud_rate_ed7f": {
+    "new_name": "multiplayer_sync_waypoint_timing_far",
+    "brief": "Synchronize waypoint Time on Target (TOT) and fuel consumption constraints (far at b000:ed7f)",
+    "details": "Exchanges target arrival timing and fuel calculations between host flight leader and wingman.",
+    "params": [
+      "flight_idx: Active flight package index",
+      "waypoint_idx: Active waypoint index"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_ed80": {
+    "new_name": "multiplayer_sync_waypoint_timing",
+    "brief": "Synchronize waypoint Time on Target (TOT) and fuel consumption constraints (near at b000:ed80)",
+    "details": "Exchanges target arrival timing and fuel calculations between host flight leader and wingman.",
+    "params": [
+      "flight_idx: Active flight package index",
+      "waypoint_idx: Active waypoint index"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_f11e": {
+    "new_name": "multiplayer_sync_weapons_loadout_far",
+    "brief": "Validate and synchronize aircraft weapons loadout, pylon configuration, and munitions (far at b000:f11e)",
+    "details": "Exchanges weapons payload packets (LGB, JP233, Skyflash, Sidewinder) and verifies ammunition parity.",
+    "params": [
+      "flight_idx: Flight package index",
+      "waypoint_idx: Waypoint index",
+      "pylon_mask: Munitions pylon bitmask"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_f11f": {
+    "new_name": "multiplayer_sync_weapons_loadout",
+    "brief": "Validate and synchronize aircraft weapons loadout, pylon configuration, and munitions (near at b000:f11f)",
+    "details": "Exchanges weapons payload packets (LGB, JP233, Skyflash, Sidewinder) and verifies ammunition parity.",
+    "params": [
+      "flight_idx: Flight package index",
+      "waypoint_idx: Waypoint index",
+      "pylon_mask: Munitions pylon bitmask"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_f7e0": {
+    "new_name": "multiplayer_sync_target_assignments_far",
+    "brief": "Transmit target assignment and attack profile parameters for coordinated strikes (far at b000:f7e0)",
+    "details": "Synchronizes primary and secondary target coordinates and weapon delivery parameters.",
+    "params": [
+      "flight_idx: Flight package index",
+      "target_idx: Target index"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_f7e1": {
+    "new_name": "multiplayer_sync_target_assignments",
+    "brief": "Transmit target assignment and attack profile parameters for coordinated strikes (near at b000:f7e1)",
+    "details": "Synchronizes primary and secondary target coordinates and weapon delivery parameters.",
+    "params": [
+      "flight_idx: Flight package index",
+      "target_idx: Target index"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_fb88": {
+    "new_name": "multiplayer_calc_flightplan_metrics_far",
+    "brief": "Recalculate peer flightplan leg distances, magnetic headings, and fuel burn (far at b000:fb88)",
+    "details": "Computes cartographic distance and heading vectors between consecutive flightplan waypoints.",
+    "params": [
+      "flight_idx: Flight index",
+      "waypoint_idx: Waypoint index",
+      "coord_x: Destination X coordinate",
+      "coord_y: Destination Y coordinate"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_fb89": {
+    "new_name": "multiplayer_calc_flightplan_metrics",
+    "brief": "Recalculate peer flightplan leg distances, magnetic headings, and fuel burn (near at b000:fb89)",
+    "details": "Computes cartographic distance and heading vectors between consecutive flightplan waypoints.",
+    "params": [
+      "flight_idx: Flight index",
+      "waypoint_idx: Waypoint index",
+      "coord_x: Destination X coordinate",
+      "coord_y: Destination Y coordinate"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_fcf5": {
+    "new_name": "multiplayer_format_status_labels_far",
+    "brief": "Format multiplayer flightplan status labels and coordination readouts (far at b000:fcf5)",
+    "details": "Constructs status display strings showing peer aircraft position, route progress, and sync status.",
+    "params": [
+      "flight_idx: Flight index",
+      "waypoint_idx: Waypoint index",
+      "status_flags: Coordination status flags",
+      "buf_offset: Text buffer offset"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_fcf6": {
+    "new_name": "multiplayer_format_status_labels",
+    "brief": "Format multiplayer flightplan status labels and coordination readouts (near at b000:fcf6)",
+    "details": "Constructs status display strings showing peer aircraft position, route progress, and sync status.",
+    "params": [
+      "flight_idx: Flight index",
+      "waypoint_idx: Waypoint index",
+      "status_flags: Coordination status flags",
+      "buf_offset: Text buffer offset"
+    ],
+    "returns": "void"
+  },
+  "baud_rate_fe62": {
+    "new_name": "multiplayer_compute_packet_checksum_far",
+    "brief": "Compute transmission checksum / CRC validation word for flightplan synchronization packet (far at b000:fe62)",
+    "details": "Calculates 16-bit CRC checksum across multiplayer flightplan data block to ensure data integrity.",
+    "params": [],
+    "returns": "16-bit packet validation checksum word"
+  },
+  "baud_rate_fe63": {
+    "new_name": "multiplayer_compute_packet_checksum",
+    "brief": "Compute transmission checksum / CRC validation word for flightplan synchronization packet (near at b000:fe63)",
+    "details": "Calculates 16-bit CRC checksum across multiplayer flightplan data block to ensure data integrity.",
+    "params": [],
+    "returns": "16-bit packet validation checksum word"
+  },
+  "ring_detector_9e60": {
+    "new_name": "multiplayer_refresh_corridor_controls_far",
+    "brief": "Refresh multiplayer corridor altitude selection controls and terrain profile markers (far at c000:9e60)",
+    "details": "Updates interactive flight corridor altitude sliders and minimum safe altitude indicators.",
+    "params": [],
+    "returns": "void"
+  },
+  "ring_detector_9e61": {
+    "new_name": "multiplayer_refresh_corridor_controls",
+    "brief": "Refresh multiplayer corridor altitude selection controls and terrain profile markers (near at c000:9e61)",
+    "details": "Updates interactive flight corridor altitude sliders and minimum safe altitude indicators.",
+    "params": [],
+    "returns": "void"
+  },
+  "ring_detector_9fdd": {
+    "new_name": "multiplayer_render_corridor_profile_far",
+    "brief": "Format and render flight corridor status display and altitude profile boxes (far at c000:9fdd)",
+    "details": "Renders vertical flight profile box, terrain contour elevation, and assigned corridor ceiling.",
+    "params": [],
+    "returns": "void"
+  },
+  "ring_detector_9fde": {
+    "new_name": "multiplayer_render_corridor_profile",
+    "brief": "Format and render flight corridor status display and altitude profile boxes (near at c000:9fde)",
+    "details": "Renders vertical flight profile box, terrain contour elevation, and assigned corridor ceiling.",
+    "params": [],
+    "returns": "void"
+  },
+  "ring_detector_a462": {
+    "new_name": "multiplayer_corridor_collision_stub_far",
+    "brief": "Terrain corridor collision notification handler stub (far at c000:a462)",
+    "details": "No-op handler for corridor proximity notification events.",
+    "params": [],
+    "returns": "void"
+  },
+  "ring_detector_a463": {
+    "new_name": "multiplayer_corridor_collision_stub",
+    "brief": "Terrain corridor collision notification handler stub (near at c000:a463)",
+    "details": "No-op handler for corridor proximity notification events.",
+    "params": [],
+    "returns": "void"
+  },
+  "ring_detector_a47e": {
+    "new_name": "multiplayer_eval_target_proximity_far",
+    "brief": "Evaluate spatial target proximity within flight corridor (checks 16 targets across coordinate boxes) (far at c000:a47e)",
+    "details": "Performs 3D spatial boundary check against up to 16 active targets to detect corridor ingress/egress.",
+    "params": [
+      "check_flags: Boundary check control flags",
+      "target_x: Target center X coordinate",
+      "target_y: Target center Y coordinate",
+      "bbox_width: Bounding box half-width",
+      "bbox_height: Bounding box half-height"
+    ],
+    "returns": "Index of nearest matching target (0..15), or -1 if no target within proximity"
+  },
+  "ring_detector_a47f": {
+    "new_name": "multiplayer_eval_target_proximity",
+    "brief": "Evaluate spatial target proximity within flight corridor (checks 16 targets across coordinate boxes) (near at c000:a47f)",
+    "details": "Performs 3D spatial boundary check against up to 16 active targets to detect corridor ingress/egress.",
+    "params": [
+      "check_flags: Boundary check control flags",
+      "target_x: Target center X coordinate",
+      "target_y: Target center Y coordinate",
+      "bbox_width: Bounding box half-width",
+      "bbox_height: Bounding box half-height"
+    ],
+    "returns": "Index of nearest matching target (0..15), or -1 if no target within proximity"
+  },
+  "ring_detector_a7d1": {
+    "new_name": "multiplayer_quantize_radar_altitude_far",
+    "brief": "Quantize low-level terrain following radar altitude / speed profile (steps 200..1500 ft) (far at c000:a7d1)",
+    "details": "Quantizes continuous radar altitude input to standard tactical ingress steps (200, 300, 400, 500, 750, 1000, 1500 ft).",
+    "params": [],
+    "returns": "Quantized terrain following radar altitude in feet"
+  },
+  "ring_detector_a7d2": {
+    "new_name": "multiplayer_quantize_radar_altitude",
+    "brief": "Quantize low-level terrain following radar altitude / speed profile (steps 200..1500 ft) (near at c000:a7d2)",
+    "details": "Quantizes continuous radar altitude input to standard tactical ingress steps (200, 300, 400, 500, 750, 1000, 1500 ft).",
+    "params": [],
+    "returns": "Quantized terrain following radar altitude in feet"
+  }
+}

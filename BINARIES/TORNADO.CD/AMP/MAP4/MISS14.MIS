@@ -1,0 +1,96 @@
+:Title
+IDS - Strike depot
+:FrenchTitle
+IDS - Attaque de magasin
+:GermanTitle
+IDS - Angriff auf Depot
+:SpanishTitle
+IDS - Atacar dep¢sito 
+:ItalianTitle
+IDS - Attacco al Deposito
+:Description
+Aircraft@ 6
+Airfield@ 3
+Target X@ Munitions store   
+Weapons X@ 1000lb LGB
+Take-off time@ 22:00
+Flight time@ 19 min
+Visibility@ Clear
+Multi-aircraft LGB attack on an enemy stores depot.
+Allied forces have air supremacy, so you need only
+stay above ground defence range (and avoid collis-
+ions) in order to complete your mission in perfect 
+safety. Note the reduced cruising speed en route to 
+the target.
+:French
+Avions@ 6
+Champs d'aviation@ 3
+Cible X@ DÇpìt de munitions   
+Armes X@ 1000lb LGB
+Heure de dÇcollage@ 22:00
+DurÇe de vol@ 19 min
+VisibilitÇ@ Bonne
+Attaque LGB Ö plusieurs avions sur un magasin 
+de l'ennemi. Les forces alliÇes ont la suprÇmatie 
+aÇrienne. Il vous suffit donc de rester au dessus 
+de la portÇ des dÇfenses terrestres (et d'Çviter les 
+collisions) pour rÇaliser votre mission en parfaite 
+sÇcuritÇ. Notez la vitesse de vol rÇduite pour 
+atteindre la cible.
+:German
+Flugzeug@ 6
+Flugplatz@ 3
+Ziel X@ Munitionsdepot
+Waffen X@ 1000lb LGB
+Startzeit@ 22:00
+Flugdauer@ 19 Min.
+Sicht@ Klar
+LGB-Angriff mit mehreren Flugzeugen auf ein 
+feindliches Munitionsdepot. Die alliierten Truppen 
+beherrschen den Luftraum, deshalb mu· der Pilot nur 
+Åber der Bodenverteidigungslinie bleiben (und 
+Zusammenstî·e vermeiden), um den Auftrag in 
+Sicherheit auszufÅhren. Die Fluggeschwindigkeit auf 
+der Strecke zum Ziel ist reduziert.
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 3
+Objetivo X@ Dep¢sito de municiones 
+Armas X@ 1000lb LGB
+Hora de despegue@ 22:00
+Tiempo de vuelo@ 19 min
+Visibilidad@ Despejado
+Ataque aÇreo LGB realizado con varias aeronaves a
+un dep¢sito de almacenamiento del enemigo. Las
+fuerzas aliadas tienen superioridad aÇrea, por lo
+tanto s¢lo hay que estar por encima del rango de las
+defensas de tierra (y evitar colisiones), para poder
+realizar la misi¢n con Çxito. Disminuya la velocidad
+de crucero cuando se dirija al objetivo.
+:Italian
+Aerei@ 6
+Campi d'Aviazione@ 3
+Bersaglio X@ Deposito Munizioni
+Armi X@ 1000 libbre LGB
+Ora di Decollo@ 22:00
+Tempo di Volo@ 19 min
+VisibilitÖ@ Buona
+Attacco multiplo con LGB a un deposito nemico. Le
+forze alleate possiedono la supremazia aerea, quindi
+avete bisogno di restare al di sopra del raggio delle
+armi di difesa (ed evitare le collisioni) per poter
+completare la missione in tutta tranquillitÖ.
+Ricordate di diminuire la velocitÖ sulla via del bersaglio.
+:Data
+miss14.dta
+:Time
+22:00:00
+:Winddir
+140
+:Wind
+6
+:Visibility
+0
+:AirSuper
+
+

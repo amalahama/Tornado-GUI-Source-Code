@@ -1,0 +1,86 @@
+:Title
+IDS - POL storage complex
+:FrenchTitle
+IDS - Complexe de stockage POL 
+:GermanTitle
+IDS - POL Lagerkomplex
+:SpanishTitle
+IDS - Complejo de almacenamiento POL 
+:ItalianTitle
+IDS - Complesso di stoccaggio POL
+:Description
+Aircraft@ 4
+Airfield@ 1
+Target X@ POL storage tanks 
+Weapons X@ 1000lb RET 
+Take-off time@ 17:45
+Flight time@ 21 min
+Visibility@ Light fog
+Formation strike at POL storage complex in poor
+visibility. Secondary target - industrial site and
+adjacent bridges. You also carry ALARM.
+:French
+Avions@ 4
+Champs d'aviation@ 1
+Cible X@ RÇservoirs de stockage POL 
+Armes X@ 1000lb RET 
+Heure de dÇcollage@ 17:45
+DurÇe de vol@ 21 min
+VisibilitÇ@ LÇger brouillard
+La formation attaque le complexe de stockage POL 
+avec mauvaise visibilitÇ. Cible secondaire : site 
+industriel et ponts proches. Vous transportez aussi 
+des ALARM.
+:German
+Flugzeug@ 4
+Flugplatz@ 1
+Ziel X@ POL-Vorratstanks
+Waffen X@ 1000lb RET 
+Startzeit@ 17:45
+Flugdauer@ 21 Mon.
+Sicht@ Leichter Nebel
+Formationsangriff auf einen POL-Lagerkomplex bei 
+schlechter Sicht. Als sekundÑre Ziele wurden eine 
+Industrieanlage und angrenzende BrÅcken identifiziert. 
+Axn Bord befinden sich ALARM-Missiles.
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 1
+Objetivo X@ Tanques de almacenamiento POL 
+Armas X@ 1000lb RET 
+Hora de despegue@ 17:45
+Tiempo de vuelo@ 21 min
+Visibilidad@ Niebla ligera
+Ataque de formaci¢n al complejo de almacenamiento
+POL con poca visibilidad. Objetivo secundario -
+instalaci¢n industrial y puentes cercanos. TambiÇn
+se dispone de ALARMs.
+:Italian
+Aerei@ 4
+Campo d'Aviazione@ 1
+Besraglio X@ Depositi di POL
+Armi X@ 1000 libbre RET
+Ora di decollo@ 17:45
+Tempo di volo@ 21 min
+VisibilitÖ@ Nebbia Leggera
+La formazione attaccherÖ il complesso POL con poca
+visibilitÖ. Il bersaglio secondario - un complesso
+industriale e i ponti adiacenti. Portate anche degli
+ALARM.
+:Data
+miss14.dta
+:Time
+17:45:00
+:Wind
+12
+:Winddir
+220
+:Visibility
+2
+:Alarm
+4
+
+
+
+
+

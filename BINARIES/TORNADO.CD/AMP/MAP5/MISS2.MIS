@@ -1,0 +1,105 @@
+:Title
+IDS - EWR Strike 
+:FrenchTitle
+IDS - Attaque EWR 
+:GermanTitle
+IDS - Angriff auf FrÅhwarn-Radaranlage
+:SpanishTitle
+IDS - Ataque a instalaciones de radar
+:ItalianTitle
+IDS - Attacco alle installazioni radar
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Early Warning Radar
+Target Y@ Early Warning Radar
+Weapons@ RET1000
+Take-off Time@ 03:00
+Flight Time@ 17 min
+Visibility@ Clear
+This is a solo mission to take out EWRs. You have 4
+ALARM for self-defence, and you can increase this
+to 6 by leaving off the Sidewinders. There is a third
+optional target (another EWR) at waypoint E. You'll
+need to pop up to 3-400 feet to acquire the EWR, or
+the ALARM can't home on it. If you don't want to attack
+this target, skip straight from waypoint D to F.
+:French
+Avions@ 1
+Terrain d'aviation@ 1
+Cible X@ Radar de premiäre alerte
+Cible Y@ Radar de premiäre alerte
+Armes@ RET1000
+Heure de dÇcollage@ 03:00
+DurÇe de vol@ 17 min
+VisibilitÇ@ Bonne
+Il s'agit d'une mission solo pour Çliminer les EWR.
+Vous avez 4 ALARM pour vous dÇfendre et vous
+pouvez augmenter ce nombre Ö 6 en laissant les
+bombes sur ailes. Il existe une troisiäme cible
+optionnelle (un autre EWR) au point E. Il vous faudra
+monter Ö 3-400 pieds pour avoir l'EWR sinon l'ALARM
+ne pourra pas le viser.
+:German
+Flugzeug@ 1
+Flugplatz@ 1
+Ziel X@ FrÅhwarn-Radaranlage (EWR)
+Ziel Y@ FrÅhwarn-Radaranlage (EWR)
+Waffen@ RET1000
+Startzeit@ 03:00
+Flugdauer@ 17 Min.
+Sicht@ Klar
+Es geht um einen Einzelangriff, bei dem EWR zerstîrt
+werden sollen. FÅr Ihre Verteidigung stehen 4 ALARM-
+Raketen zur VerfÅgung; wenn Sie auf Ihre Sidewinders 
+verzichten, kînnen Sie sogar 6 ALARM-Raketen
+aufnehmen. Au·erdem gibt es ein drittes zusÑtzliches
+Ziel (noch ein EWR) an der Wegmarke E.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo X@ Radar de advertencia anticipada
+Objetivo Y@ Radar de advertencia anticipada
+Armas@ RET1000
+Hora de despegue@ 03:00
+Tiempo de vuelo@ 17 min
+Visibilidad@ Despejado
+Esta es una misi¢n individual que tiene como objetivo
+destruir instalaciones de radar. Se dispone de 4 
+misiles ALARM para defensa, pero este valor puede
+incrementarse hasta 6 si no se cargan los Sidewinders.
+Hay un tercer objetivo opcional (otro radar) en el
+punto E. Para alcanzar el radar hay que ascender de
+300 a 400 pies. Si no quiere atacar este objetivo, pase
+directamente del punto D al F.
+:Italian
+Aereo@ 1
+Campo d'aviazione@ 1
+Obiettivo X@ Radar d'allarme avanzato
+Obiettivo Y@ Radar d'allarme avanzato
+Armi@ RET1000
+Ora di decollo@ 03:00
+Tempo di volo@ 17 min
+VisibilitÖ@ Buona
+Si tratta di una missione individuale avente per
+obiettivo la distruzione di installazioni radar. 
+Si dispone di 4 missili ALARM di difesa, che possono
+aumentare sino a 6 se non si caricano i Sidewinder.
+Nel punto E ä presente un terzo obiettivo opzionale
+(altro radar); per raggiungerlo, si dovrÖ salire da
+300 a 400 piedi. Se non desiderate attaccare questo
+obiettivo, passate direttamente dal punto D al punto F.
+:Time
+03:00:00
+:Winddir
+032
+:Wind
+2
+:Visibility
+0
+:Alarm
+4
+:Data
+miss2.dta
+
+

@@ -1,0 +1,117 @@
+:Title
+ADV - OCU - Combat Air Patrol 
+:FrenchTitle
+ADV - OCU - Patrouille de combat 
+:GermanTitle
+ADV - OCU - Kampfluftpatrouille
+:SpanishTitle
+ADV - OCU - Patrulla a‚rea de combate 
+:ItalianTitle
+ADV - OCU - Pattuglia Aerea di Combattimento
+:Description
+Aircraft@ 1
+Airfield@ 3
+Target@ Enemy Aircraft
+Weapons@ Air-to-air
+Take-off time@ 15:00
+Flight time@ Variable
+Visibility@ Clear
+This exercise is intended to give you a better idea of
+what to expect in combat. You start airborne, heading
+north to your CAP station between waypoints D and
+E. Engage AFDS Track mode so the aircraft will auto-
+matically enter and fly the CAP pattern. Meanwhile,
+enemy interceptors are taking off and flying to their
+own CAP stations, one of which is directly north of
+yours. Locking onto any enemy will cause a fighter to
+attack you, though the response may not be instant.
+:French
+Avions@ 1
+Champs d'aviation@ 3
+Cible@ Avions ennemis
+Armes@ Air-…-air
+Heure de d‚collage@ 15:00
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Vous commencez en vol, en direction du nord vers votre 
+poste CAP entre les points D et E. Engagez le pilote 
+automatique ADFS pour que l'appareil rentre 
+automatiquement et suive l'itin‚raire CAP. Pendant ce 
+temps, les intercepteurs ennemis d‚collent et se 
+dirigent vers leurs propres postes CAP dont l'un d'entre 
+eux se situe directement au nord du v“tre. Si vous 
+collez … un ennemi un avion de combat vous attaquera.
+:German
+Flugzeug@ 1
+Flugfeld@ 3
+Ziel@ Feindliches Flugzeug
+Waffen@ Luft-zu-Luft
+Startzeit@ 15:00
+Flugzeit@ Variabel
+Sicht@ Klar
+Sie beginnen im Flug, nach Norden zu Ihrer CAP Station 
+zwischen den Wendepunkten D und E. AFDS 
+Trackmodus einstellen, damit das Flugzeug auto-
+matisch das CAP Muster fliegt. Inzwischen starten 
+die feindlichen Abfangflugzeuge und fliegen zu ihren 
+eigenen CAP Stationen, von denen sich eine direkt 
+n”rdlich von der Ihren befindet.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 3
+Objetivo@ Aviaci¢n enemiga 
+Armas@ Aire aire
+Hora de despegue@ 15:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado 
+Este ejercicio sirve para darle una idea de lo que 
+le espera durante el combate. Se empieza en el aire, 
+dirigi‚ndose hacia el norte a su estaci¢n CAP entre
+los puntos D y E. Active el modo AFDS Track para 
+que la nave entre autom ticamente y vuele el patr¢n 
+CAP. Por otro lado, los interceptores enemigos est n 
+des-pegando y volando hacia sus propias estaciones 
+CAP, una las cuales est  directamente al norte de la 
+suya.
+:Italian
+Aereo@ 1
+Campo D'Aviazione@ 3
+Bersaglio@ Aerei Nemici
+Armi@ Aria-Aria
+Ora del Decollo@ 15:00
+Durata del Volo@ Variabile
+Visibilit…@ Buona
+Questo esercizio Š inteso per darvi un'idea migliore
+di quello che vi aspetta in combattimento. Comincerete,
+in aria, facendo rotta verso la vostra stazione CAP tra
+i punti di riferimento D e E. Inserite il modo AFDS in
+modo che l'aereo voli automaticamente nei passaggi del
+CAP. Nel frattempo, gli intercettatori nemici
+decolleranno per dirigersi verso le loro stazioni CAP,
+una delle quali si trova direttamente a nord della vostra.
+:Data
+simu12.dta
+:Time
+15:00:00
+:Wind
+0
+:Winddir
+0
+:Visibility
+0
+:Airborne
+:AirborneZft
+20000
+:AirborneHdg
+0
+:AirborneSpeed
+400
+:AirborneX
+8
+:AirborneY
+24
+:WaypointNum
+3
+:TargetCap
+
+

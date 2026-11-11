@@ -1,0 +1,95 @@
+:Title
+ADV - Night intruder
+:FrenchTitle
+ADV - Intrus de nuit
+:GermanTitle
+ADV - Eindringlinge bei Nacht
+:SpanishTitle
+ADV - Intruso nocturno 
+:ItalianTitle
+ADV - Intruso Notturno
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target@ Any enemy aircraft   
+Weapons@ Air-to-air  
+Take-off time@ 04:00
+Flight time@ Variable
+Visibility@ Clear
+The Allies have air superiority, and your mission is to
+sweep the enemy rear areas, destroying any and all
+enemy aircraft encountered. IDS will also be operating
+in the same areas at lower altitudes to clear enemy air
+defences, which remain active and dangerous.
+:French
+Avion@ 1
+Champ d'aviation@ 1
+Cible@ Tout avion ennemi   
+Armes@ Air-…-air  
+Heure de d‚collage@ 04:00
+Dur‚e de vol@ Variable
+Visibilit‚@ Bonne
+Les alli‚s ont la sup‚riorit‚ a‚rienne et votre 
+mission est de balayer les arriŠres de l'ennemi 
+en d‚truisant tous les avions ennemis rencontr‚s. 
+IDS seront ‚galement en op‚ration dans la mˆme 
+zone … basse altitude pour ‚liminer les d‚fenses 
+a‚riennes de l'ennemi, qui sont toujours actives 
+et dangereuses.
+:German
+Flugzeug@ 1
+Flugplatz@ 1
+Ziel@ Alle feindlichen Flugzeuge   
+Waffen@ Fuft-Luft
+Startzeit@ 04:00
+Flugdauer@ Variabel
+Sicht@ Klar
+Die alliierten Truppen beherrschen den Luftraum. 
+Die Mission besteht darin, die feindliche Nachhut 
+abzusuchen und s„mtliche feindlichen Flugzeuge 
+zu zerst”ren. Auf Tiefflugebene wird dieses 
+Gebiet von IDS abgesucht und feindliche 
+Luftverteidigungsanlangen, die immer noch 
+gef„hrlich und aktiv sind, werden zerst”rt. 
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 1
+Objetivo@ Cualquier avi¢n enemigo 
+Armas@ Aire aire 
+Hora de despegue@ 04:00
+Tiempo de vuelo@ Variable
+Visibilidad@ Despejado 
+Los aliados tienen superioridad a‚rea, y la misi¢n 
+es barrer por completo al enemigo de las  reas 
+posteriores. El IDS estar  tambi‚n en funcionamiento 
+en las mismas  reas en las altitudes m s bajas para 
+eliminar las defensas a‚reas enemigas, que tambi‚n 
+permanecen activas y son muy peligrosas.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio@ Ogni aereo Nemico
+Armi@ Aria-Aria
+Ora di decollo@ 04:00
+Tempo di Volo@ Variabile
+Visibilit…@ Buona
+Gli alleati hanno la superiorit… aerea, e la vostra
+missione Š quella di spazzare le retrovie nemiche,
+distruggendo ogni aereo nemico che incontrerete.
+L'IDS operer… nelle stesse aree a bassa quota per
+distruggere le difese nemiche, che rimangono attive
+e pericolose.
+:Data
+miss17.dta
+:Time
+04:00:00
+:Winddir
+60
+:Wind
+3
+:Visibility
+0
+:AirSuper
+:TargetAircraft
+
+

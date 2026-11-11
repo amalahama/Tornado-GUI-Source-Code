@@ -1,0 +1,90 @@
+:Title
+ADV - Hunting Licence
+:FrenchTitle
+ADV - Permis de chasse
+:GermanTitle
+ADV - Freie Jagd
+:SpanishTitle
+ADV - Cacer¡a del enemigo
+:ItalianTitle
+ADV - Caccia al nemico
+:Description
+Aircraft@ 1
+Airfield@ 3
+Target @ Any enemy aircraft
+Take-off Time@ 20:00
+Flight Time@ Indefinite
+Visibility@ Clear
+Though the enemy's combat aircraft are staying on the
+ground, helicopters and transport aircraft are still
+flying, mainly under cover of darkness. The air tasking
+system has given you a half-hour time slot to hunt at
+will through enemy airspace and destroy anything flying.
+:French
+Avions@ 1
+Terrains d'aviation@ 3
+Cible @ Tout avion ennemi
+Heure de d‚collage@ 20:00
+Dur‚e du vol@ Variable
+Visibilit‚@ Bonne
+Les avions de combat ennemis restent au sol, mais ses
+h‚licoptŠres et ses avions de transport volent encore,
+surtout sous couvert de la nuit. Le systŠme a‚rien vous
+a donn‚ une demi-heure pour chasser … votre guise
+dans l'espace a‚rien ennemi et d‚truire tout ce qui
+vole.
+:German
+Flugzeug@ 1
+Flugplatz@ 3
+Ziel @ Feindliche Flugzeuge
+Startzeit@ 20:00
+Flugdauer@ Unbegrenzt
+Sicht@ Klar
+Obwohl die feindlichen Kampfflugzeuge auf dem Boden 
+bleiben, befinden sich in der Deckung der Dunkelheit
+noch Helikopter und Transportflugzeuge im Luftraum.
+Das Luftraumberwachungssystem hat Ihnen eine halbe
+Stunde zugeteilt, in der Sie den feindlichen Luftraum 
+durchforsten und s„mtliche Flugzeuge zerst”ren k”nnen.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 3
+Objetivo@ Cualquier aeronave enemiga
+Hora de despegue@ 20:00
+Tiempo de vuelo@ Indefinido
+Visibilidad@ Despejado
+Aunque las aeronaves de combate del enemigo est n
+en tierra, los helic¢pteros y naves de transporte
+siguen volando protegidas por la oscuridad de la
+noche. Su misi¢n consiste en destruir la mayor
+cantidad posible de naves que est‚n volando en un
+lapso de media hora.
+:Italian
+Aereo@ 1
+Campo d'aviazione@ 3
+Obiettivo@ Qualsiasi aereo nemico
+Ora di decollo@ 20:00
+Tempo di volo@ Indefinito
+Visibilit…@ Buona
+Anche se gli aerei nemici sono a terra, gli
+elicotteri e gli aerei da trasporto continuano
+a volare, protetti dall'oscurit… della notte.
+La vostra missione consiste nel distruggere il 
+maggior numero possibile di aerei nemici in
+volo nell'arco di mezz'ora.
+:Time
+20:00:00
+:Winddir
+56
+:Wind
+3
+:Visibility
+0
+:AirSuper
+:TargetAircraft
+:EWR
+8
+:Data
+miss11.dta
+
+

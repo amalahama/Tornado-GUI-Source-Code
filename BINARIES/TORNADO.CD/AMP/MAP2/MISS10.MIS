@@ -1,0 +1,97 @@
+:Title
+IDS - Comms tower and bridge
+:FrenchTitle
+IDS - Tour de communication et pont
+:GermanTitle
+IDS - Kommunikationsturm und BrÅcke
+:SpanishTitle
+IDS - Torre de comunicaciones y puente
+:ItalianTitle
+IDS - Torre di Comunicazione e ponte
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Comms tower
+Y@ Bridge
+Weapons X@ 1000lb GPB loft
+Y@ 1000lb GPB loft
+Take-off time@ 18:30
+Flight time@ 21 min
+Visibility@ Overcast
+Solo attack at dusk on a communications tower. The
+secondary target is a bridge in the immediate rear
+of enemy front-line forces. ALARMs are fitted for
+defence suppression. 
+:French
+Avion@ 1
+Champ d'aviation@ 1
+Cible X@ Tour de communications
+Y@ Pont
+Armes X@ 1000lb GPB montÇe
+Y@ 1000lb GPB montÇe
+Heure de dÇcollage@ 18:30
+DurÇe de vol@ 21 min
+VisibilitÇ@ Couverte
+Attaque en solo Ö l'aube sur une tour de 
+communications. La cible secondaire est un 
+pont Ö mi-chemin des arriäres des forces du 
+front ennemi. Des ALARM sont installÇs pour 
+la suppression des dÇfenses. 
+:German
+Flugzeug@ 1
+Flugplatz@ 1
+Ziel X@ Kommunikationsturm
+Y@ BrÅcke
+Waffen X@ 1000lb GPB Loft
+Y@ 1000lb GPBLoft
+Startzeit@ 18:30
+Flugdauer@ 21 Min
+Sicht@ Bewîlkt
+Einzelangriff in der DÑmmerung auf einen 
+Kommunikationsturm. Als sekundÑres Ziel wurde eine 
+BrÅcke direkt hinter der feindlichen Fronttruppenlinie 
+identifiziert. Zur VerteidigungsunterdrÅckung stehen 
+ALARM-Missiles zur VerfÅgung.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo X@ Torre de comunicaciones
+Y@ Puente
+Armas X@ 1000lb GPB de altura
+Y@ 1000lb GPB de altura
+Hora de despegue@ 18:30
+Tiempo de vuelo@ 21 min
+Visibilidad@ Nublado 
+Ataque individual al anochecer sobre una torre de
+comunicaciones. El segundo objetivo es un puente
+localizado en la parte anterior de la l°nea de ataque 
+de las fuerzas enemigas. Se dispone de misiles 
+ALARM para la eliminaci¢n de la defensa. 
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Torre di Comunicazione
+Y@ Ponte
+Armi X@ 1000 libbre GPB a parabola
+Y@ 1000 libbre GPB a parabola
+Ora del Decollo@ 18:30
+Tempo di volo@ 21 min
+VisibilitÖ@ Coperto
+Un attacco solitario contro una torre di comunicazione.
+Il bersaglio secondario ä costituito da un ponte posto
+nella parte posteriore delle linee nemiche. Gli ALARM
+sono disponibili per eliminare le difese.
+:Data
+miss10.dta
+:Time
+18:30:00
+:Visibility
+1
+:Wind
+16
+:Winddir
+142
+:Alarm
+4
+
+

@@ -1,0 +1,80 @@
+:Title
+IDS - Free flight (from runway)
+:FrenchTitle
+IDS - Vol libre (depuis la piste d'envol)
+:GermanTitle
+IDS - Freiflug (von der Startbahn)
+:SpanishTitle
+IDS - Vuelo libre (desde la pista)
+:ItalianTitle
+IDS - Volo libero (dalla pista)
+:Description
+Aircraft@ 1
+Airfield@ 1
+Objective@ Aircraft familiarisation
+Take-off time@ 12:30
+Flight time@ 19 min
+Visibility@ Clear
+If you have flown Free Flight in the simulator it is now
+time to progress to the "real world". None of the
+"cheat modes" are available, so if you crash it's for
+real.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Objectif@ Familiarisation avec l'appareil
+Heure de dÇcollage@ 12:30
+DurÇe de vol@ 19 min
+VisibilitÇ@ Bonne
+Si vous avez volÇ en Vol libre avec le simulateur, 
+vous devez maintenant passer au 'monde rÇel'. Aucun 
+des 'modes pseudo' n'est disponible, alors si vous 
+vous Çcrasez, c'est pour de vrai.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ Vertrautmachen mit dem Flugzeug
+Startzeit@ 12:30
+Flugzeit@ 19 min
+Sicht@ Klar
+Wenn Sie den Freiflug im Simulator bereits geÅbt 
+haben, ist es jetzt Zeit fÅr die "RealitÑt". Hier sind 
+die "Schummel-Modi" nicht verfÅgbar, wenn Sie also 
+abstÅrzen, dann ist das echt.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Familiarizaci¢n con la aeronave
+Hora de despegue@ 12:30
+Tiempo de vuelo@ 19 min
+Visibilidad@ Despejado
+Si ha realizado vuelo libre en el simulador, Çste es el
+momento de entrar al "mundo real". No se dispone de 
+los "modos simulados", de tal forma que si se estrella, 
+es muy real.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Obbiettivo@ Familiarizzazione con l'Aereo
+Ora di decollo@ 12:30
+Tempo di Volo@ 19 min
+VIsibilitÖ@ Buona
+Se avete giÖ volato nel Volo Libero del Simulatore
+ora ä tempo di progredire verso il "mondo reale".
+Nessuno dei "trucchi" ä ancora disponibile. Cosç
+se doveste cadere non aspettatevi di uscirne vivi.
+:Data
+tran1.dta
+:Time
+12:30:00
+:Enemy
+0
+:Gndfire
+100
+:Visibility
+0
+:AirSuper
+
+
+
+

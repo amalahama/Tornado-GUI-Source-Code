@@ -1,0 +1,101 @@
+:Title
+IDS - Early warning radar blackout
+:FrenchTitle
+IDS - Destruction radars lere alerte
+:GermanTitle
+IDS - Radaranlagen auáer Kraft setzen
+:SpanishTitle
+IDS - Desactivaci¢n de radar
+:ItalianTitle
+IDS - Distruzione di Radar
+:Description
+Aircraft@ 1
+Airfield@ 2
+Targets X@ EWR 
+Y@ EWR
+Weapons X@ ALARM
+Y@ ALARM
+Take-off time@ 20:15
+Flight time@ 19 min
+Visibility@ Overcast     
+Your objective is to disable two EWR sites using 
+ALARM in direct mode. Reduce your ride height after 
+weapon release to minimise EWR exposure. Target Y
+is under enemy CAP and well defended. Fighter
+cover will be provided from airfield 3.  
+:French
+Avions@ 1
+Champs d'aviation@ 2
+Cibles X@ EWR 
+Y@ EWR
+Armes X@ ALARM
+Y@ ALARM
+Heure de d‚collage@ 20:15
+Dur‚e de vol@ 19 min
+Visibilit‚@ Couverte
+Votre objectif est de d‚truire deux sites EWR avec 
+ALARM en mode direct. R‚duisez votre altitude aprŠs 
+avoir lanc‚ les missiles pour minimiser votre exposition 
+aux EWR. La cible Y est sous CAP ennemi et bien 
+d‚fendue. La couverture des avions de combat sera 
+fournie depuis le champ d'aviation no. 3.
+:German
+Flugzeug@ 1
+Flugplatz@ 2
+Ziel X@ EWR 
+Y@ EWR
+Waffen X@ ALARM
+Y@ ALARM
+Startzeit@ 20:15
+Flugdauer@ 19 Min.
+Sicht@ Bew”lkt     
+Die Aufgabe besteht darin, zwei  EWR-Standorte unter 
+Verwendung von ALARM-Raketen im Direktmodus 
+funktionsunf„hig zu machen. Nach dem Waffenabwurf 
+die Flugh”he reduzieren, um nicht von den Systemen 
+erfaát zu werden. Kampfflugzeuge von Flugplatz 3 
+sind mit der Deckung des Angriffs beauftragt. 
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 2
+Objetivos X@ EWR 
+Y@ EWR
+Armas X@ ALARM
+Y@ ALARM
+Hora de despegue@ 20:15
+Tiempo de vuelo@ 19 min
+Visibilidad@ Nublado
+El objetivo es desactivar dos instalaciones EWR
+mediante misiles ALARM en modo directo. Reduzca la
+altura del ataque despu‚s de lanzar el misil para 
+minimizar la exposici¢n EWR. El objetivo Y est  
+bajo el CAP del enemigo y est  muy bien defendido. 
+Se dispone de protecci¢n que parte desde el campo 
+a‚reo 3.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 2
+Bersaglio X@ EWR
+Y@ EWR
+Armi X@ ALARM
+Y@ ALARM
+Ora del Decollo@ 20:15
+Tempo di Volo@ 19 min
+Visibilit…@ Coperto
+L'obbiettivo Š disabilitare due EWR utilizzando gli
+ALARM in modo diretto. Riducete la vostra altitudine
+dopo aver sganciato le armi per minimizzare l'effetto EWR.
+Il bersaglio Y Š sotto CAP del nemico e ben difeso. La
+copertura dei caccia arriver… dall'aeroporto 3.
+:Data
+miss3.dta
+:Winddir
+100
+:Wind
+15
+:Visibility
+1
+:Time
+20:15:00
+
+

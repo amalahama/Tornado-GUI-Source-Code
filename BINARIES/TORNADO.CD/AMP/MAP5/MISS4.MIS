@@ -1,0 +1,95 @@
+:Title
+ADV - Barrier CAP
+:FrenchTitle
+ADV - Barriäre CAP
+:GermanTitle
+ADV - CAP Barriere
+:SpanishTitle
+ADV - Barrera de ataque
+:ItalianTitle
+ADV - Barriera d'attacco
+:Description
+Aircraft@ 2
+Airfield@ 2
+Target@ Enemy Mig-25
+Take-off Time@ 09:00
+Flight Time@ Indefinite
+Visibility@ Clear
+The enemy has a number of of Mig-25 Foxbats, most of
+which are thought to be fitted for reconnaissance.
+Intelligence suggests that a pair of these will shortly
+sortie across the border west of Kuwait. Though these
+aircraft are faster than yours at altitude, if you can
+engage you can certainly outmanoeuvre them.
+:French
+Avions@ 2
+Terrain d'aviation@ 2
+Cible@ Mig-25 ennemi
+Heure de dÇcollage@ 09:00
+DurÇe de vol@ Non dÇfinie
+VisibilitÇ@ Bonne
+Les services secrets ont indiquÇ que deux de ces avions
+vont bientìt rÇaliser une sortie au-dessus de la frontiäre
+Ö l'ouest du Koweãt. Bien que ces avions soient plus
+rapides que le vìtre en altitude, si vous pouvez vous
+engager vous n'aurez pas de difficultÇ Ö les dominer.
+:German
+Flugzeug@ 2
+Flugplatz@ 2
+Ziel@ Feindliche Mig-25
+Startzeit@ 09:00
+Flugdauer@ Unbegrenzt
+Sicht@ Klar
+Der Feind hat einige Mig-25 Foxbats, von denen
+angenommen wird, da· sie fÅr AufklÑrungsflÅge ausge-
+statten sind. Die Ermittlungen des Nachrichtendienstes
+deuten darauf hin, da· in KÅrze zwei Mig-25 einen
+Einsatz Åber die Grenze im Westen Kuwaits fliegen. 
+Obwohl Mig-25 Foxbats schneller an Hîhe gewinnen,
+sind Sie durch Ihre ManîvrierfÑhigkeit bei Kampf-
+handlungen Åberlegen.
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 2
+Objetivo@ Mig-25 enemigo
+Hora de despegue@ 09:00
+Tiempo de vuelo@ Indefinido
+Visibilidad@ Despejado
+El enemigo cuenta con varios Mig-25 Foxbat y 
+la mayor°a est† equipada con dispositivos de
+reconocimiento. Inteligencia tiene las bases
+para suponer que dos de estas naves muy pronto
+saldr†n por la frontera oeste de Kuwait. Aunque
+a grandes alturas estas naves son m†s r†pidas 
+que la suya, una vez interceptadas, Vd. dispone
+de una gran superioridad tÇcnica.
+:Italian
+Aereo@ 2
+Campo d'aviazione@ 2
+Obiettivo@ Mig-25 nemico
+Ora di decollo@ 09:00
+Tempo di volo@ Indefinito
+VisibilitÖ@ Buona
+Il nemico dispone di vari Mig-25 Foxbat e la
+maggior parte di questi ä dotata di dispositivi
+di riconoscimento. L'intelligenza presume che 
+due di questi aerei cercheranno entro breve di
+passare la frontiera occidentale del Kuwait.
+Anche se ad alta quota questi aerei sono pió
+rapidi dei vostri, una volta intercettati, potrete
+far sfoggio di una grande superioritÖ tecnica.
+:Time
+09:00:00
+:Winddir
+490
+:Wind
+12
+:Visibility
+0
+:TargetCap
+:EWR
+2
+:Data
+miss4.dta
+
+

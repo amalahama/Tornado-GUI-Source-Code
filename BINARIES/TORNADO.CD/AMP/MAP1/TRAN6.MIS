@@ -1,0 +1,98 @@
+:Title
+IDS - OCU - Power station timed attack
+:FrenchTitle
+IDS - OCU - Attaque chronom‚tr‚e
+:GermanTitle
+IDS - OCU - Zeitgenauer Angriff auf Kraftwerk
+:SpanishTitle
+IDS - OCU - Ataque a estaci¢n de potencia
+:ItalianTitle
+IDS - OCU - Attacco sincronizzato
+:Description
+Aircraft@ 4
+Airfield@ 3
+Target X@ Power station control centre
+Weapons X@ 1000lb RET
+Take-off time@ 07:00
+Flight time@ 18 min
+Visibility@ Overcast
+A dawn exercise to bomb a disused power station.
+Aircraft Alpha and Bravo will strike the main buildings,
+while Charlie and Delta destroy the cooling towers.
+Be sure to stay strictly on time and on track.
+:French
+Avions@ 4
+Champs d'aviation@ 3
+Cible X@ Centrale ‚lectrique
+Armes X@ 1000lb RET
+Heure de d‚collage@ 07:00
+Dur‚e de vol@ 18 min
+Visibilit‚@ Couverte
+Exercice … l'aube pour bombarder une centrale 
+‚lectrique d‚saffect‚e. Alpha et Bravo attaqueront 
+les bƒtiments principaux, alors que Charlie et Delta 
+d‚truisent les tours de refroidissement. N'oubliez pas 
+de respecter strictement votre horaire et votre 
+itin‚raire.
+:German
+Flugzeuge@ 4
+Flugfelder@ 3
+Ziel X@ Kontrollzentrum des Kraftwerks
+Waffen X@ 1000lb RET
+Startzeit@ 07:00
+Flugzeit@ 18 min
+Sicht@ Bedeckt
+Eine šbung in der Morgend„mmerung zum Bomben 
+eines ehemaligen Kraftwerks. Die Flugzeuge Alpha 
+und Bravo greifen die Hauptgeb„ude an, w„hrend 
+Charlie und Delta die Khltrme zerst”ren. Dabei 
+mssen Sie unbedingt die Zeit und den Kurs einhalten.
+:Spanish
+Aeronave@ 4
+Campo a‚reo@ 3
+Objetivo X@ Estaci¢n de potencia
+Armas X@ 1000lb RET
+Hora de despegue@ 07:00
+Tiempo de vuelo@ 18 min
+Visibilidad@ Nublado
+Ataque de ejercicio que se realiza al amanecer a 
+una estaci¢n de potencia en desuso. Alpha y Bravo 
+atacan los dos edificios principales, mientras que 
+Charlie y Delta destruyen las torres de enfriamiento. 
+Mant‚ngase dentro de los l¡mites de tiempo y en la 
+ruta.
+:Italian
+Aerei@ 4
+Campi d'aviazione@ 3
+Bersaglio X@ Centrale elettrica
+Armi X@ 1000 libbre RET
+Ora del Decollo@ 07:00
+Tempo di Volo@ 18 min
+Visibilit…@ Tempesta
+Un esercizio all'alba per bombardare una centrale
+in disuso. Gli aerei Alpha e Bravo attaccheranno
+le costruzioni principali, mentre Charlie e Delta
+distruggeranno le due torri. Siate certi di essere
+puntuali e precisi.
+:Data
+tran6.dta
+:Time
+07:00:00
+:Visibility
+1
+:Wind
+13
+:Winddir
+42
+:Enemy
+0
+:Gndfire
+100
+:AirSuper
+
+
+
+
+
+
+

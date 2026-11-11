@@ -1,0 +1,102 @@
+:Title
+IDS - Battlefield support
+:FrenchTitle
+IDS - Soutien champ de bataille
+:GermanTitle
+IDS - SchlachtfeldunterstÅtzung
+:SpanishTitle
+IDS - Soporte del campo de batalla
+:ItalianTitle
+IDS - Supporto al Campo di Battaglia
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target X@ Armoured Vehicles
+Y@ Armoured Vehicles
+Weapons X@ BL.755
+Y@ BL.755 
+Take-off time@ 14:30
+Flight time@ 18 min
+Visibility@ Overcast
+This mission involves using ground radar to designate
+and attack enemy ground forces near the battle area.  
+AAA defences are very dense, and this mission is
+extremely hazardous. Take particular care to avoid
+attacking Allied forces.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible X@ VÇhicules blindÇs
+Y@ VÇhicules blindÇs
+Armes X@ BL.755
+Y@ BL.755 
+Heure de dÇcollage@ 14:30
+DurÇe de vol@ 18 min
+VisibilitÇ@ Couverte
+Cette mission met en jeu le radar au sol pour dÇsigner 
+et attaquer les forces ennemies au sol präs de la zone 
+de combat. Les dÇfenses AAA sont träs denses et 
+cette mission est extràmement dangereuse. Faites 
+tout votre possible pour ne pas attaquer les forces 
+aÇriennes alliÇes.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel X@ Bewaffnete Fahrzeuge
+Y@ Bewaffnete Fahrzeuge
+Waffen X@ BL.755
+Y@ BL.755 
+Startzeit@ 14:30
+Flugdauer@ 18 Min.
+Sicht@ Bewîlkt
+Diese Mission erfordert den Einsatz von Bodenradar, 
+um feindliche Bodentruppen in der NÑhe des 
+Schlachtfeldes ausfindig zu machen und anzugreifen. 
+Die AAA-Verteidigungslinie ist sehr dicht, wodurch 
+diese Mission Ñu·erst gefÑhrlich wird. Versehentliche 
+Angriffe auf alliierte Truppen vermeiden.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 4
+Objetivo X@ Veh°culos blindados
+Y@ Veh°culos blindados
+Armas X@ BL.755
+Y@ BL.755 
+Hora de despegue@ 14:30
+Tiempo de vuelo@ 18 min
+Visibilidad@ Nublado
+Esta misi¢n implica el uso del radar de tierra para
+designar y atacar las fuerzas de tierra enemigas cerca
+del †rea de batalla. Las defenzas antiaÇreas son muy
+densas y esta misi¢n es muy peligrosa. Evite atacar 
+las fuerzas aliadas.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 4
+Bersaglio X@ Veicoli corazzati
+Y@ Veicoli corazzati
+Armi X@ BL.755
+Y@ BL.755
+Ora del decollo@ 14:30
+Tempo di volo@ 18 min
+VisibilitÖ@ Coperto
+La missione implica l'utilizzo del radar da terra per
+determinare e attaccare i bersagli a terra nei pressi
+del campo di battaglia. Le difese AAA sono numerose,
+e questa missione ä estremamente pericolosa. Evitate
+accuratamente di attaccare delle forze alleate.
+:Data
+miss7.dta
+:Time
+14:30:00
+:Wind
+0
+:Winddir
+0
+:Visibility
+1
+:Alarm
+4
+:TargetAFV
+
+

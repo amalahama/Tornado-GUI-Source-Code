@@ -1,0 +1,96 @@
+:Title
+IDS - Seek and destroy mobile radar
+:FrenchTitle
+IDS - Destruction radars mobiles
+:GermanTitle
+IDS - Mobilen Radar aufspÅren und zerstîren
+:SpanishTitle
+IDS - Localizar y destruir un radar m¢vil 
+:ItalianTitle
+IDS - Cercare e distruggere un radar mobile
+:Description
+Aircraft@ 1
+Airfield@ 3
+Target -@ Giraffe mobile radar   
+Weapons -@ BL.755 (suggested)
+Take-off time@ 21:30
+Flight time@ 22 min or more
+Visibility@ Clear 
+Electronic Intelligence resources suggest the presence
+of a Giraffe mobile radar in the area of waypoint X,
+but cannot provide an exact position. You must
+search this area to find and destroy the target. You
+may load any mix of weapons at your discretion.
+:French
+Avions@ 1
+Champs d'aviation@ 3
+Cible -@ Radar mobile giraffe   
+Armes -@ BL.755 (suggestion)
+Heure de dÇcollage@ 21:30
+DurÇe de vol@ 22 min ou plus
+VisibilitÇ@ Bonne 
+Les services d'intelligence Çlectronique suggärent 
+la prÇsence d'un radar mobile Giraffe autour du 
+point X, mais ne peuvent pas donner sa position 
+exacte. Vous devez le rechercher dans cette zone, 
+le trouver et le dÇtruire. Vous pouvez prendre un 
+mÇlange d'armes, Ö votre choix.
+:German
+Flugzeug@ 1
+Flugplatz@ 3
+Ziel -@ Mobile Radaranlage "Giraffe"
+Waffen -@ BL.755 (Vorschlag)
+Startzeit@ 21:30
+Flugdauer@ 22 Min. oder lÑnger
+Sicht@ Klar
+Der elektronische Nachrichtendienst meldet die 
+Anwesenheit einer mobilen Radaranlage mit dem
+Namen "Giraffe" im Bereich des Streckenpunktes X,
+kann jedoch die genaue Position nicht ermitteln.
+Diesen Bereich absuchen und das Ziel aufspÅren
+und zerstîren. Es kînnen Waffen in beliebiger 
+Zusammenstellung geladen werden.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 3
+Objetivo -@ Radar m¢vil Giraffe 
+Armas -@ BL.755 (sugerido)
+Hora de despegue@ 21:30
+Tiempo de vuelo@ 22 min o m†s
+Visibilidad@ Despejado
+Las fuentes de inteligencia electr¢nica informan 
+de la presencia de un radar m¢vil Giraffe en el †rea 
+del punto X, pero no se dispone de la posici¢n exacta. 
+Se debe buscar en esta †rea para localizar y destruir 
+el objetivo. Se puede seleccionar cualquier 
+combinaci¢n de armas.
+:Italian
+Aerei@ 1
+Campi d'aviazione@ 3
+Bersaglio -@ Giraffa mobile radar
+Armi -@ BL.755 (consigliati)
+Ora di decollo@ 22 min o pió
+VisibilitÖ@ Buona
+Il servizio segreto suggerisce la presenza di un radar
+con giraffa mobile nell'area del punto di riferimento
+X, ma non puï determinarne l'esatta posizione. Dovete
+cercare in quest'area per trovare e distruggere il
+bersaglio. Potete caricare ogni genere di arma a vostra
+discrezione.
+:Data
+miss13.dta
+:Time
+21:30:00
+:Winddir
+450
+:Wind
+5
+:Visibility
+0
+:Giraffe1
+3,6
+:BL755
+4
+:TargetGiraffe
+
+

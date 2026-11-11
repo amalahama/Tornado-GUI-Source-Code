@@ -1,0 +1,97 @@
+:Title
+IDS - Solo LGB attack
+:FrenchTitle
+IDS - Attaque LGB solo
+:GermanTitle
+IDS - Einzelangriff  mit LGB 
+:SpanishTitle
+IDS - Ataque individual LGB 
+:ItalianTitle
+IDS - Attacco LGB in solitario
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target X@ Road Bridge   
+Weapons X@ 1000lb LGB
+Take-off time@ 20:00
+Flight time@ 18 min
+Visibility@ Clear 
+Target is a long road bridge over a lake in the enemy
+rear area. Try to cut the bridge in two separate places.
+This strike is coordinated with a low-level mission to
+destroy two Early Warning Radars before they see
+you, and a fighter sweep along your route - don't get
+ahead of your timetable.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible X@ Pont routier   
+Armes X@ 1000lb LGB
+Heure de dÇcollage@ 20:00
+DurÇe de vol@ 18 min
+VisibilitÇ@ Bonne 
+La cible est un long pont routier sur un lac 
+Ö l'arriäre des forces ennemies. Essayez de couper 
+le pont en deux endroits diffÇrents. Cette attaque 
+est rÇalisÇe en paralläle avec une mission Ö bas 
+niveau qui dÇtruira les radars de premiäre alerte 
+(EWR) avant qu'ils puissent vous voir, et un 
+balayage des avions de combat le long de votre 
+trajectoire. Ne prenez pas d'avance sur votre 
+horaire.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel X@ BrÅcke X@ 1000lb LGB
+Startzeit@ 20:00
+Flugdauer@ 18 Min.
+Sicht@ Klar
+Das Ziel ist eine lange BrÅcke, die in der NÑhe der 
+feindlichen Nachhut Åber einen See fÅhrt. Die BrÅcke 
+soll an zwei Stellen geschnitten werden. Dieser 
+Angriff wurde mit einer Tiefflugmission zur 
+Zerstîrung von zwei FrÅhwarnsystemen und der
+Suche nach Kampffliegern entlang der Strecke
+konzertiert - den Zeitplan unbedingt einhalten.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 4
+Objetivo X@ Puente del camino 
+Armas X@ 1000lb LGB
+Hora de despegue@ 20:00
+Tiempo de vuelo@ 18 min
+Visibilidad@ Despejado
+El objetivo es un gran puente sobre un lago 
+localizadoen la retaguardia del enemigo. Trate de 
+dividir elpuente en dos pedazos. Este ataque est† 
+coordinado con una misi¢n de bajo nivel que tiene 
+como objetivo destruir dos radares de detecci¢n 
+anticipada antes de que lo detecten, y un atacante 
+que est† en la ruta - no se adelante a los tiempos 
+programados.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 4
+Bersaglio X@ Ponte
+Armi X@ 1000 libbre LGB
+Ora del Decollo@ 20:00
+Tempo di volo@ 18 min
+VisibilitÖ@ Buona
+Il bersaglio ä un lungo ponte sopra un lago nelle retrovie
+nemiche. Cercate di colpire il ponte in due punti separati.
+Questo attacco ä cordinato con una missione a bassa
+quota per distruggere due EWR prima che vi identifichino,
+e dei caccia lungo la strada - non superate la vostra
+tabella.
+:Data
+miss6.dta
+:Time
+20:00:00
+:Winddir
+460
+:Wind
+15
+:Visibility
+0
+
+

@@ -1,0 +1,4167 @@
+{
+  "2PLAYER.GFX": {
+    "path": "2PLAYER.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "ADLIB.BIN": {
+    "path": "ADLIB.BIN",
+    "size": 44697,
+    "ext": ".BIN",
+    "header_hex": "E8 5C 00 CB E8 58 00 CF 00 00 53 6F 75 6E 64 20",
+    "format": "Sound Driver / Bank"
+  },
+  "AMP.EXE": {
+    "path": "AMP.EXE",
+    "size": 824828,
+    "ext": ".EXE",
+    "header_hex": "4D 5A 08 01 A1 02 4E 0B D6 02 09 01 FF FF 3B 52",
+    "format": "Executable / Other"
+  },
+  "BEEPER.BIN": {
+    "path": "BEEPER.BIN",
+    "size": 22342,
+    "ext": ".BIN",
+    "header_hex": "E8 5C 00 CB E8 58 00 CF 00 00 53 6F 75 6E 64 20",
+    "format": "Sound Driver / Bank"
+  },
+  "BIGFONT.FNT": {
+    "path": "BIGFONT.FNT",
+    "size": 5632,
+    "ext": ".FNT",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Raw Font Bitmaps"
+  },
+  "CCAL_BCK.GFX": {
+    "path": "CCAL_BCK.GFX",
+    "size": 7940,
+    "ext": ".GFX",
+    "header_hex": "10 00 7C 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (16x124?)"
+  },
+  "CCAL_BOT.GFX": {
+    "path": "CCAL_BOT.GFX",
+    "size": 212,
+    "ext": ".GFX",
+    "header_hex": "04 00 0D 00 00 00 00 00 E0 00 00 07 E0 00 00 07",
+    "format": "Custom GFX (4x13?)"
+  },
+  "CCAL_LH.GFX": {
+    "path": "CCAL_LH.GFX",
+    "size": 420,
+    "ext": ".GFX",
+    "header_hex": "04 00 1A 00 00 00 00 00 00 03 DF FF FF FF DF FF",
+    "format": "Custom GFX (4x26?)"
+  },
+  "CCAL_RH.GFX": {
+    "path": "CCAL_RH.GFX",
+    "size": 420,
+    "ext": ".GFX",
+    "header_hex": "04 00 1A 00 00 00 00 00 FB C0 00 00 FB FF FF FF",
+    "format": "Custom GFX (4x26?)"
+  },
+  "COMBAT.GFX": {
+    "path": "COMBAT.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "COMMAND.GFX": {
+    "path": "COMMAND.GFX",
+    "size": 1588,
+    "ext": ".GFX",
+    "header_hex": "12 00 16 00 60 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (18x22?)"
+  },
+  "DB01.GFX": {
+    "path": "DB01.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB02.GFX": {
+    "path": "DB02.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 01 D7 9E 70 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB03.GFX": {
+    "path": "DB03.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0F 5F BD BA FA EF 75 DF DE AA DB FB",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB04.GFX": {
+    "path": "DB04.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB05.GFX": {
+    "path": "DB05.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB06.GFX": {
+    "path": "DB06.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 08 A8 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB07.GFX": {
+    "path": "DB07.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 11 55 5A ED 55 A9 02 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB08.GFX": {
+    "path": "DB08.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 09",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB09.GFX": {
+    "path": "DB09.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 02 A8 00 00 00 00 00 00 00 00 00 04",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB10.GFX": {
+    "path": "DB10.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 7F FF FF FF FF FF FB F7 EE",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB11.GFX": {
+    "path": "DB11.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0D B0 01 FF 20 0F E0 00 02 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB12.GFX": {
+    "path": "DB12.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0F FF FF FF FF FF FF FF FF FF FF FF",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB13.GFX": {
+    "path": "DB13.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0B FF DF FF FE D1 5D F7 FF FF BD 64",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB14.GFX": {
+    "path": "DB14.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0F FF FF FF FF FF FF FF FF FF FF FF",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB15.GFX": {
+    "path": "DB15.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0F FF FF FF FF FF DB A9 2B 45 54 35",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB16.GFX": {
+    "path": "DB16.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 07 FE 00 00 0B 3F FF BE E9 7F FF FF",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB17.GFX": {
+    "path": "DB17.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB18.GFX": {
+    "path": "DB18.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 09 1E 00 F0 05 03 FF F7 FF F7 FF 73",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB19.GFX": {
+    "path": "DB19.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0F FF F0 02 54 60 00 00 0F 02 20 0A",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB20.GFX": {
+    "path": "DB20.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 05 FD 01 03 83 FD 97 BF FF 7C BF E8",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB21.GFX": {
+    "path": "DB21.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 19 D0 10 00 09 8A",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB22.GFX": {
+    "path": "DB22.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 17 03 FF 7F BC 01 80 01 80 24 07",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB23.GFX": {
+    "path": "DB23.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 02 00 1F CE 5C 04 D0 2B F3 03 F9 40",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB24.GFX": {
+    "path": "DB24.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 01 D9 CC F0 67 A0 4A 67 0D F0 91 07",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB25.GFX": {
+    "path": "DB25.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0F FF FF FF FF FF FF FF FF FF FF FF",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB26.GFX": {
+    "path": "DB26.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 08 24 FE DD 80 00 00 10 02 07 80 0F",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB27.GFX": {
+    "path": "DB27.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 4F FF C0 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB28.GFX": {
+    "path": "DB28.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB29.GFX": {
+    "path": "DB29.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 04 00 0D A2 4A C0 40 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB30.GFX": {
+    "path": "DB30.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0D 6B 78 90 00 00 00 01 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB31.GFX": {
+    "path": "DB31.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 07 FF FC 5F B9 80 00 04 7F FF FF FF",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB32.GFX": {
+    "path": "DB32.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 07 FF FF 7F DD ED 90 2B EC 22 8B F9",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB33.GFX": {
+    "path": "DB33.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB34.GFX": {
+    "path": "DB34.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB35.GFX": {
+    "path": "DB35.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB36.GFX": {
+    "path": "DB36.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB37.GFX": {
+    "path": "DB37.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB38.GFX": {
+    "path": "DB38.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB39.GFX": {
+    "path": "DB39.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB40.GFX": {
+    "path": "DB40.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 01 E3 50 C8 0F 58 CF FF FF 3F 80 75",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB41.GFX": {
+    "path": "DB41.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 04 00 00 0E 0D 83 BD 40 4F A0 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB42.GFX": {
+    "path": "DB42.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 01 16 D5 5D 5A D4 81 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB43.GFX": {
+    "path": "DB43.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0F D5 5D 56 FB 5F F7 DF FF FF FF FF",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB44.GFX": {
+    "path": "DB44.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 0D AD FF EF FD EA ED",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB45.GFX": {
+    "path": "DB45.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 0F FF FF FF FF FF FF FF FF FF FF FF",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DB46.GFX": {
+    "path": "DB46.GFX",
+    "size": 27972,
+    "ext": ".GFX",
+    "header_hex": "26 00 B8 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (38x184?)"
+  },
+  "DEBRIEF.GFX": {
+    "path": "DEBRIEF.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "DEMOD1.BIN": {
+    "path": "DEMOD1.BIN",
+    "size": 5120,
+    "ext": ".BIN",
+    "header_hex": "88 88 88 88 88 88 88 8A 8A 8A 8A 8A 8A 8A 89 89",
+    "format": "Binary Map / Elevation Data"
+  },
+  "DEMOG1.BIN": {
+    "path": "DEMOG1.BIN",
+    "size": 17998,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 04 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "DEMOL1.BIN": {
+    "path": "DEMOL1.BIN",
+    "size": 26624,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 0E 00 00 00 00 00 9A 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "DEMOM1.BIN": {
+    "path": "DEMOM1.BIN",
+    "size": 10712,
+    "ext": ".BIN",
+    "header_hex": "FF FF 22 00 4B FF 4C E5 64 00 22 00 70 FF 67 E5",
+    "format": "Binary Map / Elevation Data"
+  },
+  "DEMOO1.BIN": {
+    "path": "DEMOO1.BIN",
+    "size": 38905,
+    "ext": ".BIN",
+    "header_hex": "FF FF 4B 00 20 10 4B 00 20 14 1E 00 20 13 1F 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "DI.GFX": {
+    "path": "DI.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "DUALDEB.GFX": {
+    "path": "DUALDEB.GFX",
+    "size": 11044,
+    "ext": ".GFX",
+    "header_hex": "1E 00 5C 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x92?)"
+  },
+  "DUALEQU.GFX": {
+    "path": "DUALEQU.GFX",
+    "size": 3004,
+    "ext": ".GFX",
+    "header_hex": "1E 00 19 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x25?)"
+  },
+  "DUALERR.GFX": {
+    "path": "DUALERR.GFX",
+    "size": 3004,
+    "ext": ".GFX",
+    "header_hex": "1E 00 19 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x25?)"
+  },
+  "DUALLOST.GFX": {
+    "path": "DUALLOST.GFX",
+    "size": 3004,
+    "ext": ".GFX",
+    "header_hex": "1E 00 19 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x25?)"
+  },
+  "DUALWON.GFX": {
+    "path": "DUALWON.GFX",
+    "size": 3004,
+    "ext": ".GFX",
+    "header_hex": "1E 00 19 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x25?)"
+  },
+  "EXIT.GFX": {
+    "path": "EXIT.GFX",
+    "size": 54916,
+    "ext": ".GFX",
+    "header_hex": "42 00 D0 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (66x208?)"
+  },
+  "FLIGHT.GFX": {
+    "path": "FLIGHT.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 FE 88 84 92 4B B7 F8 2B FF FF F0 07",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "FONT.FNT": {
+    "path": "FONT.FNT",
+    "size": 5632,
+    "ext": ".FNT",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Raw Font Bitmaps"
+  },
+  "GLF_LOGO.GFX": {
+    "path": "GLF_LOGO.GFX",
+    "size": 7172,
+    "ext": ".GFX",
+    "header_hex": "1C 00 40 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (28x64?)"
+  },
+  "INTRO.EXE": {
+    "path": "INTRO.EXE",
+    "size": 9588,
+    "ext": ".EXE",
+    "header_hex": "4D 5A 74 01 13 00 73 00 1F 00 79 00 FF FF A9 02",
+    "format": "Executable / Other"
+  },
+  "JCAL_BCK.GFX": {
+    "path": "JCAL_BCK.GFX",
+    "size": 8068,
+    "ext": ".GFX",
+    "header_hex": "10 00 7E 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (16x126?)"
+  },
+  "JCAL_CEN.GFX": {
+    "path": "JCAL_CEN.GFX",
+    "size": 292,
+    "ext": ".GFX",
+    "header_hex": "04 00 12 00 00 00 00 00 FE 00 00 7F FE 00 00 7F",
+    "format": "Custom GFX (4x18?)"
+  },
+  "JCAL_RHB.GFX": {
+    "path": "JCAL_RHB.GFX",
+    "size": 308,
+    "ext": ".GFX",
+    "header_hex": "04 00 13 00 00 00 00 00 FF FF EE 00 FF FF EF FF",
+    "format": "Custom GFX (4x19?)"
+  },
+  "LAKES.BIN": {
+    "path": "LAKES.BIN",
+    "size": 2186,
+    "ext": ".BIN",
+    "header_hex": "00 14 00 2C 2C 40 2B 40 25 3D 2B 3D 2E 3C 2F 3A",
+    "format": "Binary Map / Elevation Data"
+  },
+  "LOG.GFX": {
+    "path": "LOG.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 00 00 00 00 01 10 00 00 00 60 10 34",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "LOG1.GFX": {
+    "path": "LOG1.GFX",
+    "size": 16924,
+    "ext": ".GFX",
+    "header_hex": "1E 00 8D 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x141?)"
+  },
+  "LOG2.GFX": {
+    "path": "LOG2.GFX",
+    "size": 1764,
+    "ext": ".GFX",
+    "header_hex": "14 00 16 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (20x22?)"
+  },
+  "LOGS.GFX": {
+    "path": "LOGS.GFX",
+    "size": 38740,
+    "ext": ".GFX",
+    "header_hex": "24 00 0D 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (36x269?)"
+  },
+  "LRUD_PED.GFX": {
+    "path": "LRUD_PED.GFX",
+    "size": 748,
+    "ext": ".GFX",
+    "header_hex": "06 00 1F 00 00 00 00 00 00 00 00 01 C0 00 07 FF",
+    "format": "Custom GFX (6x31?)"
+  },
+  "MAIN.GFX": {
+    "path": "MAIN.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 FE 88 84 92 4B B7 F8 2B FF FF F0 07",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "MEMCHECK.EXE": {
+    "path": "MEMCHECK.EXE",
+    "size": 3562,
+    "ext": ".EXE",
+    "header_hex": "4D 5A EA 01 07 00 28 00 0C 00 13 00 FF FF DD 00",
+    "format": "Executable / Other"
+  },
+  "MS_BCK.GFX": {
+    "path": "MS_BCK.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "MS_CAM1.GFX": {
+    "path": "MS_CAM1.GFX",
+    "size": 5884,
+    "ext": ".GFX",
+    "header_hex": "1E 00 31 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x49?)"
+  },
+  "MS_COM1.GFX": {
+    "path": "MS_COM1.GFX",
+    "size": 5884,
+    "ext": ".GFX",
+    "header_hex": "1E 00 31 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x49?)"
+  },
+  "MS_MIS1.GFX": {
+    "path": "MS_MIS1.GFX",
+    "size": 5884,
+    "ext": ".GFX",
+    "header_hex": "1E 00 31 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x49?)"
+  },
+  "MS_SIM1.GFX": {
+    "path": "MS_SIM1.GFX",
+    "size": 24772,
+    "ext": ".GFX",
+    "header_hex": "24 00 AC 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (36x172?)"
+  },
+  "MS_SIM2.GFX": {
+    "path": "MS_SIM2.GFX",
+    "size": 38740,
+    "ext": ".GFX",
+    "header_hex": "24 00 0D 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (36x269?)"
+  },
+  "MS_TRN1.GFX": {
+    "path": "MS_TRN1.GFX",
+    "size": 5884,
+    "ext": ".GFX",
+    "header_hex": "1E 00 31 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (30x49?)"
+  },
+  "MS_TRN2.GFX": {
+    "path": "MS_TRN2.GFX",
+    "size": 38740,
+    "ext": ".GFX",
+    "header_hex": "24 00 0D 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (36x269?)"
+  },
+  "MS_ZNE1.GFX": {
+    "path": "MS_ZNE1.GFX",
+    "size": 38740,
+    "ext": ".GFX",
+    "header_hex": "24 00 0D 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (36x269?)"
+  },
+  "MS_ZNE2.GFX": {
+    "path": "MS_ZNE2.GFX",
+    "size": 38740,
+    "ext": ".GFX",
+    "header_hex": "24 00 0D 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (36x269?)"
+  },
+  "MS_ZNE3.GFX": {
+    "path": "MS_ZNE3.GFX",
+    "size": 38740,
+    "ext": ".GFX",
+    "header_hex": "24 00 0D 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (36x269?)"
+  },
+  "MS_ZNE4.GFX": {
+    "path": "MS_ZNE4.GFX",
+    "size": 38740,
+    "ext": ".GFX",
+    "header_hex": "24 00 0D 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (36x269?)"
+  },
+  "PAYADV.GFX": {
+    "path": "PAYADV.GFX",
+    "size": 53076,
+    "ext": ".GFX",
+    "header_hex": "3E 00 D6 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (62x214?)"
+  },
+  "PAYLOAD.GFX": {
+    "path": "PAYLOAD.GFX",
+    "size": 88788,
+    "ext": ".GFX",
+    "header_hex": "3E 00 66 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (62x358?)"
+  },
+  "PREF_BCK.GFX": {
+    "path": "PREF_BCK.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "QUICKD1.BIN": {
+    "path": "QUICKD1.BIN",
+    "size": 5120,
+    "ext": ".BIN",
+    "header_hex": "80 80 80 89 89 89 89 89 89 89 89 89 89 89 80 80",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKD2.BIN": {
+    "path": "QUICKD2.BIN",
+    "size": 5120,
+    "ext": ".BIN",
+    "header_hex": "80 80 80 89 89 89 89 89 89 89 89 89 89 89 80 80",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKD3.BIN": {
+    "path": "QUICKD3.BIN",
+    "size": 5120,
+    "ext": ".BIN",
+    "header_hex": "80 80 80 89 89 89 89 89 89 89 89 89 89 89 80 80",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKD4.BIN": {
+    "path": "QUICKD4.BIN",
+    "size": 5120,
+    "ext": ".BIN",
+    "header_hex": "80 80 80 89 89 89 89 89 89 89 89 89 89 89 80 80",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKG1.BIN": {
+    "path": "QUICKG1.BIN",
+    "size": 17998,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 04 00 02 00 00 00 00 00 00 00 A4 01",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKG2.BIN": {
+    "path": "QUICKG2.BIN",
+    "size": 17998,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 04 00 02 00 00 00 00 00 00 00 A4 01",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKG3.BIN": {
+    "path": "QUICKG3.BIN",
+    "size": 17998,
+    "ext": ".BIN",
+    "header_hex": "00 00 02 00 04 00 02 00 00 00 00 00 00 00 90 01",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKG4.BIN": {
+    "path": "QUICKG4.BIN",
+    "size": 17998,
+    "ext": ".BIN",
+    "header_hex": "00 00 02 00 04 00 02 00 00 00 00 00 00 00 90 01",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKL1.BIN": {
+    "path": "QUICKL1.BIN",
+    "size": 26624,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKL2.BIN": {
+    "path": "QUICKL2.BIN",
+    "size": 26624,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKL3.BIN": {
+    "path": "QUICKL3.BIN",
+    "size": 26624,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKL4.BIN": {
+    "path": "QUICKL4.BIN",
+    "size": 26624,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKM1.BIN": {
+    "path": "QUICKM1.BIN",
+    "size": 11504,
+    "ext": ".BIN",
+    "header_hex": "FF FF 22 00 8A 0A 5F EF B3 01 22 00 4D 0B 2A EF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKM2.BIN": {
+    "path": "QUICKM2.BIN",
+    "size": 11504,
+    "ext": ".BIN",
+    "header_hex": "FF FF 22 00 8A 0A 5F EF B3 01 22 00 4D 0B 2A EF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKM3.BIN": {
+    "path": "QUICKM3.BIN",
+    "size": 11504,
+    "ext": ".BIN",
+    "header_hex": "FF FF 22 00 8A 0A 5F EF B3 01 22 00 4D 0B 2A EF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKM4.BIN": {
+    "path": "QUICKM4.BIN",
+    "size": 11504,
+    "ext": ".BIN",
+    "header_hex": "FF FF 22 00 8A 0A 5F EF B3 01 22 00 4D 0B 2A EF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKO1.BIN": {
+    "path": "QUICKO1.BIN",
+    "size": 38549,
+    "ext": ".BIN",
+    "header_hex": "FF FF 40 00 18 1C 3A 00 16 1B 11 00 14 28 3A 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKO2.BIN": {
+    "path": "QUICKO2.BIN",
+    "size": 38549,
+    "ext": ".BIN",
+    "header_hex": "FF FF 40 00 18 1C 3A 00 16 1B 11 00 14 28 3A 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKO3.BIN": {
+    "path": "QUICKO3.BIN",
+    "size": 38549,
+    "ext": ".BIN",
+    "header_hex": "FF FF 40 00 18 1C 3A 00 16 1B 11 00 14 28 3A 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "QUICKO4.BIN": {
+    "path": "QUICKO4.BIN",
+    "size": 38549,
+    "ext": ".BIN",
+    "header_hex": "FF FF 40 00 18 1C 3A 00 16 1B 11 00 14 28 3A 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "ROLAND.BIN": {
+    "path": "ROLAND.BIN",
+    "size": 55041,
+    "ext": ".BIN",
+    "header_hex": "E8 5C 00 CB E8 58 00 CF 00 00 53 6F 75 6E 64 20",
+    "format": "Sound Driver / Bank"
+  },
+  "RRUD_PED.GFX": {
+    "path": "RRUD_PED.GFX",
+    "size": 748,
+    "ext": ".GFX",
+    "header_hex": "06 00 1F 00 00 00 00 00 00 00 FF E0 00 03 80 00",
+    "format": "Custom GFX (6x31?)"
+  },
+  "RUD_BOX.GFX": {
+    "path": "RUD_BOX.GFX",
+    "size": 9316,
+    "ext": ".GFX",
+    "header_hex": "18 00 61 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (24x97?)"
+  },
+  "SITUATE.GFX": {
+    "path": "SITUATE.GFX",
+    "size": 1588,
+    "ext": ".GFX",
+    "header_hex": "12 00 16 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Custom GFX (18x22?)"
+  },
+  "TITLE.GFX": {
+    "path": "TITLE.GFX",
+    "size": 153604,
+    "ext": ".GFX",
+    "header_hex": "50 00 E0 01 FE 88 84 92 4B B7 F8 2B FF FF F0 07",
+    "format": "VGA Mode 12h (640x480x16 4-plane bitplane + 4b header)"
+  },
+  "TITLEDS.PT2": {
+    "path": "TITLEDS.PT2",
+    "size": 36175,
+    "ext": ".PT2",
+    "header_hex": "00 00 00 3F 3F 3F 0A 05 03 0C 06 03 0D 06 03 0E",
+    "format": "Executable / Other"
+  },
+  "TITLEIDS.PT2": {
+    "path": "TITLEIDS.PT2",
+    "size": 43324,
+    "ext": ".PT2",
+    "header_hex": "00 00 00 3D 3D 3B 00 04 04 00 02 08 02 06 06 0A",
+    "format": "Executable / Other"
+  },
+  "TORNADO.CFG": {
+    "path": "TORNADO.CFG",
+    "size": 73,
+    "ext": ".CFG",
+    "header_hex": "06 00 01 00 01 00 01 00 01 00 01 00 02 00 02 00",
+    "format": "Configuration Text"
+  },
+  "MAP1\\CLOUD1.BIN": {
+    "path": "MAP1\\CLOUD1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\CLOUD2.BIN": {
+    "path": "MAP1\\CLOUD2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR00.BIN": {
+    "path": "MAP1\\EWR00.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR01.BIN": {
+    "path": "MAP1\\EWR01.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR02.BIN": {
+    "path": "MAP1\\EWR02.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR03.BIN": {
+    "path": "MAP1\\EWR03.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR04.BIN": {
+    "path": "MAP1\\EWR04.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR05.BIN": {
+    "path": "MAP1\\EWR05.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR06.BIN": {
+    "path": "MAP1\\EWR06.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR07.BIN": {
+    "path": "MAP1\\EWR07.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR08.BIN": {
+    "path": "MAP1\\EWR08.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR09.BIN": {
+    "path": "MAP1\\EWR09.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 01 01 01 01 03 05 03 01 01 03 05 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR10.BIN": {
+    "path": "MAP1\\EWR10.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR11.BIN": {
+    "path": "MAP1\\EWR11.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR12.BIN": {
+    "path": "MAP1\\EWR12.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR13.BIN": {
+    "path": "MAP1\\EWR13.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR14.BIN": {
+    "path": "MAP1\\EWR14.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\EWR15.BIN": {
+    "path": "MAP1\\EWR15.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\FEATURE1.BIN": {
+    "path": "MAP1\\FEATURE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\FEATURE2.BIN": {
+    "path": "MAP1\\FEATURE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\HILL1.BIN": {
+    "path": "MAP1\\HILL1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\HILL2.BIN": {
+    "path": "MAP1\\HILL2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\HILL3.BIN": {
+    "path": "MAP1\\HILL3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 80 00 00 00 00 00 00 00 00 00 00 00 80 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\HILL4.BIN": {
+    "path": "MAP1\\HILL4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 80 00 00 00 00 00 00 00 00 00 00 00 80 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\HILL5.BIN": {
+    "path": "MAP1\\HILL5.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\HILL6.BIN": {
+    "path": "MAP1\\HILL6.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\HILL7.BIN": {
+    "path": "MAP1\\HILL7.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 20 13 00 00 00 00 00 32 12 00 00 00 23 14 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\HILL8.BIN": {
+    "path": "MAP1\\HILL8.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 21 02 00 00 00 00 10 31 00 00 00 10 51 02 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\HILL9.BIN": {
+    "path": "MAP1\\HILL9.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 80 80 00 00 00 00 80 80 80 00 00 80 80 80 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\MASK.BIN": {
+    "path": "MAP1\\MASK.BIN",
+    "size": 32768,
+    "ext": ".BIN",
+    "header_hex": "08 20 18 8C 28 02 20 00 C0 10 02 01 18 86 10 03",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\OBLAYER.BIN": {
+    "path": "MAP1\\OBLAYER.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\OBSECS.BIN": {
+    "path": "MAP1\\OBSECS.BIN",
+    "size": 38549,
+    "ext": ".BIN",
+    "header_hex": "FF FF 40 00 18 1C 3A 00 16 1B 11 00 14 28 3A 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\RAIL.BIN": {
+    "path": "MAP1\\RAIL.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 11 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\RDINCLN.BIN": {
+    "path": "MAP1\\RDINCLN.BIN",
+    "size": 1290,
+    "ext": ".BIN",
+    "header_hex": "03 01 10 0F 01 03 01 10 09 03 10 01 1D 30 04 10",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\RIVERS.BIN": {
+    "path": "MAP1\\RIVERS.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0C",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\RLINCLN.BIN": {
+    "path": "MAP1\\RLINCLN.BIN",
+    "size": 620,
+    "ext": ".BIN",
+    "header_hex": "1D 01 20 19 01 1D 01 20 11 03 05 02 1C 20 04 05",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\ROAD.BIN": {
+    "path": "MAP1\\ROAD.BIN",
+    "size": 4096,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\SCATLYR.BIN": {
+    "path": "MAP1\\SCATLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\SCATLYR2.BIN": {
+    "path": "MAP1\\SCATLYR2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\SCENIC.BIN": {
+    "path": "MAP1\\SCENIC.BIN",
+    "size": 1470,
+    "ext": ".BIN",
+    "header_hex": "08 04 01 09 00 0A 00 0C 80 00 14 04 01 09 20 0E",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\SIMU1.DTA": {
+    "path": "MAP1\\SIMU1.DTA",
+    "size": 1116,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU1.MIS": {
+    "path": "MAP1\\SIMU1.MIS",
+    "size": 3592,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU10.DTA": {
+    "path": "MAP1\\SIMU10.DTA",
+    "size": 1248,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU10.MIS": {
+    "path": "MAP1\\SIMU10.MIS",
+    "size": 3117,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 54 57",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU11.DTA": {
+    "path": "MAP1\\SIMU11.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU11.MIS": {
+    "path": "MAP1\\SIMU11.MIS",
+    "size": 3531,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU12.DTA": {
+    "path": "MAP1\\SIMU12.DTA",
+    "size": 1116,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU12.MIS": {
+    "path": "MAP1\\SIMU12.MIS",
+    "size": 3353,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU13.DTA": {
+    "path": "MAP1\\SIMU13.DTA",
+    "size": 1248,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU13.MIS": {
+    "path": "MAP1\\SIMU13.MIS",
+    "size": 3269,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU14.DTA": {
+    "path": "MAP1\\SIMU14.DTA",
+    "size": 1380,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU14.MIS": {
+    "path": "MAP1\\SIMU14.MIS",
+    "size": 3092,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU15.DTA": {
+    "path": "MAP1\\SIMU15.DTA",
+    "size": 10396,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU15.MIS": {
+    "path": "MAP1\\SIMU15.MIS",
+    "size": 3227,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU16.DTA": {
+    "path": "MAP1\\SIMU16.DTA",
+    "size": 6420,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU16.MIS": {
+    "path": "MAP1\\SIMU16.MIS",
+    "size": 2753,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU17.DTA": {
+    "path": "MAP1\\SIMU17.DTA",
+    "size": 1248,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU17.MIS": {
+    "path": "MAP1\\SIMU17.MIS",
+    "size": 3413,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU18.DTA": {
+    "path": "MAP1\\SIMU18.DTA",
+    "size": 1380,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU18.MIS": {
+    "path": "MAP1\\SIMU18.MIS",
+    "size": 2637,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU19.DTA": {
+    "path": "MAP1\\SIMU19.DTA",
+    "size": 192,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU19.MIS": {
+    "path": "MAP1\\SIMU19.MIS",
+    "size": 1227,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU2.DTA": {
+    "path": "MAP1\\SIMU2.DTA",
+    "size": 1776,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU2.MIS": {
+    "path": "MAP1\\SIMU2.MIS",
+    "size": 2894,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU20.DTA": {
+    "path": "MAP1\\SIMU20.DTA",
+    "size": 192,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU20.MIS": {
+    "path": "MAP1\\SIMU20.MIS",
+    "size": 1209,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU3.DTA": {
+    "path": "MAP1\\SIMU3.DTA",
+    "size": 720,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU3.MIS": {
+    "path": "MAP1\\SIMU3.MIS",
+    "size": 2796,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4C 61",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU4.DTA": {
+    "path": "MAP1\\SIMU4.DTA",
+    "size": 720,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU4.MIS": {
+    "path": "MAP1\\SIMU4.MIS",
+    "size": 2381,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 43 72",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU5.DTA": {
+    "path": "MAP1\\SIMU5.DTA",
+    "size": 944,
+    "ext": ".DTA",
+    "header_hex": "54 41 53 4B 01 00 00 00 50 4C 41 4E 00 00 00 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU5.MIS": {
+    "path": "MAP1\\SIMU5.MIS",
+    "size": 3487,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4E 61",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU6.DTA": {
+    "path": "MAP1\\SIMU6.DTA",
+    "size": 1116,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU6.MIS": {
+    "path": "MAP1\\SIMU6.MIS",
+    "size": 3040,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 69",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU7.DTA": {
+    "path": "MAP1\\SIMU7.DTA",
+    "size": 1644,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU7.MIS": {
+    "path": "MAP1\\SIMU7.MIS",
+    "size": 2836,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 54 57",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU8.DTA": {
+    "path": "MAP1\\SIMU8.DTA",
+    "size": 1380,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU8.MIS": {
+    "path": "MAP1\\SIMU8.MIS",
+    "size": 2878,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 54 57",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU9.DTA": {
+    "path": "MAP1\\SIMU9.DTA",
+    "size": 1380,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SIMU9.MIS": {
+    "path": "MAP1\\SIMU9.MIS",
+    "size": 2947,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 54 57",
+    "format": "Executable / Other"
+  },
+  "MAP1\\SPECLYR.BIN": {
+    "path": "MAP1\\SPECLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\SUPPLY.BIN": {
+    "path": "MAP1\\SUPPLY.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 09 18 18 09 16 07 07 00 04 13 04 01 01 0F",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\TRAN1.DTA": {
+    "path": "MAP1\\TRAN1.DTA",
+    "size": 1776,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN1.MIS": {
+    "path": "MAP1\\TRAN1.MIS",
+    "size": 2009,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN10.DTA": {
+    "path": "MAP1\\TRAN10.DTA",
+    "size": 1248,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN10.MIS": {
+    "path": "MAP1\\TRAN10.MIS",
+    "size": 2311,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 54 57",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN2.DTA": {
+    "path": "MAP1\\TRAN2.DTA",
+    "size": 944,
+    "ext": ".DTA",
+    "header_hex": "54 41 53 4B 01 00 00 00 50 4C 41 4E 00 00 00 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN2.MIS": {
+    "path": "MAP1\\TRAN2.MIS",
+    "size": 1510,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4E 61",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN3.DTA": {
+    "path": "MAP1\\TRAN3.DTA",
+    "size": 2040,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN3.MIS": {
+    "path": "MAP1\\TRAN3.MIS",
+    "size": 2640,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 41 69",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN4.DTA": {
+    "path": "MAP1\\TRAN4.DTA",
+    "size": 1116,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN4.MIS": {
+    "path": "MAP1\\TRAN4.MIS",
+    "size": 1995,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN5.DTA": {
+    "path": "MAP1\\TRAN5.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN5.MIS": {
+    "path": "MAP1\\TRAN5.MIS",
+    "size": 1987,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN6.DTA": {
+    "path": "MAP1\\TRAN6.DTA",
+    "size": 6420,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN6.MIS": {
+    "path": "MAP1\\TRAN6.MIS",
+    "size": 2445,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN7.DTA": {
+    "path": "MAP1\\TRAN7.DTA",
+    "size": 9604,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN7.MIS": {
+    "path": "MAP1\\TRAN7.MIS",
+    "size": 2610,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN8.DTA": {
+    "path": "MAP1\\TRAN8.DTA",
+    "size": 1116,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN8.MIS": {
+    "path": "MAP1\\TRAN8.MIS",
+    "size": 3246,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4F 43",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN9.DTA": {
+    "path": "MAP1\\TRAN9.DTA",
+    "size": 1248,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TRAN9.MIS": {
+    "path": "MAP1\\TRAN9.MIS",
+    "size": 3092,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 54 57",
+    "format": "Executable / Other"
+  },
+  "MAP1\\TREE1.BIN": {
+    "path": "MAP1\\TREE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "FF 37 F8 FF FF FF FF 77 A8 BF FF FF AB 37 F8 FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\TREE2.BIN": {
+    "path": "MAP1\\TREE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "FF F6 9D FF FF FF FF FE DD 77 FF FF FD 76 DD FE",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\TREE3.BIN": {
+    "path": "MAP1\\TREE3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "FF C5 46 FB FF FF FF EF 42 D8 FF FF DB C0 46 FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP1\\TREE4.BIN": {
+    "path": "MAP1\\TREE4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "FF 0E B9 FF FF FF FF FE B9 8F FF FF F9 0E B9 FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\CAMP1.MIS": {
+    "path": "MAP2\\CAMP1.MIS",
+    "size": 3397,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 4C 65 76 65 6C 20 31 20",
+    "format": "Executable / Other"
+  },
+  "MAP2\\CAMP5.MIS": {
+    "path": "MAP2\\CAMP5.MIS",
+    "size": 3155,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 4C 65 76 65 6C 20 32 20",
+    "format": "Executable / Other"
+  },
+  "MAP2\\CLOUD1.BIN": {
+    "path": "MAP2\\CLOUD1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\CLOUD2.BIN": {
+    "path": "MAP2\\CLOUD2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\COMM1.MIS": {
+    "path": "MAP2\\COMM1.MIS",
+    "size": 2545,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 53 74 61 6E 64 66 61 73",
+    "format": "Executable / Other"
+  },
+  "MAP2\\COMM2.MIS": {
+    "path": "MAP2\\COMM2.MIS",
+    "size": 1967,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 52 65 74 72 69 62 75 74",
+    "format": "Executable / Other"
+  },
+  "MAP2\\COMM3.MIS": {
+    "path": "MAP2\\COMM3.MIS",
+    "size": 2031,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 52 65 73 74 6F 72 61 74",
+    "format": "Executable / Other"
+  },
+  "MAP2\\EWR00.BIN": {
+    "path": "MAP2\\EWR00.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR01.BIN": {
+    "path": "MAP2\\EWR01.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR02.BIN": {
+    "path": "MAP2\\EWR02.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR03.BIN": {
+    "path": "MAP2\\EWR03.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR04.BIN": {
+    "path": "MAP2\\EWR04.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR05.BIN": {
+    "path": "MAP2\\EWR05.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR06.BIN": {
+    "path": "MAP2\\EWR06.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR07.BIN": {
+    "path": "MAP2\\EWR07.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR08.BIN": {
+    "path": "MAP2\\EWR08.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "03 04 03 02 05 05 05 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR09.BIN": {
+    "path": "MAP2\\EWR09.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 04",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR10.BIN": {
+    "path": "MAP2\\EWR10.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 02 01 01 01 03 03 05 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR11.BIN": {
+    "path": "MAP2\\EWR11.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR12.BIN": {
+    "path": "MAP2\\EWR12.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR13.BIN": {
+    "path": "MAP2\\EWR13.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR14.BIN": {
+    "path": "MAP2\\EWR14.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\EWR15.BIN": {
+    "path": "MAP2\\EWR15.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\FEATURE1.BIN": {
+    "path": "MAP2\\FEATURE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\FEATURE2.BIN": {
+    "path": "MAP2\\FEATURE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "2A 00 36 00 00 00 35 26 31 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\HILL1.BIN": {
+    "path": "MAP2\\HILL1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\HILL2.BIN": {
+    "path": "MAP2\\HILL2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\HILL3.BIN": {
+    "path": "MAP2\\HILL3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\HILL4.BIN": {
+    "path": "MAP2\\HILL4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 80 00 00 00 80 00 00 00 00 00 00 00 00 80 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\HILL5.BIN": {
+    "path": "MAP2\\HILL5.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\HILL6.BIN": {
+    "path": "MAP2\\HILL6.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\HILL7.BIN": {
+    "path": "MAP2\\HILL7.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 20 00 00 10 21 00 00 00 00 00 00 00 10 31 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\HILL8.BIN": {
+    "path": "MAP2\\HILL8.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 01 00 00 42 01 00 00 00 00 00 00 00 32 02 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\HILL9.BIN": {
+    "path": "MAP2\\HILL9.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 80 00 00 80 80 00 00 00 00 00 00 00 80 80 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\MASK.BIN": {
+    "path": "MAP2\\MASK.BIN",
+    "size": 32768,
+    "ext": ".BIN",
+    "header_hex": "08 00 18 0C 08 02 00 00 00 10 02 01 00 87 00 03",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\MISS1.DTA": {
+    "path": "MAP2\\MISS1.DTA",
+    "size": 1908,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS1.MIS": {
+    "path": "MAP2\\MISS1.MIS",
+    "size": 2742,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4D 69",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS10.DTA": {
+    "path": "MAP2\\MISS10.DTA",
+    "size": 1908,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS10.MIS": {
+    "path": "MAP2\\MISS10.MIS",
+    "size": 2432,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 43 6F",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS11.DTA": {
+    "path": "MAP2\\MISS11.DTA",
+    "size": 11188,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS11.MIS": {
+    "path": "MAP2\\MISS11.MIS",
+    "size": 2890,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 41 69",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS12.DTA": {
+    "path": "MAP2\\MISS12.DTA",
+    "size": 2040,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS12.MIS": {
+    "path": "MAP2\\MISS12.MIS",
+    "size": 2876,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 43 6F",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS13.DTA": {
+    "path": "MAP2\\MISS13.DTA",
+    "size": 13052,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS13.MIS": {
+    "path": "MAP2\\MISS13.MIS",
+    "size": 2202,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4D 75",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS14.DTA": {
+    "path": "MAP2\\MISS14.DTA",
+    "size": 7476,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS14.MIS": {
+    "path": "MAP2\\MISS14.MIS",
+    "size": 2015,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 50 4F",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS15.DTA": {
+    "path": "MAP2\\MISS15.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS15.MIS": {
+    "path": "MAP2\\MISS15.MIS",
+    "size": 2322,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 43 41",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS16.DTA": {
+    "path": "MAP2\\MISS16.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS16.MIS": {
+    "path": "MAP2\\MISS16.MIS",
+    "size": 2551,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 44 65",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS17.DTA": {
+    "path": "MAP2\\MISS17.DTA",
+    "size": 10536,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS17.MIS": {
+    "path": "MAP2\\MISS17.MIS",
+    "size": 2584,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 4E 69",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS18.DTA": {
+    "path": "MAP2\\MISS18.DTA",
+    "size": 12788,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 08 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS18.MIS": {
+    "path": "MAP2\\MISS18.MIS",
+    "size": 2663,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 53 74",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS19.DTA": {
+    "path": "MAP2\\MISS19.DTA",
+    "size": 152,
+    "ext": ".DTA",
+    "header_hex": "54 41 53 4B 01 00 00 00 50 4C 41 4E 00 00 00 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS19.MIS": {
+    "path": "MAP2\\MISS19.MIS",
+    "size": 1247,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS2.DTA": {
+    "path": "MAP2\\MISS2.DTA",
+    "size": 1644,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS2.MIS": {
+    "path": "MAP2\\MISS2.MIS",
+    "size": 2361,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 57 65",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS20.DTA": {
+    "path": "MAP2\\MISS20.DTA",
+    "size": 192,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS20.MIS": {
+    "path": "MAP2\\MISS20.MIS",
+    "size": 1236,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS3.DTA": {
+    "path": "MAP2\\MISS3.DTA",
+    "size": 7476,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS3.MIS": {
+    "path": "MAP2\\MISS3.MIS",
+    "size": 2794,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 52 75",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS4.DTA": {
+    "path": "MAP2\\MISS4.DTA",
+    "size": 6420,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS4.MIS": {
+    "path": "MAP2\\MISS4.MIS",
+    "size": 2460,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 50 6F",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS5.DTA": {
+    "path": "MAP2\\MISS5.DTA",
+    "size": 5628,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS5.MIS": {
+    "path": "MAP2\\MISS5.MIS",
+    "size": 2065,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 75",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS6.DTA": {
+    "path": "MAP2\\MISS6.DTA",
+    "size": 5364,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS6.MIS": {
+    "path": "MAP2\\MISS6.MIS",
+    "size": 2308,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 45 6E",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS7.DTA": {
+    "path": "MAP2\\MISS7.DTA",
+    "size": 1512,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS7.MIS": {
+    "path": "MAP2\\MISS7.MIS",
+    "size": 2614,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 42 61",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS8.DTA": {
+    "path": "MAP2\\MISS8.DTA",
+    "size": 2040,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS8.MIS": {
+    "path": "MAP2\\MISS8.MIS",
+    "size": 2502,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4C 6F",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS9.DTA": {
+    "path": "MAP2\\MISS9.DTA",
+    "size": 4292,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP2\\MISS9.MIS": {
+    "path": "MAP2\\MISS9.MIS",
+    "size": 2245,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 45 57",
+    "format": "Executable / Other"
+  },
+  "MAP2\\OBLAYER.BIN": {
+    "path": "MAP2\\OBLAYER.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 0E 00 00 00 00 00 9A 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\OBSECS.BIN": {
+    "path": "MAP2\\OBSECS.BIN",
+    "size": 38905,
+    "ext": ".BIN",
+    "header_hex": "FF FF 4B 00 20 10 4B 00 20 14 1E 00 20 13 1F 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\RAIL.BIN": {
+    "path": "MAP2\\RAIL.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 11 00 00 00 00 00 09 00 09 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\RDINCLN.BIN": {
+    "path": "MAP2\\RDINCLN.BIN",
+    "size": 1850,
+    "ext": ".BIN",
+    "header_hex": "09 00 10 17 03 09 00 10 1E 01 09 00 23 30 02 09",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\RIVERS.BIN": {
+    "path": "MAP2\\RIVERS.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 12 00 00 00 00 32 1D 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\RLINCLN.BIN": {
+    "path": "MAP2\\RLINCLN.BIN",
+    "size": 1340,
+    "ext": ".BIN",
+    "header_hex": "03 00 20 2B 01 03 00 20 23 03 1A 00 20 38 01 1A",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\ROAD.BIN": {
+    "path": "MAP2\\ROAD.BIN",
+    "size": 4096,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 11 00 00 00 00 00 15 00 11 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\SCATLYR.BIN": {
+    "path": "MAP2\\SCATLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\SCATLYR2.BIN": {
+    "path": "MAP2\\SCATLYR2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\SCENIC.BIN": {
+    "path": "MAP2\\SCENIC.BIN",
+    "size": 2110,
+    "ext": ".BIN",
+    "header_hex": "1D 04 03 09 00 02 50 03 00 01 20 04 03 09 10 03",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\SPECLYR.BIN": {
+    "path": "MAP2\\SPECLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\SUPPLY.BIN": {
+    "path": "MAP2\\SUPPLY.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 0E 1D 1E 0F 0F 0E 0E 0D 1B 18 18 07 07 05 05",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\TREE1.BIN": {
+    "path": "MAP2\\TREE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "5D 37 FB FF A8 37 DF 77 F7 FF FF FF FF 37 F8 FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\TREE2.BIN": {
+    "path": "MAP2\\TREE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "76 F6 F9 FF DD 76 7F BE EE FF FF FF FF F6 DD FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\TREE3.BIN": {
+    "path": "MAP2\\TREE3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "FF CD B7 FF 4B C8 FD AF FD FF F7 FF FF C5 46 FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP2\\TREE4.BIN": {
+    "path": "MAP2\\TREE4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "DF 1F F9 FF B9 0F 5F CB 57 BF FD BF FF 0E B9 FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\CAMP1.MIS": {
+    "path": "MAP3\\CAMP1.MIS",
+    "size": 2298,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 4C 65 76 65 6C 20 31 20",
+    "format": "Executable / Other"
+  },
+  "MAP3\\CAMP5.MIS": {
+    "path": "MAP3\\CAMP5.MIS",
+    "size": 1681,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 4C 65 76 65 6C 20 32 20",
+    "format": "Executable / Other"
+  },
+  "MAP3\\CLOUD1.BIN": {
+    "path": "MAP3\\CLOUD1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\CLOUD2.BIN": {
+    "path": "MAP3\\CLOUD2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\COMM1.MIS": {
+    "path": "MAP3\\COMM1.MIS",
+    "size": 2545,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 53 74 61 6E 64 66 61 73",
+    "format": "Executable / Other"
+  },
+  "MAP3\\COMM2.MIS": {
+    "path": "MAP3\\COMM2.MIS",
+    "size": 1967,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 52 65 74 72 69 62 75 74",
+    "format": "Executable / Other"
+  },
+  "MAP3\\COMM3.MIS": {
+    "path": "MAP3\\COMM3.MIS",
+    "size": 2031,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 52 65 73 74 6F 72 61 74",
+    "format": "Executable / Other"
+  },
+  "MAP3\\EWR00.BIN": {
+    "path": "MAP3\\EWR00.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR01.BIN": {
+    "path": "MAP3\\EWR01.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR02.BIN": {
+    "path": "MAP3\\EWR02.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR03.BIN": {
+    "path": "MAP3\\EWR03.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR04.BIN": {
+    "path": "MAP3\\EWR04.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR05.BIN": {
+    "path": "MAP3\\EWR05.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR06.BIN": {
+    "path": "MAP3\\EWR06.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR07.BIN": {
+    "path": "MAP3\\EWR07.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR08.BIN": {
+    "path": "MAP3\\EWR08.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR09.BIN": {
+    "path": "MAP3\\EWR09.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR10.BIN": {
+    "path": "MAP3\\EWR10.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR11.BIN": {
+    "path": "MAP3\\EWR11.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR12.BIN": {
+    "path": "MAP3\\EWR12.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR13.BIN": {
+    "path": "MAP3\\EWR13.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR14.BIN": {
+    "path": "MAP3\\EWR14.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\EWR15.BIN": {
+    "path": "MAP3\\EWR15.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\FEATURE1.BIN": {
+    "path": "MAP3\\FEATURE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\FEATURE2.BIN": {
+    "path": "MAP3\\FEATURE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "24 00 00 00 00 25 21 00 00 00 00 00 2A 24 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\HILL1.BIN": {
+    "path": "MAP3\\HILL1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\HILL2.BIN": {
+    "path": "MAP3\\HILL2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\HILL3.BIN": {
+    "path": "MAP3\\HILL3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 80 00 00 00 00 80 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\HILL4.BIN": {
+    "path": "MAP3\\HILL4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 80 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\HILL5.BIN": {
+    "path": "MAP3\\HILL5.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\HILL6.BIN": {
+    "path": "MAP3\\HILL6.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\HILL7.BIN": {
+    "path": "MAP3\\HILL7.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 53 02 00 00 00 20 01 20 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\HILL8.BIN": {
+    "path": "MAP3\\HILL8.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 40 41 00 00 00 00 31 00 01 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\HILL9.BIN": {
+    "path": "MAP3\\HILL9.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 80 80 80 00 00 00 80 80 80 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\MASK.BIN": {
+    "path": "MAP3\\MASK.BIN",
+    "size": 32768,
+    "ext": ".BIN",
+    "header_hex": "08 20 18 80 28 02 20 00 C0 10 00 01 00 86 00 03",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\MISS1.DTA": {
+    "path": "MAP3\\MISS1.DTA",
+    "size": 1644,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS1.MIS": {
+    "path": "MAP3\\MISS1.MIS",
+    "size": 3023,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 44 65",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS10.DTA": {
+    "path": "MAP3\\MISS10.DTA",
+    "size": 7476,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS10.MIS": {
+    "path": "MAP3\\MISS10.MIS",
+    "size": 2746,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 50 4F",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS11.DTA": {
+    "path": "MAP3\\MISS11.DTA",
+    "size": 7476,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS11.MIS": {
+    "path": "MAP3\\MISS11.MIS",
+    "size": 2852,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 50 6F",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS12.DTA": {
+    "path": "MAP3\\MISS12.DTA",
+    "size": 1644,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS12.MIS": {
+    "path": "MAP3\\MISS12.MIS",
+    "size": 2998,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 63",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS13.DTA": {
+    "path": "MAP3\\MISS13.DTA",
+    "size": 4028,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS13.MIS": {
+    "path": "MAP3\\MISS13.MIS",
+    "size": 2957,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 54 56",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS14.DTA": {
+    "path": "MAP3\\MISS14.DTA",
+    "size": 4028,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS14.MIS": {
+    "path": "MAP3\\MISS14.MIS",
+    "size": 2695,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 44 65",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS15.DTA": {
+    "path": "MAP3\\MISS15.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS15.MIS": {
+    "path": "MAP3\\MISS15.MIS",
+    "size": 2405,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 43 41",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS16.DTA": {
+    "path": "MAP3\\MISS16.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS16.MIS": {
+    "path": "MAP3\\MISS16.MIS",
+    "size": 2079,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 43 41",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS17.DTA": {
+    "path": "MAP3\\MISS17.DTA",
+    "size": 8548,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 08 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS17.MIS": {
+    "path": "MAP3\\MISS17.MIS",
+    "size": 2953,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 43 6F",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS18.DTA": {
+    "path": "MAP3\\MISS18.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS18.MIS": {
+    "path": "MAP3\\MISS18.MIS",
+    "size": 2926,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 53 77",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS19.DTA": {
+    "path": "MAP3\\MISS19.DTA",
+    "size": 192,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS19.MIS": {
+    "path": "MAP3\\MISS19.MIS",
+    "size": 1245,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS2.DTA": {
+    "path": "MAP3\\MISS2.DTA",
+    "size": 11188,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS2.MIS": {
+    "path": "MAP3\\MISS2.MIS",
+    "size": 2899,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 43 6F",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS20.DTA": {
+    "path": "MAP3\\MISS20.DTA",
+    "size": 192,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS20.MIS": {
+    "path": "MAP3\\MISS20.MIS",
+    "size": 1236,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS3.DTA": {
+    "path": "MAP3\\MISS3.DTA",
+    "size": 3772,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS3.MIS": {
+    "path": "MAP3\\MISS3.MIS",
+    "size": 2564,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 45 61",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS4.DTA": {
+    "path": "MAP3\\MISS4.DTA",
+    "size": 5364,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS4.MIS": {
+    "path": "MAP3\\MISS4.MIS",
+    "size": 2161,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 43 6F",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS5.DTA": {
+    "path": "MAP3\\MISS5.DTA",
+    "size": 2708,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS5.MIS": {
+    "path": "MAP3\\MISS5.MIS",
+    "size": 2749,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 42 61",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS6.DTA": {
+    "path": "MAP3\\MISS6.DTA",
+    "size": 6948,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS6.MIS": {
+    "path": "MAP3\\MISS6.MIS",
+    "size": 3291,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4D 69",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS7.DTA": {
+    "path": "MAP3\\MISS7.DTA",
+    "size": 8004,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS7.MIS": {
+    "path": "MAP3\\MISS7.MIS",
+    "size": 1802,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 75",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS8.DTA": {
+    "path": "MAP3\\MISS8.DTA",
+    "size": 10396,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS8.MIS": {
+    "path": "MAP3\\MISS8.MIS",
+    "size": 2511,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4D 65",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS9.DTA": {
+    "path": "MAP3\\MISS9.DTA",
+    "size": 3904,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP3\\MISS9.MIS": {
+    "path": "MAP3\\MISS9.MIS",
+    "size": 2978,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 45 6E",
+    "format": "Executable / Other"
+  },
+  "MAP3\\OBLAYER.BIN": {
+    "path": "MAP3\\OBLAYER.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 05 00 00 00 00 00 12 00 00 00 14 15",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\OBSECS.BIN": {
+    "path": "MAP3\\OBSECS.BIN",
+    "size": 32133,
+    "ext": ".BIN",
+    "header_hex": "FF FF 12 00 10 23 12 00 11 20 12 00 12 22 12 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\RAIL.BIN": {
+    "path": "MAP3\\RAIL.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 11 00 00 00 00 00 88 00 00 00 24 49",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\RDINCLN.BIN": {
+    "path": "MAP3\\RDINCLN.BIN",
+    "size": 2010,
+    "ext": ".BIN",
+    "header_hex": "0A 00 33 10 02 0A 00 2D 10 04 0F 00 10 23 01 0F",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\RIVERS.BIN": {
+    "path": "MAP3\\RIVERS.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 15 0E",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\RLINCLN.BIN": {
+    "path": "MAP3\\RLINCLN.BIN",
+    "size": 1010,
+    "ext": ".BIN",
+    "header_hex": "04 00 20 24 01 04 00 20 1C 03 0E 00 37 20 02 0E",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\ROAD.BIN": {
+    "path": "MAP3\\ROAD.BIN",
+    "size": 4096,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 48 29 00 00 00 88 24 00 00 00 00 00 11",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\SCATLYR.BIN": {
+    "path": "MAP3\\SCATLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\SCATLYR2.BIN": {
+    "path": "MAP3\\SCATLYR2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\SCENIC.BIN": {
+    "path": "MAP3\\SCENIC.BIN",
+    "size": 1750,
+    "ext": ".BIN",
+    "header_hex": "0C 04 04 06 C0 09 00 06 80 00 0C 04 04 06 80 0B",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\SPECLYR.BIN": {
+    "path": "MAP3\\SPECLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\SUPPLY.BIN": {
+    "path": "MAP3\\SUPPLY.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 1C 1C 0D 0D 0F 1E 0F 1B 1B 0C 0B 19 18",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\TREE1.BIN": {
+    "path": "MAP3\\TREE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "FF 77 A8 BF FF FF FF 37 EC 37 FF FF 5D BF FE FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\TREE2.BIN": {
+    "path": "MAP3\\TREE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "F7 FE DD 77 FD FE F5 F6 FF F6 FD FF 76 BE DB FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\TREE3.BIN": {
+    "path": "MAP3\\TREE3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "BE EF 42 D8 DF FE CB C5 56 CD D7 FF FF FA EF FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP3\\TREE4.BIN": {
+    "path": "MAP3\\TREE4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "1B FE B9 B7 FF D9 5D 0E FD 1F FD FF DF B5 BB BF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\CAMP1.MIS": {
+    "path": "MAP4\\CAMP1.MIS",
+    "size": 2631,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 4C 65 76 65 6C 20 31 20",
+    "format": "Executable / Other"
+  },
+  "MAP4\\CAMP5.MIS": {
+    "path": "MAP4\\CAMP5.MIS",
+    "size": 2535,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 4C 65 76 65 6C 20 32 20",
+    "format": "Executable / Other"
+  },
+  "MAP4\\CLOUD1.BIN": {
+    "path": "MAP4\\CLOUD1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 15 10 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\CLOUD2.BIN": {
+    "path": "MAP4\\CLOUD2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\COMM1.MIS": {
+    "path": "MAP4\\COMM1.MIS",
+    "size": 2545,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 53 74 61 6E 64 66 61 73",
+    "format": "Executable / Other"
+  },
+  "MAP4\\COMM2.MIS": {
+    "path": "MAP4\\COMM2.MIS",
+    "size": 1967,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 52 65 74 72 69 62 75 74",
+    "format": "Executable / Other"
+  },
+  "MAP4\\COMM3.MIS": {
+    "path": "MAP4\\COMM3.MIS",
+    "size": 2031,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 52 65 73 74 6F 72 61 74",
+    "format": "Executable / Other"
+  },
+  "MAP4\\EWR00.BIN": {
+    "path": "MAP4\\EWR00.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR01.BIN": {
+    "path": "MAP4\\EWR01.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR02.BIN": {
+    "path": "MAP4\\EWR02.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR03.BIN": {
+    "path": "MAP4\\EWR03.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR04.BIN": {
+    "path": "MAP4\\EWR04.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR05.BIN": {
+    "path": "MAP4\\EWR05.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR06.BIN": {
+    "path": "MAP4\\EWR06.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR07.BIN": {
+    "path": "MAP4\\EWR07.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR08.BIN": {
+    "path": "MAP4\\EWR08.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR09.BIN": {
+    "path": "MAP4\\EWR09.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR10.BIN": {
+    "path": "MAP4\\EWR10.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR11.BIN": {
+    "path": "MAP4\\EWR11.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR12.BIN": {
+    "path": "MAP4\\EWR12.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR13.BIN": {
+    "path": "MAP4\\EWR13.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR14.BIN": {
+    "path": "MAP4\\EWR14.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\EWR15.BIN": {
+    "path": "MAP4\\EWR15.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\FEATURE1.BIN": {
+    "path": "MAP4\\FEATURE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\FEATURE2.BIN": {
+    "path": "MAP4\\FEATURE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "25 27 26 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\HILL1.BIN": {
+    "path": "MAP4\\HILL1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\HILL2.BIN": {
+    "path": "MAP4\\HILL2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\HILL3.BIN": {
+    "path": "MAP4\\HILL3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\HILL4.BIN": {
+    "path": "MAP4\\HILL4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\HILL5.BIN": {
+    "path": "MAP4\\HILL5.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\HILL6.BIN": {
+    "path": "MAP4\\HILL6.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\HILL7.BIN": {
+    "path": "MAP4\\HILL7.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 65 61 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\HILL8.BIN": {
+    "path": "MAP4\\HILL8.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 40 64 04 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\HILL9.BIN": {
+    "path": "MAP4\\HILL9.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 80 80 80 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\MASK.BIN": {
+    "path": "MAP4\\MASK.BIN",
+    "size": 32768,
+    "ext": ".BIN",
+    "header_hex": "00 20 00 8C 20 02 20 00 C0 10 02 00 10 86 10 03",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\MISS1.DTA": {
+    "path": "MAP4\\MISS1.DTA",
+    "size": 14372,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS1.MIS": {
+    "path": "MAP4\\MISS1.MIS",
+    "size": 1982,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 41 69",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS10.DTA": {
+    "path": "MAP4\\MISS10.DTA",
+    "size": 3640,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS10.MIS": {
+    "path": "MAP4\\MISS10.MIS",
+    "size": 2852,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 6F",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS11.DTA": {
+    "path": "MAP4\\MISS11.DTA",
+    "size": 11204,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS11.MIS": {
+    "path": "MAP4\\MISS11.MIS",
+    "size": 2691,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 50 4F",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS12.DTA": {
+    "path": "MAP4\\MISS12.DTA",
+    "size": 11204,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS12.MIS": {
+    "path": "MAP4\\MISS12.MIS",
+    "size": 2900,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 65",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS13.DTA": {
+    "path": "MAP4\\MISS13.DTA",
+    "size": 1776,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS13.MIS": {
+    "path": "MAP4\\MISS13.MIS",
+    "size": 2713,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 65",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS14.DTA": {
+    "path": "MAP4\\MISS14.DTA",
+    "size": 8020,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS14.MIS": {
+    "path": "MAP4\\MISS14.MIS",
+    "size": 2687,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 74",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS15.DTA": {
+    "path": "MAP4\\MISS15.DTA",
+    "size": 5100,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 08 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS15.MIS": {
+    "path": "MAP4\\MISS15.MIS",
+    "size": 2776,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 53 74",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS16.DTA": {
+    "path": "MAP4\\MISS16.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS16.MIS": {
+    "path": "MAP4\\MISS16.MIS",
+    "size": 2782,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 53 63",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS17.DTA": {
+    "path": "MAP4\\MISS17.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS17.MIS": {
+    "path": "MAP4\\MISS17.MIS",
+    "size": 3159,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 44 65",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS18.DTA": {
+    "path": "MAP4\\MISS18.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS18.MIS": {
+    "path": "MAP4\\MISS18.MIS",
+    "size": 2847,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 48 69",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS19.DTA": {
+    "path": "MAP4\\MISS19.DTA",
+    "size": 152,
+    "ext": ".DTA",
+    "header_hex": "54 41 53 4B 01 00 00 00 50 4C 41 4E 00 00 00 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS19.MIS": {
+    "path": "MAP4\\MISS19.MIS",
+    "size": 1248,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS2.DTA": {
+    "path": "MAP4\\MISS2.DTA",
+    "size": 3508,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS2.MIS": {
+    "path": "MAP4\\MISS2.MIS",
+    "size": 3080,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 6F",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS20.DTA": {
+    "path": "MAP4\\MISS20.DTA",
+    "size": 192,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS20.MIS": {
+    "path": "MAP4\\MISS20.MIS",
+    "size": 1235,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS3.DTA": {
+    "path": "MAP4\\MISS3.DTA",
+    "size": 3508,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS3.MIS": {
+    "path": "MAP4\\MISS3.MIS",
+    "size": 2847,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 6F",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS4.DTA": {
+    "path": "MAP4\\MISS4.DTA",
+    "size": 10404,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS4.MIS": {
+    "path": "MAP4\\MISS4.MIS",
+    "size": 3318,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 41 57",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS5.DTA": {
+    "path": "MAP4\\MISS5.DTA",
+    "size": 13052,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS5.MIS": {
+    "path": "MAP4\\MISS5.MIS",
+    "size": 3148,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 74",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS6.DTA": {
+    "path": "MAP4\\MISS6.DTA",
+    "size": 6692,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS6.MIS": {
+    "path": "MAP4\\MISS6.MIS",
+    "size": 2758,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 6F",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS7.DTA": {
+    "path": "MAP4\\MISS7.DTA",
+    "size": 12732,
+    "ext": ".DTA",
+    "header_hex": "54 41 53 4B 06 00 00 00 50 4C 41 4E 00 00 00 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS7.MIS": {
+    "path": "MAP4\\MISS7.MIS",
+    "size": 3055,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 49 6E",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS8.DTA": {
+    "path": "MAP4\\MISS8.DTA",
+    "size": 1512,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS8.MIS": {
+    "path": "MAP4\\MISS8.MIS",
+    "size": 2324,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 6F",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS9.DTA": {
+    "path": "MAP4\\MISS9.DTA",
+    "size": 1472,
+    "ext": ".DTA",
+    "header_hex": "54 41 53 4B 01 00 00 00 50 4C 41 4E 00 00 00 00",
+    "format": "Executable / Other"
+  },
+  "MAP4\\MISS9.MIS": {
+    "path": "MAP4\\MISS9.MIS",
+    "size": 2280,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 6F",
+    "format": "Executable / Other"
+  },
+  "MAP4\\OBLAYER.BIN": {
+    "path": "MAP4\\OBLAYER.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 09 0A 00 00 00 00 00 ED 00 00 00 12 00 15",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\OBSECS.BIN": {
+    "path": "MAP4\\OBSECS.BIN",
+    "size": 32249,
+    "ext": ".BIN",
+    "header_hex": "FF FF 30 00 2F 21 31 00 31 20 30 00 11 1F 33 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\RAIL.BIN": {
+    "path": "MAP4\\RAIL.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 12 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\RDINCLN.BIN": {
+    "path": "MAP4\\RDINCLN.BIN",
+    "size": 1800,
+    "ext": ".BIN",
+    "header_hex": "02 00 30 39 01 02 00 30 33 03 03 00 18 10 02 03",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\RIVERS.BIN": {
+    "path": "MAP4\\RIVERS.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 0F 20 00 00 15 0E 00 00 00 00 00 09 1C 33",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\RLINCLN.BIN": {
+    "path": "MAP4\\RLINCLN.BIN",
+    "size": 970,
+    "ext": ".BIN",
+    "header_hex": "06 01 20 34 01 06 01 20 2C 03 1E 02 20 19 01 1E",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\ROAD.BIN": {
+    "path": "MAP4\\ROAD.BIN",
+    "size": 4096,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 12 00 00 12 00 00 00 C4 44 54",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\SCATLYR.BIN": {
+    "path": "MAP4\\SCATLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\SCATLYR2.BIN": {
+    "path": "MAP4\\SCATLYR2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\SCENIC.BIN": {
+    "path": "MAP4\\SCENIC.BIN",
+    "size": 2320,
+    "ext": ".BIN",
+    "header_hex": "19 04 05 1A 00 06 A0 01 00 01 0E 04 05 1A C0 FD",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\SPECLYR.BIN": {
+    "path": "MAP4\\SPECLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\SUPPLY.BIN": {
+    "path": "MAP4\\SUPPLY.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 02 11 12 04 12 03 00 00 00 00 06 15",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\TREE1.BIN": {
+    "path": "MAP4\\TREE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "F7 FF FB BF FF FF FF FF FF BF FF FF AB 33 F8 FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\TREE2.BIN": {
+    "path": "MAP4\\TREE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "EF BF 87 BF FF FF FB FF FF FF FF FF DD 76 DD FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\TREE3.BIN": {
+    "path": "MAP4\\TREE3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "ED F7 FF FB FF FF FF FF FF FF FF FF CB C0 46 FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP4\\TREE4.BIN": {
+    "path": "MAP4\\TREE4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "9B AB A3 FF FD FF AB FF FB FF FB FF E9 0E B9 FF",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\CAMP1.MIS": {
+    "path": "MAP5\\CAMP1.MIS",
+    "size": 2324,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 44 65 73 65 72 74 20 53",
+    "format": "Executable / Other"
+  },
+  "MAP5\\CAMP5.MIS": {
+    "path": "MAP5\\CAMP5.MIS",
+    "size": 2330,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 44 65 73 65 72 74 20 53",
+    "format": "Executable / Other"
+  },
+  "MAP5\\CLOUD1.BIN": {
+    "path": "MAP5\\CLOUD1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\CLOUD2.BIN": {
+    "path": "MAP5\\CLOUD2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\COMM1.MIS": {
+    "path": "MAP5\\COMM1.MIS",
+    "size": 2220,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 44 65 73 65 72 74 20 53",
+    "format": "Executable / Other"
+  },
+  "MAP5\\EWR00.BIN": {
+    "path": "MAP5\\EWR00.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR01.BIN": {
+    "path": "MAP5\\EWR01.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR02.BIN": {
+    "path": "MAP5\\EWR02.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR03.BIN": {
+    "path": "MAP5\\EWR03.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR04.BIN": {
+    "path": "MAP5\\EWR04.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR05.BIN": {
+    "path": "MAP5\\EWR05.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR06.BIN": {
+    "path": "MAP5\\EWR06.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR07.BIN": {
+    "path": "MAP5\\EWR07.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR08.BIN": {
+    "path": "MAP5\\EWR08.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR09.BIN": {
+    "path": "MAP5\\EWR09.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR10.BIN": {
+    "path": "MAP5\\EWR10.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR11.BIN": {
+    "path": "MAP5\\EWR11.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR12.BIN": {
+    "path": "MAP5\\EWR12.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR13.BIN": {
+    "path": "MAP5\\EWR13.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 08 08 01 01 01 05 07 05 04 03 03 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR14.BIN": {
+    "path": "MAP5\\EWR14.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\EWR15.BIN": {
+    "path": "MAP5\\EWR15.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 05 03 03 01 01",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\FEATURE1.BIN": {
+    "path": "MAP5\\FEATURE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "6A 8E 78 77 78 70 00 00 00 6B 88 7C 68 7C 8D 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\FEATURE2.BIN": {
+    "path": "MAP5\\FEATURE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "1E 24 09 0B 0A 0C 21 29 23 1D 0A 00 01 00 15 26",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\HILL1.BIN": {
+    "path": "MAP5\\HILL1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\HILL2.BIN": {
+    "path": "MAP5\\HILL2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\HILL3.BIN": {
+    "path": "MAP5\\HILL3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 80 00 00 00 00 00 00 80 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\HILL4.BIN": {
+    "path": "MAP5\\HILL4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\HILL5.BIN": {
+    "path": "MAP5\\HILL5.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\HILL6.BIN": {
+    "path": "MAP5\\HILL6.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\HILL7.BIN": {
+    "path": "MAP5\\HILL7.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 A1 10 04 00 00 00 00 20 51 02 12 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\HILL8.BIN": {
+    "path": "MAP5\\HILL8.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 20 07 52 00 00 00 00 00 21 12 30 12 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\HILL9.BIN": {
+    "path": "MAP5\\HILL9.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 80 80 80 80 00 00 00 00 80 80 80 80 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\MASK.BIN": {
+    "path": "MAP5\\MASK.BIN",
+    "size": 32768,
+    "ext": ".BIN",
+    "header_hex": "08 00 18 00 28 00 20 00 C0 10 02 00 08 80 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\MISS1.DTA": {
+    "path": "MAP5\\MISS1.DTA",
+    "size": 7756,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS1.MIS": {
+    "path": "MAP5\\MISS1.MIS",
+    "size": 2739,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 43 6F",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS10.DTA": {
+    "path": "MAP5\\MISS10.DTA",
+    "size": 6436,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS10.MIS": {
+    "path": "MAP5\\MISS10.MIS",
+    "size": 2019,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4D 69",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS11.DTA": {
+    "path": "MAP5\\MISS11.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS11.MIS": {
+    "path": "MAP5\\MISS11.MIS",
+    "size": 2414,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 48 75",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS12.DTA": {
+    "path": "MAP5\\MISS12.DTA",
+    "size": 2972,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS12.MIS": {
+    "path": "MAP5\\MISS12.MIS",
+    "size": 2000,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 42 72",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS13.DTA": {
+    "path": "MAP5\\MISS13.DTA",
+    "size": 6436,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS13.MIS": {
+    "path": "MAP5\\MISS13.MIS",
+    "size": 3220,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 41 69",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS14.DTA": {
+    "path": "MAP5\\MISS14.DTA",
+    "size": 7228,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS14.MIS": {
+    "path": "MAP5\\MISS14.MIS",
+    "size": 2098,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 42 6F",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS15.DTA": {
+    "path": "MAP5\\MISS15.DTA",
+    "size": 4836,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS15.MIS": {
+    "path": "MAP5\\MISS15.MIS",
+    "size": 2129,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 50 6F",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS16.DTA": {
+    "path": "MAP5\\MISS16.DTA",
+    "size": 984,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS16.MIS": {
+    "path": "MAP5\\MISS16.MIS",
+    "size": 2346,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 4C 47",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS17.DTA": {
+    "path": "MAP5\\MISS17.DTA",
+    "size": 8020,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS17.MIS": {
+    "path": "MAP5\\MISS17.MIS",
+    "size": 3182,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 41 69",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS18.DTA": {
+    "path": "MAP5\\MISS18.DTA",
+    "size": 2972,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS18.MIS": {
+    "path": "MAP5\\MISS18.MIS",
+    "size": 2969,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 48 65",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS19.DTA": {
+    "path": "MAP5\\MISS19.DTA",
+    "size": 192,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS19.MIS": {
+    "path": "MAP5\\MISS19.MIS",
+    "size": 1215,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS2.DTA": {
+    "path": "MAP5\\MISS2.DTA",
+    "size": 1512,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS2.MIS": {
+    "path": "MAP5\\MISS2.MIS",
+    "size": 3123,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 45 57",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS20.DTA": {
+    "path": "MAP5\\MISS20.DTA",
+    "size": 720,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 07 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS20.MIS": {
+    "path": "MAP5\\MISS20.MIS",
+    "size": 1212,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 46 72",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS3.DTA": {
+    "path": "MAP5\\MISS3.DTA",
+    "size": 7228,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS3.MIS": {
+    "path": "MAP5\\MISS3.MIS",
+    "size": 2802,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 43 68",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS4.DTA": {
+    "path": "MAP5\\MISS4.DTA",
+    "size": 1916,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 02 00 06 00 08 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS4.MIS": {
+    "path": "MAP5\\MISS4.MIS",
+    "size": 2676,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 41 44 56 20 2D 20 42 61",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS5.DTA": {
+    "path": "MAP5\\MISS5.DTA",
+    "size": 5892,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS5.MIS": {
+    "path": "MAP5\\MISS5.MIS",
+    "size": 2892,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 43 2D",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS6.DTA": {
+    "path": "MAP5\\MISS6.DTA",
+    "size": 9604,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 06 00 06 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS6.MIS": {
+    "path": "MAP5\\MISS6.MIS",
+    "size": 2759,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 41 69",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS7.DTA": {
+    "path": "MAP5\\MISS7.DTA",
+    "size": 6420,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 04 00 04 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS7.MIS": {
+    "path": "MAP5\\MISS7.MIS",
+    "size": 3200,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 74",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS8.DTA": {
+    "path": "MAP5\\MISS8.DTA",
+    "size": 1248,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 01 00 01 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS8.MIS": {
+    "path": "MAP5\\MISS8.MIS",
+    "size": 3197,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 53 63",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS9.DTA": {
+    "path": "MAP5\\MISS9.DTA",
+    "size": 2180,
+    "ext": ".DTA",
+    "header_hex": "54 4F 52 31 54 41 53 4B 01 00 00 00 02 00 02 00",
+    "format": "Executable / Other"
+  },
+  "MAP5\\MISS9.MIS": {
+    "path": "MAP5\\MISS9.MIS",
+    "size": 2476,
+    "ext": ".MIS",
+    "header_hex": "3A 54 69 74 6C 65 0D 0A 49 44 53 20 2D 20 44 69",
+    "format": "Executable / Other"
+  },
+  "MAP5\\OBLAYER.BIN": {
+    "path": "MAP5\\OBLAYER.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\OBSECS.BIN": {
+    "path": "MAP5\\OBSECS.BIN",
+    "size": 39453,
+    "ext": ".BIN",
+    "header_hex": "FF FF 03 00 1B 0D 04 00 1A 0D 05 00 1C 0D 03 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\RAIL.BIN": {
+    "path": "MAP5\\RAIL.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\RDINCLN.BIN": {
+    "path": "MAP5\\RDINCLN.BIN",
+    "size": 140,
+    "ext": ".BIN",
+    "header_hex": "17 03 23 30 02 17 03 1D 30 04 17 03 10 23 01 17",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\RIVERS.BIN": {
+    "path": "MAP5\\RIVERS.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\ROAD.BIN": {
+    "path": "MAP5\\ROAD.BIN",
+    "size": 4096,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 09 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\SCATLYR.BIN": {
+    "path": "MAP5\\SCATLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\SCATLYR2.BIN": {
+    "path": "MAP5\\SCATLYR2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\SCENIC.BIN": {
+    "path": "MAP5\\SCENIC.BIN",
+    "size": 1630,
+    "ext": ".BIN",
+    "header_hex": "11 04 05 12 50 FB 00 ED 80 00 11 04 05 12 B0 F8",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\SPECLYR.BIN": {
+    "path": "MAP5\\SPECLYR.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\SUPPLY.BIN": {
+    "path": "MAP5\\SUPPLY.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "00 00 00 00 07 0E 08 08 02 02 02 08 08 08 07 0D",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\TREE1.BIN": {
+    "path": "MAP5\\TREE1.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "2A 00 08 00 28 32 28 00 0A 33 28 00 08 00 0A 20",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\TREE2.BIN": {
+    "path": "MAP5\\TREE2.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "B0 00 00 00 90 02 B0 10 04 52 90 00 00 00 10 11",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\TREE3.BIN": {
+    "path": "MAP5\\TREE3.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "02 02 00 00 02 00 02 00 02 0A 02 00 00 00 02 02",
+    "format": "Binary Map / Elevation Data"
+  },
+  "MAP5\\TREE4.BIN": {
+    "path": "MAP5\\TREE4.BIN",
+    "size": 1024,
+    "ext": ".BIN",
+    "header_hex": "F8 00 00 00 00 00 08 00 00 7E 00 00 00 00 00 81",
+    "format": "Binary Map / Elevation Data"
+  }
+}

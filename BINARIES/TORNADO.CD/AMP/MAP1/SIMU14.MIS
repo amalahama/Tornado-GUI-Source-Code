@@ -1,0 +1,101 @@
+:Title
+IDS - OCU - Bad weather and fighters
+:FrenchTitle
+IDS - OCU - Combat par mauvais temps
+:GermanTitle
+IDS - OCU -Nebel und Kampfflugzeuge
+:SpanishTitle
+IDS - OCU - Tiempo malo y cazas 
+:ItalianTitle
+IDS - OCU - Brutto Tempo e Caccia
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Military buildings
+Weapons X@ 1000lb RET
+Take-off time@ 16:00
+Flight time@ 15 min
+Visibility@ Light fog
+This attack on a military installation takes place in
+light fog, which grounds SAMs but has no effect on
+AAA. On the way you will probably be jumped by an
+enemy fighter in transit to the CAP station south of
+the target. If this happens, try speeding up in order
+to lose him - you should be able to do this and still
+complete the mission.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ BÉtiments militaires
+Armes X@ 1000lb RET
+Heure de dÇcollage@ 16:00
+DurÇe de vol@ 15 min
+VisibilitÇ@ Brouillard lÇger
+Cette attaque d'une installation militaire se dÇroule 
+par temps de brouillard lÇger, ce qui rend les SAM 
+inopÇratifs mais n'a aucun effet sur les AAA. En 
+chemin vous serez certainement interceptÇ par un 
+avion de combat ennemi en route vers le poste CAP 
+au sud de la cible. Si cela vous arrive, essayez 
+d'accÇlÇrer pour le perdre. Vous devriez y arriver 
+et rÇussir Ö terminer la mission quand màme.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ MilitÑrgebÑude
+Waffen X@ 1000lb RET
+Startzeit@ 16:00
+Flugzeit@ 15 min
+Sicht@ Leichter Nebel
+Dieser Angriff auf eine MilitÑrinstallation findet in 
+leichtem Nebel statt, durch den die SAMs am Boden 
+festgehalten werden, der aber die AAA nicht 
+beeintrÑchtigt. Auf dem Weg dorthin werden Sie 
+wahrscheinlich von einen feindlichen Kampfflugzeug 
+Åberfallen, das auf dem Weg zur CAP Station sÅdlich 
+vom Ziel ist. Sollte dies geschehen, versuchen Sie 
+es durch Beschleunigen abzuschÅtteln.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo X@ Edificios militares
+Armas X@ 1000lb RET
+Hora de despegue@ 16:00
+Tiempo de vuelo@ 15 min
+Visibilidad@ Niebla ligera
+Este ataque sobre una instalaci¢n militar se realiza
+en condiciones de niebla ligera, se destruyen misiles
+SAM pero no tienen ning£n efecto sobre las defensas
+AA. En la ruta es probable que aparezca una nave
+enemiga con rumbo a la estaci¢n CAP, al sur del 
+objetivo. Si esto sucede, aumente la velocidad para
+evitar el encuentro - esto debe realizarse y adem†s
+completar la misi¢n.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 1
+Bersaglio@ Costruzioni Militari
+Armi X@ 1000 libbre RET
+Ora del Decollo@ 16:00
+Durata del Volo@ 15 min
+VisibilitÖ@ Leggera nebbia
+Questo attacco a un'installazione militare ha luogo
+con una leggera nebbia, che appieda i SAM ma non ha
+effetti sugli AAA. Lungo il percorso verrete probabilmente
+attaccati da caccia nemici che si stanno dirigendo verso
+la stazione CAP posta a sud del bersaglio. Se questo
+accade, Cercate di accelerare per evitarli - dovreste
+essere in grado di farlo e portare a termine la missione.
+:Data
+simu14.dta
+:Time
+16:00:00
+:Visibility
+2
+:Winddir
+080
+:Wind
+3
+
+
+

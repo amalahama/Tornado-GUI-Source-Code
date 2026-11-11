@@ -1,0 +1,97 @@
+:Title
+ADV - Strike package escort
+:FrenchTitle
+ADV - Escorte d'attaque
+:GermanTitle
+ADV - Angriffsdeckung
+:SpanishTitle
+ADV - Escolta del grupo de ataque
+:ItalianTitle
+ADV - Scorta del Gruppo di Attacco
+:Description
+Aircraft@ 2
+Airfield@ 3
+Target@ Enemy Interceptors
+Weapons@ Air-to-air
+Take-off time@ 21:00
+Flight time@ 16 min or more
+Visibility@ Clear
+You are tasked to provide trailing escort for two IDS
+on a night raid. Their mission is to bomb the EWR near
+waypoint F and suppress the local defences. It is your
+responsibility to engage attacking fighters for long
+enough to permit the strike aircraft to carry out their
+mission and escape. 
+:French
+Avions@ 2
+Champs d'aviation@ 3
+Cible@ Intercepteurs ennemis
+Armes@ Air-Ö-air
+Heure de dÇcollage@ 21:00
+DurÇe de vol@ 16 min ou plus
+VisibilitÇ@ Bonne
+On vous demande de fournir une escorte pour deux 
+IDS durant une attaque de nuit. Leur mission est de 
+bombardÇe l'EWR präs du point F et de supprimer les 
+dÇfenses locales. C'est vous qui avez la 
+responsabilitÇ d'occuper les avions de combat qui 
+attaquent suffisamment longtemps pour permettre Ö 
+vos avions de rÇaliser leur mission et de s'Çchapper. 
+:German
+Flugzeug@ 2
+Flugplatz@ 3
+Ziel@ Feindliche AbfangjÑger
+Waffen@ Luft-Luft
+Startzeit@ 21:00
+Flugdauer@ 16 Min. oder lÑnger
+Sicht@ Klar
+Die Aufgabe besteht darin, zwei IDS auf einem 
+Nachtangriff zu begleiten. Die IDS haben die Mission, 
+die EWR in der NÑhe des Streckenpunktes F zu 
+bombardieren und die lokale Verteidigung au·er 
+Gefecht zu setzen. Die angreifenden Kampfflugzeuge 
+sind bis zum Abschlu· der Mission und dem 
+erfolgreichen RÅckzug in Kampfhandlungen zu 
+verstricken.
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 3
+Objetivo@ Interceptores enemigos
+Armas@ Aire aire
+Hora de despegue@ 21:00
+Tiempo de vuelo@ 16 min o m†s 
+Visibilidad@ Despejado
+Usted est† encargado de escoltar la salida de 
+dos IDS para un ataque nocturno. La misi¢n es 
+bombardear el EWR cercano al punto F y eliminar 
+las defensas locales. Su responsabilidad es 
+interceptar los atacantes enemigos para que la 
+aviaci¢n aliada pueda realizar su misi¢n y escapar.
+:Italian
+Aerei@ 2
+Campi d'Aviazione@ 3
+Bersaglio@ Intercettatori Nemici
+Armi@ Aria-Aria
+Ora del decollo@ 21:00
+Tempo di Volo@ 16 min o pió
+VisibilitÖ@ Buona
+Il vostro compito ä quello di garantire la scorta di due
+IDS per un attacco notturno. La loro missione ä quella di
+bombardare un EWR vicino al punto di riferimento F e
+sopprimere le difese locali. E' vostra responsabilitÖ
+ingaggiare i caccia nemici abbastanza a lungo per poter
+permettere agli aerei di compiere la loro missione e
+fuggire.
+:Data
+miss15.dta
+:Time
+21:00:00
+:Winddir
+350
+:Wind
+5
+:Visibility
+0
+:TargetCap
+
+

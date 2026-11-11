@@ -1,0 +1,106 @@
+:Title
+IDS - Strike Palace
+:FrenchTitle
+IDS - Attaque palais
+:GermanTitle
+IDS - Angriff auf Palast
+:SpanishTitle
+IDS - Ataque al palacio
+:ItalianTitle
+IDS - Attacco al palazzo
+:Description
+Aircraft@ 4
+Airfield@ 1
+Target X@ Provincial Governor's Palace
+Weapons@ RET1000
+Take-off Time@ 03:00
+Flight Time@ 20 min
+Visibility@ Clear
+This mission is aimed at a regional government centre,
+and your target is the local palace. These targets are
+located on the outskirts of a city, and extreme care
+must be taken to minimize collateral damage and civilian
+casualties. Above all, mark the locations of the local
+mosques and ensure that they are untouched. One pair
+of aircraft bombs while the other suppresses defences.
+:French
+Avion@ 4
+Terrain d'aviation@ 1
+Cible X@ Palais du gouverneur
+Armes@ RET1000
+Heure de dÇcollage@ 03:00
+DurÇe de vol@ 22 min
+VisibilitÇ@ Bonne
+Cette mission vise un centre de gouvernement rÇgional
+et votre cible est le palais local. Ces cibles sont
+situÇes dans la banlieue d'une ville. Il vous faudra
+prendre grand soin d'Çviter d'endommager les bÉtiments
+environnants et de tuer des civils. Notez surtout la
+position des mosquÇes locales et assurez-vous qu'elles
+sont intactes. Une paire d'avions bombarde alors que
+l'autre supprime les dÇfenses. 
+:German
+Flugzeug@ 4
+Flugplatz@ 1
+Ziel X@  Gouverneurspalast
+Waffen@ RET1000
+Startzeit@ 03:00
+Flugdauer@ 22 Min.
+Sicht@ Klar
+Dieser Angriff richtet sich gegen den Sitz der
+Regionalregierung; als Ziel wurde der Gouverneurspalast
+bezeichnet. Er liegt direkt am Stadtrand, der Schaden
+an umstehenden GebÑuden ist so gering wie mîglich zu
+halten und Zivilopfer sind zu vermeiden. Vor allem die
+Standorte der lokalen Moscheen aufzeichnen und
+sicherstellen, da· sie nicht unter Beschu· geraten. Ein
+Flugzeugteam wirft die Bomben auf das Ziel ab, wÑhrend
+das andere die Verteidigung unterdrÅckt.
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 1
+Objetivo X@ Palacio Provincial del Gobernador
+Armas@ RET1000
+Hora de despegue@ 03:00
+Tiempo de vuelo@ 22 min
+Visibilidad@ Despejado
+La misi¢n tiene como objetivo un centro de gobierno
+regional y el blanco es el palacio local. Estos
+objetivos est†n ubicados en las afueras de una ciudad
+y debe tenerse mucho cuidado para minimizar los da§os
+colaterales y el n£mero de v°ctimas de la poblaci¢n
+civil. Por encima de todo, marque la ubicaci¢n de las
+mezquitas locales y aseg£rese de que queden intactas.
+Dos aeronaves bombardean mientras que las otras
+eliminan las defensas.
+:Italian
+Aereo@ 4
+Campo d'aviazione@ 1
+Obiettivo X@ Palazzo provinciale del governatore
+Armi@ RET1000
+Ora di decollo@ 03:00
+Tempo di volo@ 22 min
+VisibilitÖ@ Buona
+L'obiettivo della missione ä un centro governativo 
+regionale e il bersaglio ä il palazzo locale. Questi
+obiettivi si trovano nella periferia di una cittÖ
+per cui ä necessaria estrema cautela per minimizzare
+i danni agli edifici ed evitare al massimo di
+causare vittime innocenti tra i civili. Per prima
+cosa, segnate la posizione delle moschee ed
+assicuratevi che rimangano intatte.
+:Time
+03:00:00
+:Winddir
+498
+:Wind
+5
+:Visibility
+0
+:AirSuper
+:EWR
+6
+:Data
+miss7.dta
+
+

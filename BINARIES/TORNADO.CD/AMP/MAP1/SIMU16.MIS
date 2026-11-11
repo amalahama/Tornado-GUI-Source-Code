@@ -1,0 +1,96 @@
+:Title
+IDS - OCU - Formation airfield attack
+:FrenchTitle
+IDS - OCU - Attaque aÇrodrome
+:GermanTitle
+IDS - OCU - Formationsangriff auf Flugfeld
+:SpanishTitle
+IDS - OCU - Ataque a campo aÇreo 
+:ItalianTitle
+IDS - Attacco all'Aereoporto
+:Description
+Aircraft@ 4
+Airfield@ 1
+Target X@ Runway
+Weapons X@ JP.233
+Take-off time@ 19:30
+Flight time@ 17 min
+Visibility@ Clear
+A multi-aircraft strike deep into enemy territory at dusk.
+Two Tornados are tasked with defence suppression
+using ALARM  while you and the other Tornado exe-
+cute a co-ordinated attack using JP 233. Your aircraft
+is also equipped with four ALARM, two AIM-9L Side-
+winders and defence pods.
+:French
+Avions@ 4
+Champs d'aviation@ 1
+Cible X@ Piste d'envol
+Armes X@ JP.233
+Heure de dÇcollage@ 19:30
+DurÇe de vol@ 17 min
+VisibilitÇ@ Bonne
+Offensive Ö plusieurs appareils au coeur du territoire 
+ennemi au crÇpuscule. Deux Tornados doivent 
+supprimer les dÇfenses avec des ALARM alors que 
+vous et les autres Tornado exÇcutent une attaque 
+coordonnÇe avec JP233. Votre appareil est Çgalement 
+ÇquipÇ de quatre ALARM, deux AIM-9L Sidewinders et 
+capsules dÇfensives.
+:German
+Flugzeuge@ 4
+Flugfeld@ 1
+Ziel X@ Startbahn
+Waffen X@ JP.233
+Startzeit@ 19:30
+Flugzeit@17 min
+Sicht@ Klar
+Ein Angriff mit mehreren Flugzeugen tief im 
+feindlichen Gebiet in der DÑmmerung. Zwei Tornados 
+haben die Aufgabe, die Verteidigungsabwehr unter 
+Einsatz von ALARM zu Åbernehmen, wÑhrend Sie und 
+der andere Tornado einen koordinierten Angriff 
+unter Einsatz von JP 233 ausfÅhren. Ihr Flugzeug 
+ist auch mit vier ALARM, zwei AIM-9L Sidewinder-
+Geschossen und Verteidigungsaggregaten 
+ausgestattet.
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 1
+Objetivo X@ Pista aÇrea
+Armas X@ JP.233
+Hora de despegue@ 19:30
+Tiempo de vuelo@ 17 min
+Visibilidad@ Despejado
+Un ataque de aviaci¢n combinada dentro del territorio
+enemigo al oscurecer. Dos tornados est†n encargados 
+de la eliminaci¢n de las defensas con misiles ALARM, 
+mientras que otro Tornado y Ud. ejecutan un ataque 
+coordinado utilizando JP 233. Su aeronave tambiÇn 
+est† equipada con cuatro misiles ALARM, dos AIM-9L 
+Sidewinders y armamento de defensa.
+:Italian
+Aerei@ 4
+Campo d'Aviazione@ 1
+Bersaglio X@ Pista di decollo
+Armi X@ JP.233
+Ora del decollo@ 19:30
+Durata del Volo@ 17 min
+VisibilitÖ@ Buona
+Un attacco a pió aerei all'interno delle linee nemiche.
+Due Tornado sono impegnati nel colpire le difese utiliz-
+zando gli ALARM mentre voi e l'altro Tornado esercitate
+un attacco coordinato utilizzando i JP 233. Il vostro
+aereo ä anche attrezzato con quattro ALARM, due
+AIM-9L Sidewinders e pod di difesa.
+:Data
+simu16.dta
+:Time
+19:30:00
+:Visibility
+0
+:Alarm
+4
+:AirSuper
+
+

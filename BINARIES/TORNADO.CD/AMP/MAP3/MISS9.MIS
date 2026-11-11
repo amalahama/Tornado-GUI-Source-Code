@@ -1,0 +1,101 @@
+:Title
+IDS - Enemy field HQ
+:FrenchTitle
+IDS - SiŠge ennemi sur le terrain
+:GermanTitle
+IDS - Feindliches Feldhauptquartier
+:SpanishTitle
+IDS - Comando del campo enemigo
+:ItalianTitle
+IDS - Quartier generale Nemico
+:Description
+Aircraft@ 1
+Airfield@ 2
+Target X@ Large camouflaged tent
+Y@ Large camouflaged tent
+Weapons X@ 1000lb GPB loft
+Y@ 1000lb GPB loft
+Take-off time@ 12:00
+Flight time@ 17 min
+Visibility@ Overcast
+Traffic analysis suggests that an enemy forward HQ
+is located at one or both of these sites. Your mission
+is to loft a pair of GPB at each site. Provided that
+you can loft-bomb accurately, this is a simple, safe,
+low-pressure mission, and your main concern should
+be to minimise exposure after each loft pull-up.
+:French
+Avions@ 1
+Champs d'aviation@ 2
+Cible X@ Grande tente camoufl‚e
+Y@ Grande tente camoufl‚e
+Armes X@ 1000lb GPB en mont‚e
+Y@ 1000lb GPB en mont‚e
+Heure de d‚collage@ 12:00
+Dur‚e de vol@ 17 min
+Visibilit‚@ Couverte
+Un centre avanc‚ de commandement ennemi est situ‚ 
+sur l'un de ces deux sites, ou aux deux. Votre mission 
+est de lƒcher en mont‚e une paire de GPB sur chaque 
+site. Pourvu que vous puissiez lƒcher vos bombes en 
+mont‚e avec pr‚cision, cette mission est simple, sans 
+danger et sans difficult‚. Votre souci principal 
+devrait ˆtre de minimiser votre exposition.
+:German
+Flugzeug@ 1
+Flugplatz@ 2
+Ziel X@ Groáes getarntes Zelt
+Y@ Groáes getarntes Zelt
+Waffen X@ 1000lb GPB Loft
+Y@ 1000lb GPB Loft
+Startzeit@ 12:00
+Flugdauer@ 17 Min.
+Sicht@ Bew”lkt
+Ihre Aufgabe besteht darin, auf jeden Standort zwei 
+GPB abzuwerfen. Wenn die Bomben im Bogenabwurf-
+modus exakt abgeworfen werden k”nnen, handelt es 
+sich hierbei um einen einfachen und sicheren Auftrag, 
+bei dem das Hauptaugenmerk auf die Risikoreduzierung 
+nach jedem Bogenanstieg gerichtet werden sollte.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 2
+Objetivo X@ Tienda grande camuflada
+Y@ Tienda grande camuflada
+Armas X@ 1000lb GPB de altura
+Y@ 1000lb GPB de altura
+Hora de despegue@ 12:00
+Tiempo de vuelo@ 17 min
+Visibilidad@ Nublado
+Los an lisis de movimiento indican que un comando
+del enemigo est  localizado en uno o en dos lugares. 
+Su misi¢n es lanzar un par de GPB en cada lugar. 
+Bajo el hecho de que pueda bombardear en ascenso 
+con gran precisi¢n, esta es una misi¢n f cil, segura 
+y relajada, y su principal preocupaci¢n debe ser 
+minimizar la exposici¢n despu‚s de lanzar las bombas.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Grossa tenda Mimetizzata
+Y@ Grossa tenda Mimetizzata
+Armi X@ 1000 libbre GPB
+Y@ 1000 libbre GPB
+Ora del decollo@ 12:00
+Tempo di Volo@ 17 min
+Visibilit…@ Coperto
+L'analisi degli spostamenti suggerisce che il Quartier
+Generale avanzato del nemico si trova in uno o in
+entrambi i posti segnati. La vostra missione Š quella
+di sganciare un paio di GPB in entrambi i punti.
+:Data
+miss9.dta
+:Winddir
+21
+:Wind
+12
+:Visibility
+1
+:Time
+12:00:00
+

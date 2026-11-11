@@ -1,0 +1,74 @@
+:Title
+Level 1 - Reconquest
+:FrenchTitle
+Niveau 1 - Reconquest
+:GermanTitle
+Stufe 1 - Reconquest
+:SpanishTitle
+Nivel 1 - Reconquest
+:ItalianTitle
+Livello 1 - Reconquest
+:Description
+Enemy aims@ Defend captured territory
+Allied aims@ Recapture lost territory
+
+Despite a long standing territorial treaty, Orange
+forces have invaded and claimed ownership of the 
+border region.  Despite numerous diplomatic initiatives
+and UN condemnation of this illegal act of aggression,
+Orange forces refuse to withdraw.  The Allies have been 
+sanctioned to use appropriate military force. 
+:French
+Objectif ennemi@ DÇfendre les territoires capturÇs
+Objectif alliÇ@ Recapturer les territoires perdus
+
+MalgrÇ un traitÇ territorial de longue date, les forces 
+Orange ont envahi et pris possession des territoires 
+frontaliers. MalgrÇ de nombreuses initiatives 
+diplomatiques et la condamnation par les Nations Unies 
+de cet acte illÇgal, les forces Orange refusent de se 
+retirer. Les alliÇs ont reáu l'autorisation d'utiliser les 
+moyens militaires appropriÇs.
+:German
+Ziel des Feindes@ Erobertes Gebiet zu verteidigen
+Ziel der Alliierten@ Verlorenes Gebiet zurÅckzuerobern
+
+Trotz eines lange bestehenden Staatsbereichvertrages
+sind die orangen StreitkrÑfte in die Grenzbereiche
+eingedrungen und haben sie als ihr Eigentum 
+Åbernommen. Trotz mehrerer diplomatischer Initiativen 
+und der	Mi·billigung dieses illegalen öberfalls eigern 
+sich die orangen StreitkrÑfte dieses Gebiet zu 
+verlassen. Die Alliierten haben die Genehmigung 
+angemessenen militÑrische KrÑfte einzusetzen. 
+:Spanish
+Objetivo del enemigo@ Defender el territorio capturado
+Objetivo aliado@ Recapturar el territorio perdido
+
+A pesar del tratado territorial vigente, las fuerzas
+Naranja han invadido y declarado su soberan°a de la
+regi¢n de la frontera. Las numerosas iniciativas
+diplom†ticas y la condena de la ONU por este acto
+ilegal de agresi¢n, no han hecho que las fuerzas 
+Naranja despejen el †rea. Los aliados han decidido 
+utilizar la fuerza militar apropiada.
+:Italian
+Obbiettivi Nemici@ Difendere i Territori Occupati
+Obbiettivi Alleati@ Riccatturare i territori Occupati
+
+Nonostante la presenza di un trattato sui territori,
+le forze Arancioni hanno invaso e rivendicato la loro 
+sovranitÖ della regione di frontiera. Dopo nume-
+rose iniziative diplomatiche  e la condanna dell'ONU
+di questa aggressione illegale, le forze Arancioni si
+rifiutano di ritirarsi. Gli alleati hanno deciso di 
+usare le adeguate misure militari.
+:Data
+camp1.mis
+:AlliedSectors
+650
+:EnemySectors
+533
+:CampaignLevel
+1
+

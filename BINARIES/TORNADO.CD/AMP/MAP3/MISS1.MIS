@@ -1,0 +1,111 @@
+:Title
+IDS - Destroy bridge and convoy
+:FrenchTitle
+IDS - DÇtruire pont et convoi
+:GermanTitle
+IDS - BrÅcke und LKW-Kolonne zerstîren
+:SpanishTitle
+IDS - Destruir puente y convoy
+:ItalianTitle
+IDS - Distruggere ponte e convoglio
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Road bridge
+Y@ Truck convoy
+Weapons X@ 1000lb GPB
+Y@ BL.755, Cannon
+Take-off time@ 13:45
+Flight time@ 16 min or more
+Visibility@ Clear 
+Your objective is to disrupt enemy supplies by first
+destroying a bridge ahead of the truck convoy and
+then intercepting the vehicles as they head South.
+Waypoint Y is approximate. Use ground radar to find
+and then designate the trucks, or else drop the
+BL.755 in manual mode.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Pont routier
+Y@ Convoi de camions
+Armes X@ 1000lb GPB
+Y@ BL.755, Canon
+Heure de dÇcollage@ 13:45
+DurÇe de vol@ 16 min ou plus
+VisibilitÇ@ Bonne 
+Votre objectif est de dÇsorganiser le ravitaillement 
+de l'ennemi en dÇtruisant d'abord un pont situÇ 
+devant le convoi de camions puis en interceptant 
+les vÇhicules alors qu'ils se dirigent vers le sud. 
+Le point Y est approximatif. Utilisez les radars au 
+sol pour trouver puis dÇsigner les camions, ou bien 
+lÉchez le BL.755 en mode manuel.
+:German
+Flugzeug@ 1
+Flugplatz@ 1
+Ziel X@ BrÅcke
+Y@ Lastwagenkolonne
+Waffen X@ 1000lb GPB
+Y@ BL.755 Kanone
+Startzeit@ 13:45
+Flugdauer@ 16 Min. oder lÑnger 
+Sicht@ Klar 
+Die Aufgabe besteht in der Unterbrechung der 
+feindlichen Versorgung. Durch die Sprengung einer 
+BrÅcke auf der Wegstrecke wird die Lastwagenkolonne 
+gezwungen ihre Route zu Ñndern. Auf dem Weg nach 
+SÅden kînnen die Fahrzeuge dann abgefangen 
+werden. Der Streckenabschnitt Y ist nahe.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo X@ Puente del camino
+Y@ Convoy de camiones
+Armas X@ 1000lb GPB
+Y@ BL.755, Ca§¢n
+Hora de despegue@ 13:45
+Tiempo de vuelo@ 16 min o m†s
+Visibilidad@ Despejado
+El objetivo es interrumpir los suministros del enemigo
+destruyendo un puente que est† adelante de un 
+convoy de camiones e interceptar los veh°culos en 
+su camino hacia al sur. El punto Y es aproximado. 
+Utilice el radar de tierra para localizar y atacar 
+los veh°culos, o simplemente deje caer las bombas 
+BL.755 en el modo manual.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Ponte
+Y@ Convoglio di camion
+Armi X@ 1000 libbre GPB
+Y@ BL.755. Cannoncino
+Ora del decollo@ 13:45
+Tempo di volo@ 16 min o pió
+VisibilitÖ@ Buona
+Il vostro obbiettivo ä quello di distruggere i
+rifornimenti distruggendo prima un ponte di fronte a
+un convoglio di camion e quindi intercettando i veicoli
+mentre si dirigono verso sud. Il punto di riferimento Y
+ä approssimativo. Utilizzate il radar a terra per trovare
+e designare come bersagli i camion, oppure sganciate
+le BL.755 nel modo manuale.
+:Data
+miss1.dta
+:Visibility
+0
+:AirSuper
+:Time
+13:45:00
+:TruckDepart3
+54,24
+:TruckArrive3
+50,32
+:TruckDepart4
+40,28
+:TruckArrive4
+43,19
+:TargetTruck
+
+

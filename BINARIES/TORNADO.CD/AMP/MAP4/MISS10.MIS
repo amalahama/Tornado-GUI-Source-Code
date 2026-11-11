@@ -1,0 +1,97 @@
+:Title
+IDS - Solo attack on comms tower 
+:FrenchTitle
+IDS - Attaque solo sur tour communications
+:GermanTitle
+IDS - Einzelangriff auf Kommunikationsturm
+:SpanishTitle
+IDS - Ataque a torre de comunicaciones
+:ItalianTitle
+IDS - Attacco a una torre di Comunicazione
+:Description
+Aircraft@ 1
+Airfield@ 2
+Target X@ Comms tower
+Weapons X@ 1000lb GPB
+Take-off time@ 22:00
+Flight time@ 15 min
+Visibility@ Overcast 
+Medium-level blind attack through cloud. You may
+find the release point easier to judge by switching to
+loft mode delivery, but continuing to fly straight and 
+level from the pull-up point. Alternatively, you might
+choose to fly a dive attack manually. Fighter cover is
+provided over your attack run.
+:French
+Avions@ 1
+Champs d'aviation@ 2
+Cible X@ Tour de communication
+Armes X@ 1000lb GPB
+Heure de dÇcollage@ 22:00
+DurÇe de vol@ 15 min
+VisibilitÇ@ Couverte 
+Attaque aveugle Ö niveau moyen Ö travers les
+nuages. Vous pouvez trouver le point de lancement
+plus facile Ö juger en vous mettant en mode
+lancement en montÇe tout en continuant de voler
+en ligne droite et horizontalement Ö partir du point
+de montÇe. Vous pouvez aussi dÇcider de	piloter une
+attaque en piquÇ manuellement. La couverture des
+avions de combat est fournie durant toute votre
+attaque.
+:German
+Flugzeug@ 1
+Flugplats@ 2
+Ziel X@ Kommunikationsturm
+Waffen X@ 1000lb GPB
+Startzeit@ 22:00
+Flugdauer@ 15 Min.
+Sicht@ Bewîlkt
+Mittelschwerer Blindangriff durch Wolken. Der 
+Abwurfpunkt ist im Bogenabwurfmodus leichter zu 
+bestimmen. Dabei jedoch den Startkurs beibehalten. 
+Alternativ hierzu kann auch ein Sturzflugangriff 
+manuell geflogen werden. FÅr die Angriffsstrecke 
+ist Flugdeckung vorhanden.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 2
+Objetivo X@ Torre de comunicaciones
+Armas X@ 1000lb GPB
+Hora de despegue@ 22:00
+Tiempo de vuelo@ 15 min
+Visibilidad@ Nublado
+Ataque con poca visibilidad a medio nivel a travÇs de
+las nubes. El punto de disparo se determina de una
+manera m†s f†cil cambiando al modo de trazado, pero
+volando en forma recta y nivelada desde el punto de
+despegue. Como alternativa, se puede hacer un 
+ataque en picada manualmente. Se dispone de 
+protecci¢n durante el momento del ataque.
+:Italian
+Aereo@ 1
+Campi d'aviazione@ 2
+Bersaglio X@ Torre di Comunicazione
+Armi X@ 1000 libbre GPB
+Ora del decollo@ 22:00
+Tempo di volo@ 15 min
+VisibilitÖ@ Coperto
+Un attacco cieco di medio livello attraverso le nuvole.
+Dovreste trovare il punto di sgancio pió facilmente
+passando sul modo di sgancio a parabola, volando perï
+sempre in linea retta dal punto di risalita. In
+alternativa, potete scegliere di fare un attacco manuale
+in picchiata. Viene garantita la copertura dei caccia
+durante tutto l'attacco.
+:Data
+miss10.dta
+:Time
+22:00:00
+:Winddir
+230
+:Wind
+20
+:Visibility
+1
+
+

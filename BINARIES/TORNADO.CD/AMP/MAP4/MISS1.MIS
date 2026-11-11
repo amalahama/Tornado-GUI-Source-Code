@@ -1,0 +1,86 @@
+:Title
+IDS - Airfield attack
+:FrenchTitle
+IDS - Attaque de champ d'aviation
+:GermanTitle
+IDS - Angriff auf Flughafen
+:SpanishTitle
+IDS - Ataque al campo aÇreo
+:ItalianTitle
+IDS - Attacco all'Aereoporto
+:Description
+Aircraft@ 6
+Airfield@ 3
+Target X@ Enemy airfield 2 runway 18-36
+Weapons X@ JP.233 
+Take-off time@ 06:00
+Flight time@ 17 min
+Visibility@ Clear
+Maximum-effort coordinated attack on a major front-
+line airfield. Supporting aircraft are tasked with
+defence suppression, and fighter cover is provided.
+:French
+Avions@ 6
+Champ d'aviations@ 3
+Cible X@ Piste d'envol
+Armes X@ JP.233 
+Heure de dÇcollage@ 06:00
+DurÇe de vol@ 17 min
+VisibilitÇ@ Bonne
+Attaque intense coordonnÇe sur un champ d'aviation
+du front. Des avions de soutien	doivent supprimer
+les dÇfenses et des avions de combat assurent la
+couverture.
+:German
+AFlugzeug@ 6
+Flugplatz@ 3
+Ziel X@ Landebahn
+Waffen X@ JP.233 
+Startzeit@ 06:00
+Flugdauer@ 17 Min.
+Sicht@ Klar
+Koordinierter Angriff bei maximalem Einsatz auf 
+einen wichtigen Front-Flughafen. 
+UnterstÅtzungflugzeuge Åbernehmen die Aufgabe der 
+VerteidigungsunterdrÅckung fÅr die Deckung der 
+Kampfflugzeuge ist gesorgt.
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 3
+Objetivo X@ Campo 2 pistas 18-36
+Armas X@ JP.233 
+Hora de despegue@ 06:00
+Tiempo de vuelo@ 17 min
+Visibilidad@ Despejado
+Ataque coordinado de esfuerzo m†ximo sobre un 
+campo aÇreo importante de la l°nea del frente. 
+El soporte aÇreo est† encargado de la eliminaci¢n 
+de la defensa y se dispone de protecci¢n de 
+ataque.
+:Italian
+Aerei@ 6
+Campi d'Aviazione@ 3
+Bersaglio X@ Aereporto Nemico 2 pista 18-36
+Armi X@ JP.233
+Ora del decollo@ 06:00
+Tempo di volo@ 17 min
+VisibilitÖ@ Buona
+Attacco coordinato intenso al principale aereoporto
+nemico. Gli aerei di supporto hanno il compito di
+eliminare le difese, e la copertura con i caccia ä
+prevista.
+:Data
+miss1.dta
+:Time
+06:00:00
+:Winddir
+500
+:Wind
+2
+:Visibility
+0
+
+
+
+
+

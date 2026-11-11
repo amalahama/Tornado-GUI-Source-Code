@@ -1,0 +1,85 @@
+:Title
+IDS - Solo attack on stores dump 
+:FrenchTitle
+IDS - Attaque solo sur magasin 
+:GermanTitle
+IDS - Einzelangriff auf Lagerhalde 
+:SpanishTitle
+IDS - Ataque a dep¢sitos de almacenamiento
+:ItalianTitle
+IDS - Attacco solitario a Magazzini
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Camouflaged stores dump   
+Weapons X@ 1000lb GPB loft
+Take-off time@ 10:00
+Flight time@ 14 min
+Visibility@ Clear 
+Loft attack on a site not far behind the front line.
+If you reverse your course by continuing the loft 
+pull-up after release, you can avoid overflying the 
+enemy ground forces in the region of the target.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Magasin camoufl‚   
+Armes X@ 1000lb GPB loft
+Heure de d‚collage@ 10:00
+Dur‚e de vol@ 14 min
+Visibilit‚@ Bonne 
+Attaque en mont‚e sur un site assez proche du front. 
+Si vous renversez votre course aprŠs la mont‚e une 
+fois que vous avez lƒch‚ les bombes, vous pouvez 
+‚viter de voler au dessus des forces de terre de 
+l'ennemi autour de la cible.
+:German
+Flugzeug@ 1
+Flugplatz@ 1
+Ziel X@ Getarnte Lagerhalde   
+Waffen X@ 1000lb GPB Loft
+Startzeit@ 10:00
+Flugdauer@ 14 Min.
+Sicht@ Klar
+Bogenabwurf-Angriff auf einen Standort nicht weit 
+von der Front. Wenn nach dem Abwurf der Kurs 
+ge„ndert und der Bogenflug fortgesetzt wird, kann 
+das šberfliegen der feindlichen Bodentruppen im 
+Zielgebiet vermieden werden.
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 1
+Objetivo X@ Dep¢sitos camuflados
+Armas X@ 1000lb GPB de altura
+Hora de despegue@ 10:00
+Tiempo de vuelo@ 14 min
+Visibilidad@ Despejado
+Ataque de altura sobre una instalaci¢n cercana 
+a la l¡nea del frente. Si se cambia el curso 
+aumentando el ascenso despu‚s de soltar las bombas, 
+se puede evitar sobrevolar las fuerzas de tierra 
+enemigas en el  rea del objetivo.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 1
+Bersaglio X@ Magazzino Mimetizzato
+Armi X@ 1000 libbre GPB
+Ora del Decollo@ 10:00
+Tempo di Volo@ 14 min
+Visibilit…@ Buona
+Attacco di bombardamento a parabola non lontano
+dal fronte. Se invertite la rotta continuando
+a salire dopo aver sganciato il carico di bombe,
+potrete evitare l'attacco delle forze nemiche a terra.
+:Data
+miss9.dta
+:Time
+10:00:00
+:Winddir
+400
+:Wind
+10
+:Visibility
+0
+
+

@@ -1,0 +1,110 @@
+:Title
+IDS - AWACS Surprise
+:FrenchTitle
+IDS - Surprise AWACS 
+:GermanTitle
+IDS - AWACS šberfall
+:SpanishTitle
+IDS - Sorpresa de AWACS 
+:ItalianTitle
+IDS - Sorpresa AWACS
+:Description
+Aircraft@ 1
+Airfield@ 4
+Target@ Enemy AWACS aircraft   
+Weapons@ Air-to-air
+Take-off time@ 21:30
+Flight time@ 25 min or more
+Visibility@ Thick fog 
+The efficiency of the enemy air-defence system is
+crippling the Allied air effort. As a desperate
+measure, you will fly a deep-penetration mission as 
+if to strike a target in the enemy rear, but at way-
+point 'I' you will break from the flightplan, climb and
+reverse course to jump the enemy AWACS aircraft,
+which has no close escort. Load is maximum fuel and 
+four AIM9L. Other aircraft will attack four EWR sites.
+:French
+Avions@ 1
+Champs d'aviation@ 4
+Cible@ Avions ennemis AWACS    
+Armes@ Air … air
+Heure de d‚collage@ 21:30
+Dur‚e de vol@ 25 min ou plus
+Visibilit‚@ Brouillard ‚pais 
+Vous allez entreprendre une mission de p‚n‚tration 
+profonde comme si vous vouliez atteindre une cible 
+… l'arriŠre des forces ennemies, mais au point 'I' 
+vous quitterez le plan de vol, vous monterez en 
+altitude et vous changerez de course pour sauter les 
+avions AWACS de l'ennemi, qui n'ont pas d'escorte 
+prohce. Votre charge est un maximum de carburant et 
+quatre AIM9L. Les autres avions devront attaquer 
+quatre sites EWR.
+:German
+Flugzeug@ 1
+Flugplatz@ 4
+Ziel@ Feindliches AWACS Flugzeug
+Waffen@ Luft-Luft
+Startzeit@ 21:30
+Flugdauer@ 25 Min. oder l„nger
+Sicht@ Dicker Nebel
+Fliegen Sie eine Tiefflugmission, so als wollten Sie 
+ein Ziel hinter den feindlichen Linien angreifen; 
+beim Streckenpunkt 'I'  „ndern Sie Ihren Kurs, steigen 
+an und kehren um, um die feindliche  AWACS-Maschine, 
+die ohne Begleitung fliegt, von oben anzugreifen. Die 
+Ladung besteht aus einem vollen Brennstofftank und 
+vier  AIM9L. Andere Flugzeuge greifen vier EWR-
+Standorte an. 
+:Spanish
+Aeronave@ 1
+Campo a‚reo@ 4
+Objetivo@ Aeronave AWACS enemiga 
+Armas@ Aire aire
+Hora de despegue@ 21:30
+Tiempo de vuelo@ 25 min o m s
+Visibilidad@ Niebla espesa
+La eficiencia del sistema a‚reo de defensa enemigo
+tiene en problemas a los aliados. Como medida de
+£ltimo momento, debe realizarse una misi¢n de
+penetraci¢n tal como si se fuera a atacar la 
+retaguardia del enemigo, pero en el punto 'I' debe 
+cambiarse el plan de vuelo, ascender y cambiar el 
+curso para atacar el AWACS enemigo, que no tiene 
+escolta cercana. La carga est  compuesta por el 
+m ximo de combustible y cuatro AIM9L.
+:Italian
+Aereo@ 1
+Campi d'Aviazione@ 4
+Bersaglio@ Aerei AWACS nemici
+Armi@ Aria-Aria
+Ora del Decollo@ 21:30
+Tempo di Volo@ 25 min o pi—
+Visibilit…@ Nebbia Fitta
+L'efficienza delle difese aeree nemiche stanno
+decimando le forze aeree Alleate. Come misura disperata,
+volerete nel profondo dello schieramento nemico come
+per colpire un bersaglio posto nelle retrovie, ma al punto
+'I' cambierete il piano di volo, salirete di quota e
+invertirete la rotta per colpire gli aerei AWACS, che
+non possiedono una scorta. Caricate il massimo di
+carburante e quattro AIM9L. Gli altri aerei attaccheranno
+quattro postazioni EWR.
+:Data
+miss4.dta
+:Time
+21:30:00
+:Winddir
+450
+:Wind
+2
+:Visibility
+3
+:Sidewinder
+2
+:Tank
+1
+:TargetAwacs
+
+

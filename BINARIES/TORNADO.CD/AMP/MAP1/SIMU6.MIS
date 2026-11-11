@@ -1,0 +1,112 @@
+:Title
+IDS - Single-engine handling
+:FrenchTitle
+IDS - Manipulation avec un seul moteur
+:GermanTitle
+IDS - Flug mit einem Triebwerk
+:SpanishTitle
+IDS - Maniobras con un solo motor
+:ItalianTitle
+IDS - Manovra con un solo motore
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target X@ Industrial complex
+Weapons X@ 1000 lb GPB laydown
+Flight time@ Variable 
+Visibility@ Clear
+Your flight begins on the approach to your target at
+waypoint X. One of your engines has just failed
+after sustaining battle damage. You must jettison all
+unnecessary weight and decide  whether to return to
+your base (Allied Airfield 1) or divert to another
+Allied airfield. Surface wind is 080 degrees, 9 knots.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible X@ Complexe industriel
+Armes X@ 1000 lb GPB laydown
+DurÇe de vol@ Variable 
+VisibilitÇ@ Bonne
+Votre vol dÇbute lors de l'approche de votre cible 
+au point X. L'un de vos moteurs vient de s'arràter 
+apräs avoir ÇtÇ endommagÇ durant un combat. Vous 
+devez abandonner toutes les charges superflues et 
+dÇcider si vous devez rentrer Ö votre base (Champ 
+d'aviation alliÇ No. 1) ou vous diriger vers un autre 
+champ d'aviation alliÇ. Le vent Ö la surface est 080 
+degrÇs, 9 noeuds.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel X@ Industriekomplex
+Waffen X@ 1000 lb GPB gelenkt
+Flugzeit@ Variabel 
+Sicht@ Klar
+Ihr Flug beginnt mit dem Anflug auf Ihr Ziel am 
+Wendepunkt X. Eines Ihrer Triebwerke hat gerade 
+versagt, nachdem es im Kampf beschÑdigt wurde. Sie 
+mÅssen alles unnîtige Gewicht abwerfen und 
+entscheiden, ob Sie zu Ihrer Basis (Alliiertes Flugfeld 1) 
+zurÅckkehren oder auf ein anderes Flugfeld der 
+Alliierten ausweichen mîchten. Der OberflÑchenwind 
+ist 080 Grad, 9 Knoten.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo X@ Complejo industrial
+Armas X@ 1000 lb GPB de ca°da
+Tiempo de vuelo@ Variable 
+Visibilidad@ Despejado
+El vuelo comienza con la aproximaci¢n al objetivo en
+el punto X. Uno de los motores falla despuÇs de una
+aver°a durante el combate. Debe deshacerse de todo 
+el peso no necesario y decidir si regresa a la base 
+(campo aÇreo aliado 1) o desviarse a otro campo 
+aÇreo aliado. El viento de superficie est† a 080 
+grados y tiene una velocidad de 9 nudos.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio X@ Complesso Industriale
+Armi X@ 1000 libbre GPB
+Tempo di volo@ Variabile
+VisibilitÖ@ Buona
+Il volo comincia con l'approccio al bersaglio posto
+nel punto X. Uno dei vostri motori si ä appena spento
+dopo aver subito dei danni in combattimento. Dovete 
+eliminare tutto il carico non necessario e decidere
+se tornare alla base (Aereoporto Alleato 1) o dirigervi
+verso un altro aereoporto alleato. Il vento ha una 
+velocitÖ di 9 nodi e una direzione di 080 gradi.
+:Data
+simu6.dta
+:Time
+09:04:00
+:Wind
+9
+:Winddir
+113
+:Visibility
+0
+:Airborne
+:AirborneZft
+1500
+:AirborneHdg
+136
+:AirborneSpeed
+550
+:AirborneX
+28
+:AirborneY
+14
+:GPB1000
+4
+:Sidewinder
+2
+:AutoTrack
+:WaypointNum
+3
+:SingleEngine
+
+

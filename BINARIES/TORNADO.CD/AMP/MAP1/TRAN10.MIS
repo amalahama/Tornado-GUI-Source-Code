@@ -1,0 +1,98 @@
+:Title
+IDS - TWCU - Ground radar targeting
+:FrenchTitle
+IDS - TWCU - Ciblage avec radar au sol
+:GermanTitle
+IDS - TWCU - Zielen mit dem Bodenradar
+:SpanishTitle
+IDS - TWCU - Punter°a con el radar de tierra
+:ItalianTitle
+IDS - TWCU - Designazione con radar di terra
+:Description
+Aircraft@ 1
+Airfield@ 1
+Target@ 3 Giraffe mobile radars
+Weapons@ 1000lb GPB
+Take-off time@ 11:00
+Flight time@ 10 min
+Visibility@ Clear
+This exercise requires the use of the ground radar to
+locate and destroy 3 "Targets of Opportunity". The
+waypoints X, Y and Z are only approximate positions;
+the targets are somewhere nearby.
+:French
+Avions@ 1
+Champs d'aviation@ 1
+Cible@ Radar mobile giraffe
+Armes@ 1000lb GPB
+Heure de dÇcollage@ 11:00
+DurÇe de vol@ 16 min
+VisibilitÇ@ Bonne
+Cet exercice vous demande d'utiliser le radar au sol 
+pour situer et dÇtruire 3 'cibles d'opportunitÇ'. Les 
+points X, Y et Z sont les seules positions 
+approximatives. Les cibles sont situÇes quelque 
+part dans les parages.
+:German
+Flugzeug@ 1
+Flugfeld@ 1
+Ziel@ Mobile Radaranlage "Giraffe"
+Waffen@ 1000lb GPB
+Startzeit@ 11:00
+Flugzeit@ 16 min
+Sicht@ Klar
+Bei dieser öbung mÅssen unter Einsatz des 
+Bodenradars 3 "Giraffe" ermittelt und zerstîrt 
+werden. Die Wendepunkte X, Y und Z sind nur 
+geschÑtzte Positionen; die Ziele liegen irgendwo in 
+ihrer NÑhe.
+:Spanish
+Aeronave@ 1
+Campo aÇreo@ 1
+Objetivo@ Radares m¢viles
+Armas@ 1000lb GPB
+Hora de despegue@ 11:00
+Tiempo de vuelo@ 16 min
+Visibilidad@ Despejado
+Esta pr†ctica requiere del uso del radar de tierra para
+localizar los puntos y destruir 3 "objetivos de oportu-
+nidad". Las posiciones de los puntos X, Y y Z son 
+aproxi-	madas; los objetivos est†n muy cerca.
+:Italian
+Aereo@ 1
+Campo d'Aviazione@ 1
+Bersaglio@ 3 Radar Mobili
+Armi@ 1000 libbre GPB
+Ora di decollo@ 11:00
+Tempo di Volo@ 10 min
+VisibilitÖ@ Buona
+Questo esercizio richiede l'uso del radar di terra per
+localizzare e distruggere 3 "Bersagli di OpportunitÖ".
+I punti di riferimento X, Y e Z sono posti in posizioni
+approssimative; i bersagli sono in qualche punto lç vicino.
+:Data
+tran10.dta
+:Time
+11:00:00
+:Wind
+5
+:Winddir
+284
+:Enemy
+0
+:Gndfire
+100
+:Visibility
+0
+:TargetGiraffe
+:Giraffe1
+15,11
+:Giraffe2
+18,11
+:Giraffe3
+21,14
+:AirSuper
+
+
+
+

@@ -1,0 +1,101 @@
+:Title
+IDS - Industrial area strike
+:FrenchTitle
+IDS - Attaque de zone industrielle
+:GermanTitle
+IDS - Angriff auf Industriegebiet
+:SpanishTitle
+IDS - Ataque a un †rea industrial 
+:ItalianTitle
+IDS - Attacco area Industriale
+:Description
+Aircraft@ 6
+Airfield@ 2
+Target X@ Industrial units   
+Weapons X@ 1000lb RET
+Take-off time@ 22:00
+Flight time@ 23 min
+Visibility@ Clear 
+Targets are two groups of light industrial buildings on 
+the outskirts of a city. Intelligence suggests that these 
+sites are significant to the enemy's chemical warfare 
+capability. Supporting aircraft are tasked with defence 
+suppression and corridor clearance, but continuous 
+fighter support may be difficult to provide. 
+:French
+Avions@ 6
+Champs d'aviation@ 2
+Cible X@ UnitÇs industrielles   
+Armes X@ 1000lb RET
+Horaire de dÇcollage@ 22:00
+DurÇe de vol@ 23 min
+VisibilitÇ@ Bonne 
+Les cibles sont deux groupes de bÉtiments 
+d'industrie lÇgäre aux abords d'une ville. Les 
+services de renseignements ont Çtabli que ces sites 
+sont sans doute träs importants pour les armes 
+chimiques de l'ennemi. Des avions de soutien sont 
+utilisÇs pour supprimer les dÇfenses et dÇgager des 
+couloirs, mais il risque d'àtre difficile de fournir 
+une couverture continue des avions de combat. 
+:German
+Flugzeug@ 6
+Flugplatz@ 2
+Ziel X@ Industrielle Anlagen
+Waffen X@ 1000lb RET
+Startzeit@ 22:00
+Flugdauer@ 23 Min.
+Sicht@ Klar
+Als Ziel wurden zwei verschiedene
+Leichtindustrieanlagen au·erhalb der Stadt
+identifiziert. Die Nachrichtenermittlung ergibt, da·
+diese Standorte fÅr die chemikalische KriegsfÅhrung
+des Feindes von gro·er Bedeutung sind.
+UnterstÅtzungsflugzeuge haben die Aufgabe, die 
+Verteidigung zu unterdrÅcken und den Luftraum 
+freizuhalten; ununterbrochene Kampfflieger-
+unterstÅtzung kann jedoch nicht garantiert werden.
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 2
+Objetivo X@ Unidades industriales 
+Armas X@ 1000lb RET
+Hora de despegue@ 22:00
+Tiempo de vuelo@ 23 min
+Visibilidad@ Despejado
+El objetivo son dos grupos de edificios industriales
+en las afueras de una ciudad. Inteligencia informa 
+que estas instalaciones son muy importantes para la 
+fabricaci¢n de armas qu°micas del enemigo. La 
+aviaci¢n de soporte est† encargada de la eliminaci¢n 
+de la defensa y de abrir la ruta, pero el continuo 
+soporte del enemigo hace que esta labor sea muy 
+dif°cil.
+:Italian
+Aerei@ 6
+Campi d'Aviazione@ 2
+Bersaglio X@ UnitÖ Industriali
+Armi X@ 1000 libbre RET
+Ora del Decollo@ 22:00
+Tempo di volo@ 23 min
+VisibilitÖ@ Buona
+Il bersaglio sono due piccoli centri industriali posti
+all'esterno di una cittÖ. Il servizio segreto suppone
+che queste fabbriche siano importanti per lo sviluppo
+della guerra chimica del nemico. Gli aerei di supporto
+si occuperanno della distruzione delle difese e di
+creare un corridoio, ma un supporto di caccia
+continuativo potrebbe essere difficile da garantire.
+IDS - Attacco area Industriale
+:Data
+miss7.dta
+:Time
+22:00:00
+:Winddir
+300
+:Wind
+12
+:Visibility
+0
+
+

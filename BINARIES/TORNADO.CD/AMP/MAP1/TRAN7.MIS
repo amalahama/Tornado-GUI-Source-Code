@@ -1,0 +1,105 @@
+:Title
+IDS - OCU - Airfield attack
+:FrenchTitle
+IDS - OCU - Attaque sur un champ d'aviation
+:GermanTitle
+IDS - OCU - Angriff auf Flugfeld
+:SpanishTitle
+IDS - OCU - Ataque a un campo a‚reo
+:ItalianTitle
+IDS - OCU - Attacco a un aereoporto
+:Description
+Aircraft@ 6
+Airfield@ 1
+Target X@ Enemy airfield 1
+Weapons X@ JP.233
+Take-off time@ 06:45
+Flight time@ 10 min
+Visibility@ Overcast
+This exercise involves a co-ordinated dawn attack on
+enemy airfield 1. Echo and Foxtrot open the attack
+by launching ALARM into the target area. Alpha
+and Bravo follow with JP.233 on both 36-18 runways.
+Charlie and Delta target HAS with 1000lb GPB. 
+:French
+Avions@ 6
+Champs d'aviation@ 1
+Cible X@ Champ d'aviation ennemi No. 1
+Armes X@ JP.233
+Heure de d‚collage@ 06:45
+Dur‚e de vol@ 10 min
+Visibilit‚@ Couverte
+Cet exercice introduit une attaque coordonn‚e … 
+l'aube sur le champ d'aviation ennemi No. 1. Echo 
+et Foxtrot ouvrent l'attaque en lan‡ant des ALARM 
+dans la zone cibl‚e. Alpha et Bravo suivent avec 
+JP.233 sur les deux pistes 36-18. Charlie et Delta 
+visent HAS avec	1000lb GPB. 
+:German
+Flugzeuge@ 6
+Flugfelder@ 1
+Ziel X@ Feindliches Flugfeld 1
+Waffen X@ JP.233
+Startzeit@ 06:45
+Flugzeit@ 10 min
+Sicht@ Bedeckt
+Bei dieser šbung geht es um einen koordinierten 
+Angriff in der Morgend„mmerung auf das feindliche 
+Flugfeld 1. Echo und Foxtrot er”ffnen den Angriff 
+durch das Abfeuern von ALARM auf das Zielgebiet. 
+Alpha und Bravo folgen mit JP.233 auf beiden 36-18 
+Startbahnen. Charlie und Delta zielen mit 1000lb GPB 
+auf HAS.
+:Spanish
+Aeronave@ 6
+Campo a‚reo@ 1
+Objetivo X@ Campo a‚reo enemigo 1
+Armas X@ JP.233
+Hora de despegue@ 06:45
+Tiempo de vuelo@ 10 min
+Visibilidad@ Nublado
+Esta pr ctica incluye un ataque coordinado al 
+amanecer sobre el campo a‚reo enemigo 1. Echo y 
+Foxtrot abren el ataque lanzando misiles ALARM en 
+el  rea del obje- tivo. Alpha y Bravo siguen con 
+bombas JP.233 sobre las	pistas 36-18. Charlie y 
+Delta atacan un HAS con bombas
+1000lb GPB.
+:Italian
+Aerei@ 6
+Campo d'aviazione@ 1
+Bersaglio X@ Aereoporto Nemico 1
+Armi X@ JP.233
+Ora di decollo@ 06:45
+Tempo di Volo@ 10 min
+Visibilit…@ Coperto
+Questo esercizio implica un attacco cordinato all'alba
+sul campo d'aviazione nemico numero 1. Echo e Foxtrot
+aprono l'attacco lanciando gli ALARM nell'area del
+bersaglio. Alpha e Bravo seguiranno con i JP.233 sulle
+piste 36-18. Charlie e Delta colpiranno con GPB da
+1000 libbre.
+:Data
+tran7.dta
+:Time
+06:45:00
+:Wind
+10
+:Winddir
+227
+:Enemy
+0
+:Gndfire
+100
+:Visibility
+1
+:AirSuper
+
+
+
+
+
+
+
+
+

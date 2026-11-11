@@ -1,0 +1,106 @@
+:Title
+IDS - Second echelon strike
+:FrenchTitle
+IDS - Attaque second Çchelon
+:GermanTitle
+IDS - Zweiter Staffelangriff
+:SpanishTitle
+IDS - Ataque de segundo nivel
+:ItalianTitle
+IDS - Attacco di secondo livello
+:Description
+Aircraft@ 6
+Airfield@ 4
+Target X@ AA Threats
+-@ Ground forces
+Weapons X@ ALARM
+-@ BL.755
+Take-off time@ 22:00
+Flight time@ 16 min
+This is a multi-aircraft strike on enemy ground forces
+in immediate reserve, which if successful should
+damage his capability to exploit the breakthroughs
+achieved by his first wave. The attack opens with a
+mass ALARM launch, thereafter aircraft will designate
+and bomb using ground radar, selecting any target
+along their line of flight. 
+:French
+Avions@ 6
+Champs d'aviation@ 4
+Cible X@ Dangers AA 
+-@ Forces au sol
+Armes X@ ALARM
+-@ BL.755
+Heure de dÇcollage@ 22:00
+DurÇe de vol@ 16 min
+Une attaque Ö plusieurs avions sur les forces au sol 
+de l'ennemi en rÇserve immÇdiate. Si vous rÇussissez 
+vous pourrez porter atteinte Ö sa possibilitÇ 
+d'exploiter les percÇes rÇalisÇes par sa premiäre 
+vague. L'attaque commence par un lancement massif 
+d'ALARM. Par la suite les avions dÇsigneront et 
+bombarderont par radar au sol et choisiront n'importe 
+quelle cible sur leur ligne de vol. 
+:German
+Flugzeug@ 6
+Flugplatz@ 4
+Ziel X@ AA-Bedrohungen
+-@ Bodentruppen
+Waffen X@ ALARM
+-@ BL.755
+Startzeit@ 22:00
+Flugdauer@ 16 Min.
+Hierbei handelt es sich um eine Angriffsstaffel auf 
+feindliche Reserve- Bodentruppen. Bei erfolgreicher 
+AusfÅhrung des Angriffs bleibt der Feind geschwÑcht 
+zurÅck und kann den zuvor erzielten Durchbruch nicht 
+fortsetzen. Der Angriff wird durch massiven Abschu· 
+von ALARM-Missiles erîffnet, danach bombardieren
+die Flugzeuge unter Einsatz von Bodenradar
+beliebige Ziele entlang der Flugstrecke.
+:Spanish
+Aeronave@ 6
+Campo aÇreo@ 4
+Objetivo X@ Defensas AA 
+-@ Fuerzas de tierra
+Armas X@ ALARM
+-@ BL.755
+Hora de despegue@ 22:00
+Tiempo de vuelo@ 16 min
+Este es un ataque con varias aeronaves sobre las
+fuerzas de tierra de reserva del enemigo, el cual
+si tiene Çxito debe eliminar la capacidad de explotar
+las rupturas alcanzadas durante su primer ataque. El
+ataque comienza con un lanzamiento masivo de 
+ALARMs,	despuÇs la aeronave ubica y bombardea
+utilizando un radar de tierra, que selecciona 
+cualquier objetivo de la l°nea de vuelo.
+:Italian
+Aerei@ 6
+Campi d'aviazione@ 4
+Bersaglio X@ Minaccia AA
+-@ Forze di Terra
+Armi X@ ALARM
+-@ BL.755
+Ora di decollo@ 22:00
+Tempo di volo@ 16 min
+Questo ä un attacco di pió aerei contro forze di terra
+poste in riserva, che se effettuato con successo
+dovrebbe danneggiare le loro capacitÖ di sfruttamento
+delle breccie che si potrebbero venire a creare dopo
+l'attacco della prima ondata.
+:Data
+miss12.dta
+:Time
+22:00:00
+:Winddir
+266
+:Wind
+10
+:Visibility
+0
+:BL755
+4
+:TargetAFV
+
+

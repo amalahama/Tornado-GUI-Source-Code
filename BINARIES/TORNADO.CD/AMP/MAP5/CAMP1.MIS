@@ -1,0 +1,73 @@
+:Title
+Desert Storm - Level 1 
+:FrenchTitle
+Desert Storm - Niveau 1 
+:GermanTitle
+WÅstensturm - Ebene 1
+:SpanishTitle
+Tormenta del desierto - Nivel 1 
+:ItalianTitle
+Tormenta del deserto - Livello 1 
+:Description
+Enemy aims@ Defend captured territory
+Allied aims@ Recapture Kuwait
+
+Your task is to plan and fly single-aircraft missions
+to strike your assigned targets and help the Allies win.
+If range and payload allow, you may add your own
+targets to any flightplan. The campaign continues until
+a victor emerges.
+:French
+Objectif ennemi@ DÇfendre les territoires capturÇs
+Objectif alliÇ@ Reprendre le Koweãt
+
+Votre objectif est de planifier et d'effectuer des
+missions Ö un seul avion afin de toucher vos cibles
+dÇsignÇes et d'aider les AlliÇs Ö gagner. Si votre
+portÇe et votre charge vous le permettent, vous pouvez
+ajouter vos propres cibles Ö tout plan de vol. La
+campagne continue jusqu'Ö ce qu'un gagnant Çmerge.
+:German
+Ziel des Feindes@ Verteidigung der Kuwait
+Ziel der Alliierten@ ZurÅckeroberung Kuwaits
+
+Ihre Aufgabe besteht darin, die bezeichneten Ziele in
+von Ihnen geplanten und ausgefÅhrten EinzeleinsÑtzen
+anzugreifen und so den alliierten Truppen zum Sieg zu
+verhelfen. Sie kînnen eigene Ziele in den Flugplan
+aufnehmen, wenn die Reichweite und die Bombenlast es
+zulassen. Die Kampagne lÑuft so lange bis ein Sieger
+ermittelt wird.
+:Spanish
+Objetivo del enemigo@ Defensa del territorio ocupado
+Objetivo aliado@ Recuperar Kuwait
+
+El objetivo consiste en elaborar el plan y llevar a
+cabo varias misiones aÇreas individuales sobre 
+objetivos asignados y ayudar a la victoria aliada.
+Si el rango y el armamento lo permiten, a§ada otros
+objetivos a cualquiera de las misiones. La campa§a
+no termina hasta lograr una victoria.
+:Italian
+Obiettivo del nemico@ Difesa del territorio occupato
+Obiettivo degli alleati@ Liberare il Kuwait
+
+L'obiettivo consiste nel pianificare e nel portare
+a termine varie missioni aeree individuali sopra
+gli obiettivi assegnati, contribuendo cosç alla
+vittoria degli alleati.
+Se il rango e le armi lo permettono, aggiungete 
+altri obiettivi a qualsiasi missione. La campagna
+terminerÖ solo all'ottenimento di una vittoria.
+:Data
+camp1.mis
+:AlliedSectors
+1024
+:EnemySectors
+1024
+:CampaignLevel
+1
+:Time
+2:0:0
+
+

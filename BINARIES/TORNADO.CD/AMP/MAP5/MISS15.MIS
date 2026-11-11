@@ -1,0 +1,89 @@
+:Title
+IDS - Power Station
+:FrenchTitle
+IDS - Usine Çlectrique
+:GermanTitle
+IDS - Kraftwerk
+:SpanishTitle
+IDS - Estaci¢n elÇctrica
+:ItalianTitle
+IDS - Centrale elettrica
+:Description
+Aircraft@ 4
+Airfield@ 3
+Target X@ Control Centre
+Weapons@ GPB1000
+Take-off Time@ 10:00
+Flight Time@ 20 mins
+Visibility@ Clear
+Expenditure of LGBs is far higher than expected, so the
+order has gone out to economise. For this mission you
+will dive-bomb with GPB while the rest of the formation
+flies a level run.
+:French
+Avions@ 4
+Terrains d'aviation@ 3
+Cible X@ Centre de Contrìle
+Armes@ GPB1000
+Heure de dÇcollage@ 10:00
+DurÇe de vol@ 20 min
+VisibilitÇ@ Bonne
+Les dÇpenses en LGB sont bien plus importantes que
+prÇvues. Il a ÇtÇ ordonnÇ d'Çconomiser. Pour cette
+mission vous allez bombarder en piquÇ avec des GPB
+alors que le reste de la formation volera Ö altitude
+constante.
+:German
+Flugzeug@ 4
+Flugplatz@ 3
+Ziel X@ Steuerzentrum
+Waffen@ GPB1000
+Startzeit@ 10:00
+Flugdauer@ 20 mins
+Sicht@ Klar
+Der Verbrauch an LGB ist weitaus hîher als
+angenommen und der Befehl zum sparsamen Einsatz der
+Bomben wurde erteilt. Bei diesem Angriff sollen Sie
+im Sturzflug GPB-Bomben abwerfen wÑhrend die Åbrigen
+Flugzeuge Ihrer Formation die Flughîhe beibehÑlt.
+:Spanish
+Aeronave@ 4
+Campo aÇreo@ 3
+Objetivo X@ Centro de control
+Armas@ GPB1000
+Hora de despegue@ 10:00
+Tiempo de vuelo@ 20 mins
+Visibilidad@ Despejado
+El gasto de bombas LGB es mayor de lo que se
+esperaba, por esta raz¢n hay que economizarlas.
+Durante esta misi¢n Vd. bombardear† con misiles
+GPB mientras el resto de la formaci¢n hace una
+pasada rasante.
+:Italian
+Aereo@ 4
+Campo d'aviazione@ 3
+Obiettivo X@ Centro di controllo
+Armi@ GPB1000
+Ora di decollo@ 10:00
+Tempo di volo@ 20 min
+VisibilitÖ@ Buona
+Il consumo di bombe LGB ä superiore al previsto,
+per cui ä necessario farne un uso accurato. In
+questa missione, dovrete bombardare usando i
+missili GPB mentre il resto della formazione
+aprirÖ il fuoco a bassissima quota.
+:Time
+10:00:00
+:Winddir
+20
+:Wind
+5
+:Visibility
+0
+:AirSuper
+:EWR
+8
+:Data
+miss15.dta
+
+

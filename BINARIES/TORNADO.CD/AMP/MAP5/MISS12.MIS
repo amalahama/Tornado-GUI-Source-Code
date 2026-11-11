@@ -1,0 +1,91 @@
+:Title
+IDS - Bridges
+:FrenchTitle
+IDS - Ponts
+:GermanTitle
+IDS - BrÅcken
+:SpanishTitle
+IDS - Puentes
+:ItalianTitle
+IDS - Ponti
+:Description
+Aircraft@ 2
+Airfield@ 3
+Target X@ Road Bridge
+Target Y@ Road Bridge
+Target Z@ Road Bridge
+Weapons @ LGB1000
+Take-off Time@ 22:00
+Flight Time@ 20 mins
+Visibility@ Clear
+You are assigned three bridges as LGB targets. Your
+wingman will launch ALARMs at local defences to keep
+the enemy's head down.
+:French
+Avions@ 2
+Terrains d'aviation@ 3
+Cible X@ Pont routier
+Cible Y@ Pont routier
+Cible Z@ Pont routier
+Armes @ LGB1000
+Heure de dÇcollage@ 22:00
+DurÇe de vol@ 20 min
+VisibilitÇ@ Bonne
+On vous donne trois ponts comme cibles LGB. Votre
+ailier lancera les ALARM aux dÇfenses locales pour
+faire baisser la tàte Ö l'ennemi.
+:German
+Flugzeug@ 2
+Flugplatz@ 3
+Ziel X@ Stra·enbrÅcke
+Ziel Y@ Stra·enbrÅcke
+Ziel Z@ Stra·enbrÅcke
+Waffen @ LGB1000
+Startzeit@ 22:00
+Flugdauer@ 20 Min.
+Sicht@ Klar
+Es werden Ihnen drei BrÅcken als Ziele fÅr LGB-Bomben-
+angriffe zugeteilt. Der Tornado an Ihrem FlÅgel nimmt 
+die lokale Verteidigung mit ALARM-Raketen unter
+Beschu·.
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 3
+Objetivo X@ Puente del camino
+Objetivo Y@ Puente del camino
+Objetivo Z@ Puente del camino
+Armas@ LGB1000
+Hora de despegue@ 22:00
+Tiempo de vuelo@ 20 mins
+Visibilidad@ Despejado
+Su misi¢n consiste en bombardear desde gran altura 
+tres puentes. Su escolta lanzar† misiles ALARM contra
+las defensas locales para desmoralizar al enemigo.
+:Italian
+Aereo@ 2
+Campo d'aviazione@ 3
+Obiettivo X@ Ponte sul percorso
+Obiettivo Y@ Ponte sul percorso
+Obiettivo Z@ Ponte sul percorso
+Armi@ LGB1000
+Ora di decollo@ 22:00
+Tempo di volo@ 20 min
+VisibilitÖ@ Buona
+La vostra missione consiste nel bombardare tre ponti
+ad alta quota. La scorta lancerÖ missili ALARM
+contro le difese locali per demoralizzare il nemico.
+:Time
+22:00:00
+:Winddir
+490
+:Wind
+2
+:Visibility
+0
+:AirSuper
+:EWR
+8
+:Data
+miss12.dta
+
+

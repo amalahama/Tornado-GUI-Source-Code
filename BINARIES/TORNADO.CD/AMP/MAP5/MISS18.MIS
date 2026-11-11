@@ -1,0 +1,110 @@
+:Title
+IDS - Head Hunt
+:FrenchTitle
+IDS - Chasse aux tàtes
+:GermanTitle
+IDS - Kopfjagd
+:SpanishTitle
+IDS - Cacer°a de cabezas
+:ItalianTitle
+IDS - Caccia al leader nemico
+:Description
+Aircraft@ 2
+Airfield@ 3
+Target X@ Government Buildings
+Target Y@ Palace
+Target Z@ Bunker
+Weapons @ LGB1000
+Take-off Time@ 12:00
+Flight Time@ 21 mins
+Visibility@ Clear
+POWs have offered information about the likely location
+of the enemy leadership. Three sites in one city are
+prime suspects; your task is to attack each with LGB.
+Your wingman will saturate the area with ALARM. As al-
+ways when attacking urban areas, take extreme care to
+avoid damaging anything except the assigned targets.
+:French
+Avions@ 2
+Terrain d'aviation@ 3
+Cible X@ BÉtiments du gouvernement
+Cible Y@ Palais
+Cible Z@ Bunker
+Armes @ LGB1000
+Heure de dÇcollage@ 12:00
+DurÇe du vol@ 21 mins
+VisibilitÇ@ Bonne
+Les POW ont fourni des informations sur la position
+probable des dirigeants ennemis. Trois sites dans une
+ville sont particuliärement suspectÇs. Votre mission
+est de les attaquer avec des LGB. Votre ailier saturera
+la zone d'ALARM. Comme toujours lors d'attaques de
+zones urbaines, veillez Ö n'endommager aucun autre
+ÇlÇment que les cibles dÇsignÇes.
+:German
+Flugzeug@ 2
+Flugplatz@ 3
+Ziel X@ RegierungsgebÑude
+Ziel Y@ Palast
+Ziel Z@ Bunker
+Waffen @ LGB1000
+Startzeit@ 12:00
+Flugdauer@ 21 Min.
+Sicht@ Klar
+Kriegsgefangene haben Angaben zum wahrscheinlichen 
+StÅtzpunkt der feindlichen MilitÑrfÅhrung gemacht. Drei
+Standorte in drei StÑdten wurden als die wichtigsten
+bezeichnet. Sie haben die Aufgabe, alle drei mit LGB-
+Bomben anzugreifen. Das Flugzeug an Ihrem FlÅgel hÑlt
+das Gebiet mit ALARM-Raketen unter Beschu·.
+:Spanish
+Aeronave@ 2
+Campo aÇreo@ 3
+Objetivo X@ Edificios del gobierno
+Objetivo Y@ Palacio
+Objetivo Z@ Bunker
+Armas @ LGB1000
+Hora de despegue@ 12:00
+Tiempo de vuelo@ 21 mins
+Visibilidad@ Despejado
+Los prisioneros de guerra informaron de la ubicaci¢n
+probable del l°der enemigo. Se sospecha de tres sitios
+en la ciudad; la tarea consiste en atacarlos con bombas
+LGB. Su escolta saturar† el †rea con misiles ALARM. 
+Ya que el ataque se realizar† en un †rea urbana, tenga
+mucho cuidado con los lugares diferentes a los objetivos
+asignados.
+:Italian
+Aereo@ 2
+Campo d'aviazione@ 3
+Obiettivo X@ Edifici governativi
+Obiettivo Y@ Palazzo
+Obiettivo Z@ Bunker
+Armi @ LGB1000
+Ora di decollo@ 12:00
+Tempo di volo@ 21 min
+VisibilitÖ@ Buona
+I prigionieri di guerra hanno fornito indicazioni
+utili sulla possibile ubicazione del leader nemico.
+Si sospettano tre punti nella cittÖ; il compito 
+consiste nell'attaccarli con le bombe LGB. La scorta
+saturerÖ l'area con missili ALARM. PoichÇ l'attacco
+avverrÖ in un'area urbana, fate estrema attenzione ai
+luoghi diversi dagli obiettivi assegnati.
+:Time
+12:00:00
+:Winddir
+40
+:Wind
+10
+:Visibility
+0
+:AirSuper
+:Gndfire
+80
+:EWR
+8
+:Data
+miss18.dta
+
+
